@@ -1,0 +1,5 @@
+clave,cvegeo,fecha,variable,valor_smn,era5,daymet,contexto,veredicto,anio,municipio_en_panel
+30008,30010,2004-12-28,TMIN,-7.0,"enfriamiento, mín 4.3 °C (la rejilla suaviza heladas de altura)","0.3 °C, la semana más fría",Declaratoria de emergencia por frente frío en Altotonga y Atzalan con fecha 29-dic-2004 (Sistema de Consulta de Declaratorias),plausible,2004,True
+30008,30010,2004-12-29,TMIN,-7.0,"enfriamiento, mín 4.3 °C (la rejilla suaviza heladas de altura)","0.3 °C, la semana más fría",Declaratoria de emergencia por frente frío en Altotonga y Atzalan con fecha 29-dic-2004 (Sistema de Consulta de Declaratorias),plausible,2004,True
+30012,30023,2010-11-06,TMIN,-4.0,día más frío del periodo en ERA5 (2.1 °C),"-0.5 °C, el día más frío de la ventana","Frente frío 7 (boletín CONAGUA 298-10), heladas 5-7 nov",plausible,2010,True
+30148,30003,2013-04-19,TMAX,48.0,"30.2 °C, entra un frente (el 18 fue 39.1 °C)",37.8 °C (el 18 también 37.8),Surada antes del frente frío 39; ningún aviso de récord. Probable 38 mal capturado,dudoso,2013,True

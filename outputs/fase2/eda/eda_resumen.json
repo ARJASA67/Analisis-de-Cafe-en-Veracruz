@@ -1,0 +1,289 @@
+{
+ "universo": {
+  "renglones_panel": 2438,
+  "columnas_panel": 343,
+  "cafetaleros_10": 99,
+  "municipio_anio_cafetaleros": 2277
+ },
+ "cuadre": {
+  "anios": [
+   2003,
+   2021
+  ],
+  "max_abs_dif_pct": 0.0,
+  "dentro_de_0_5pct": true
+ },
+ "series_estatales": {
+  "produccion_2003_t": 343912,
+  "produccion_2025_t": 267792,
+  "produccion_max": [
+   2004,
+   396692
+  ],
+  "produccion_min": [
+   2016,
+   192341
+  ],
+  "cambio_produccion_2003_2025_pct": -22.1,
+  "cosechada_2003_2025_ha": [
+   142844,
+   143513
+  ],
+  "rendimiento_2003_2025": [
+   2.41,
+   1.87
+  ],
+  "rendimiento_min": [
+   2016,
+   1.51
+  ],
+  "tendencia_rendimiento_t_ha_anio": {
+   "pendiente": -0.0293,
+   "ic95": [
+    -0.0487,
+    -0.01
+   ],
+   "p": 0.0048,
+   "n": 23.0
+  },
+  "precio_real_2003_2025": [
+   3549,
+   7972
+  ]
+ },
+ "rendimiento": {
+  "n_municipio_anio": 2217,
+  "media": 2.05,
+  "mediana": 1.95,
+  "min": 0.241,
+  "max": 6.0,
+  "asimetria": 0.72,
+  "asimetria_log": -0.95,
+  "atipicos_z_robusto_3_5": 166,
+  "atipicos_bajos": 106,
+  "atipicos_altos": 60
+ },
+ "ranking": {
+  "top10_pct_produccion": 47.5,
+  "top5_produccion": [
+   "Tezonapa",
+   "Atzalan",
+   "Coatepec",
+   "Huatusco",
+   "Ixhuatlán del Café"
+  ],
+  "top5_rendimiento": [
+   "Catemaco",
+   "Ixhuatlancillo",
+   "Mariano Escobedo",
+   "Huiloapan de Cuauhtémoc",
+   "Atzacan"
+  ],
+  "bottom5_rendimiento": [
+   "Acayucan",
+   "Oluta",
+   "San Juan Evangelista",
+   "Apazapan",
+   "Sayula de Alemán"
+  ],
+  "spearman_tamano_vs_rendimiento": 0.233,
+  "spearman_altitud_vs_rendimiento": -0.079,
+  "municipios_tendencia_rend_negativa": 76
+ },
+ "faltantes": {
+  "por_bloque_pct": {
+   "mercado": 0.0,
+   "social": 0.0,
+   "estructura_productiva": 0.07,
+   "llave": 0.37,
+   "produccion": 1.39,
+   "geografia": 1.72,
+   "eventos": 13.98,
+   "clima_anterior": 16.93,
+   "clima": 17.06
+  },
+  "columnas_mas_20pct": 28,
+  "siap_huecos_cafetaleros": 42,
+  "siap_municipios_con_hueco": 20,
+  "siap_huecos_por_anio": {
+   "2003": 14,
+   "2004": 5,
+   "2005": 5,
+   "2006": 6,
+   "2007": 4,
+   "2009": 6,
+   "2011": 1,
+   "2014": 1
+  }
+ },
+ "clima": {
+  "tendencias_1981_2025": {
+   "tmax": {
+    "por_decada": 0.329,
+    "ic95": [
+     0.245,
+     0.413
+    ],
+    "p": 0.0
+   },
+   "tmin": {
+    "por_decada": 0.18,
+    "ic95": [
+     0.109,
+     0.251
+    ],
+    "p": 0.0
+   },
+   "ppt": {
+    "por_decada": -37.157,
+    "ic95": [
+     -99.454,
+     25.14
+    ],
+    "p": 0.2356
+   },
+   "deficit": {
+    "por_decada": 21.02,
+    "ic95": [
+     9.391,
+     32.648
+    ],
+    "p": 0.0007
+   }
+  },
+  "media_1981_2010": {
+   "tmax": 24.11,
+   "tmin": 15.87,
+   "ppt": 1889.92,
+   "deficit": 136.18
+  },
+  "media_2011_2025": {
+   "tmax": 24.92,
+   "tmin": 16.36,
+   "ppt": 1886.32,
+   "deficit": 170.9
+  }
+ },
+ "clima_vs_rendimiento": {
+  "top8": [
+   [
+    "ant_tmin_media_fmam",
+    0.083
+   ],
+   [
+    "tmin_media_anual",
+    0.075
+   ],
+   [
+    "ppt_prim",
+    -0.071
+   ],
+   [
+    "ant_tmin_media_prim",
+    0.067
+   ],
+   [
+    "ppt_anual",
+    -0.066
+   ],
+   [
+    "ppt_mam",
+    -0.065
+   ],
+   [
+    "ant_pdsi_min_anual",
+    -0.065
+   ],
+   [
+    "ant_tmin_min_fmam",
+    0.064
+   ]
+  ],
+  "max_abs_r": 0.083,
+  "variables_p_menor_0_01": 14,
+  "variables": 68
+ },
+ "transversal": {
+  "variables_candidatas": 28,
+  "pares_abs_spearman_mayor_0_9": 96,
+  "variables_revisadas": 128,
+  "corr_con_rendimiento_top": {
+   "ca22_pct_podas": 0.369,
+   "ca22_cafe_sup_media_up_ha": 0.346,
+   "ca22_pct_prob_intermediarios": 0.304,
+   "ca22_pct_productoras_mujeres": 0.281,
+   "ppt_anual": 0.273,
+   "imm2020_im": 0.259,
+   "ca22_pct_perd_enfermedad": -0.25,
+   "iter_pct_pob_rural": -0.249
+  }
+ },
+ "mercado": {
+  "corr_rural_arabica": 0.646,
+  "corr_rural_arabica_cambios": 0.35,
+  "indice_2025": {
+   "arabica_internacional": 401.6,
+   "robusta_internacional": 438.8,
+   "medio_rural_veracruz": 224.6
+  },
+  "razon_rural_arabica_2003_2025": [
+   0.091,
+   0.051
+  ]
+ },
+ "malas_cosechas": {
+  "tasa_global_pct": {
+   "10": 29.7,
+   "15": 24.9,
+   "20": 20.6
+  },
+  "anios_peores_15": {
+   "2016": 80.8,
+   "2017": 62.6,
+   "2015": 57.6,
+   "2006": 49.3
+  },
+  "vs_ciclon": [
+   {
+    "evento": "decl_ciclon",
+    "valor": 0,
+    "n": 1344,
+    "tasa_mala_15": 0.269,
+    "ic95": [
+     0.246,
+     0.293
+    ]
+   },
+   {
+    "evento": "decl_ciclon",
+    "valor": 1,
+    "n": 477,
+    "tasa_mala_15": 0.245,
+    "ic95": [
+     0.209,
+     0.286
+    ]
+   },
+   {
+    "evento": "decl_ciclon_ant",
+    "valor": 0,
+    "n": 1365,
+    "tasa_mala_15": 0.234,
+    "ic95": [
+     0.213,
+     0.258
+    ]
+   },
+   {
+    "evento": "decl_ciclon_ant",
+    "valor": 1,
+    "n": 555,
+    "tasa_mala_15": 0.285,
+    "ic95": [
+     0.249,
+     0.324
+    ]
+   }
+  ]
+ }
+}

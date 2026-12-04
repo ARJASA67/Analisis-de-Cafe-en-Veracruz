@@ -1,0 +1,213 @@
+cve_mun,nomgeo,cafetalero,estaciones_total,estaciones_utiles_70pct
+175,Tihuatlán,False,2.0,0.0
+201,Zongolica,True,1.0,0.0
+208,Carlos A. Carrillo,False,1.0,0.0
+207,Tres Valles,False,3.0,0.0
+204,Agua Dulce,False,1.0,0.0
+202,Zontecomatlán de López y Fuentes,True,1.0,0.0
+200,Zentla,True,0.0,0.0
+186,Tomatlán,True,0.0,0.0
+197,Yecuatla,True,1.0,0.0
+196,Yanga,True,1.0,0.0
+137,Los Reyes,True,0.0,0.0
+184,Tlaquilpa,False,0.0,0.0
+105,Medellín de Bravo,False,5.0,1.0
+43,Comapa,True,1.0,0.0
+42,Colipa,True,0.0,0.0
+19,Astacinga,False,0.0,0.0
+163,Tenochtitlán,True,1.0,1.0
+115,Nogales,False,0.0,0.0
+114,Nautla,True,2.0,0.0
+113,Naranjal,True,1.0,0.0
+10,Altotonga,True,2.0,1.0
+97,Lerdo de Tejada,False,1.0,1.0
+87,Xalapa,True,11.0,1.0
+149,Soteapan,True,1.0,0.0
+150,Tamalín,False,2.0,0.0
+148,Soledad de Doblado,False,2.0,0.0
+147,Soledad Atzompa,False,0.0,0.0
+164,Teocelo,True,1.0,0.0
+126,Paso de Ovejas,False,3.0,1.0
+50,Coxquihui,True,0.0,0.0
+46,Cosautlán de Carvajal,True,1.0,0.0
+4,Actopan,True,8.0,5.0
+128,Perote,False,6.0,2.0
+145,Soconusco,False,0.0,0.0
+146,Sochiapa,True,1.0,0.0
+139,Saltabarranca,False,0.0,0.0
+41,Coetzala,True,0.0,0.0
+58,Chicontepec,False,3.0,0.0
+51,Coyutla,True,3.0,0.0
+56,Chiconamel,False,0.0,0.0
+55,Chalma,False,1.0,1.0
+54,Chacaltianguis,False,1.0,0.0
+53,Cuitláhuac,True,3.0,0.0
+183,Tlapacoyan,True,0.0,0.0
+182,Tlalnelhuayocan,False,1.0,0.0
+181,Tlalixcoyan,False,8.0,0.0
+110,Mixtla de Altamirano,True,0.0,0.0
+111,Moloacán,False,1.0,0.0
+180,Tlachichilco,True,0.0,0.0
+178,Tlacotalpan,False,3.0,0.0
+64,Chumatlán,True,0.0,0.0
+135,Rafael Delgado,True,0.0,0.0
+176,Tlacojalpan,False,0.0,0.0
+74,Huiloapan de Cuauhtémoc,True,0.0,0.0
+168,Tequila,True,0.0,0.0
+166,Tepetlán,True,1.0,0.0
+165,Tepatlaxco,True,0.0,0.0
+98,Magdalena,True,0.0,0.0
+65,Emiliano Zapata,True,7.0,3.0
+66,Espinal,True,2.0,0.0
+67,Filomeno Mata,True,0.0,0.0
+68,Fortín,True,1.0,0.0
+70,Hidalgotitlán,False,2.0,0.0
+72,Huayacocotla,True,3.0,0.0
+73,Hueyapan de Ocampo,True,2.0,1.0
+75,Ignacio de la Llave,False,1.0,0.0
+112,Naolinco,True,3.0,1.0
+109,Misantla,True,3.0,2.0
+141,San Andrés Tuxtla,False,5.0,1.0
+142,San Juan Evangelista,True,5.0,2.0
+143,Santiago Tuxtla,False,4.0,1.0
+144,Sayula de Alemán,True,1.0,0.0
+151,Tamiahua,False,4.0,2.0
+152,Tampico Alto,False,3.0,1.0
+153,Tancoco,False,0.0,0.0
+154,Tantima,False,1.0,0.0
+155,Tantoyuca,False,5.0,2.0
+187,Tonayán,True,0.0,0.0
+188,Totutla,True,1.0,1.0
+189,Tuxpan,False,4.0,2.0
+191,Ursulo Galván,False,3.0,1.0
+192,Vega de Alatorre,True,1.0,0.0
+195,Xoxocotla,False,0.0,0.0
+210,Uxpanapa,False,15.0,0.0
+211,San Rafael,False,1.0,0.0
+212,Santiago Sochiapan,False,1.0,0.0
+48,Cosoleacaque,False,1.0,0.0
+59,Chinameca,False,1.0,0.0
+209,Tatahuicapan de Juárez,False,0.0,0.0
+173,Tezonapa,True,2.0,0.0
+205,El Higo,False,2.0,1.0
+107,Las Minas,True,1.0,0.0
+203,Zozocolco de Hidalgo,True,1.0,0.0
+116,Oluta,True,0.0,0.0
+131,Poza Rica de Hidalgo,False,1.0,1.0
+31,Carrillo Puerto,False,0.0,0.0
+136,Rafael Lucio,False,1.0,0.0
+79,Ixhuacán de los Reyes,True,2.0,0.0
+69,Gutiérrez Zamora,False,2.0,0.0
+101,Mariano Escobedo,True,1.0,0.0
+103,Mecatlán,True,0.0,0.0
+104,Mecayapan,True,2.0,1.0
+106,Miahuatlán,True,0.0,0.0
+102,Martínez de la Torre,True,3.0,1.0
+108,Minatitlán,False,2.0,0.0
+193,Veracruz,False,1.0,0.0
+177,Tlacolulan,False,0.0,0.0
+179,Tlacotepec de Mejía,True,0.0,0.0
+174,Tierra Blanca,False,11.0,0.0
+172,Texistepec,False,0.0,0.0
+171,Texhuacán,True,0.0,0.0
+138,Río Blanco,True,0.0,0.0
+170,Texcatepec,True,0.0,0.0
+134,Puente Nacional,False,2.0,1.0
+1,Acajete,False,1.0,1.0
+133,Pueblo Viejo,False,1.0,0.0
+132,Las Vigas de Ramírez,False,1.0,0.0
+122,Pajapan,False,0.0,0.0
+130,Playa Vicente,False,5.0,0.0
+129,Platón Sánchez,False,0.0,0.0
+125,Paso del Macho,True,6.0,0.0
+140,San Andrés Tenejapan,True,0.0,0.0
+156,Tatatila,True,0.0,0.0
+157,Castillo de Teayo,False,1.0,0.0
+158,Tecolutla,False,3.0,1.0
+159,Tehuipango,True,1.0,0.0
+160,Álamo Temapache,False,4.0,2.0
+161,Tempoal,False,7.0,2.0
+162,Tenampa,True,1.0,0.0
+78,Ixcatepec,False,1.0,1.0
+167,Tepetzintla,False,1.0,0.0
+169,José Azueta,False,2.0,1.0
+124,Papantla,True,4.0,0.0
+127,La Perla,False,1.0,0.0
+123,Pánuco,False,12.0,3.0
+185,Tlilapan,True,0.0,0.0
+95,Juchique de Ferrer,True,2.0,0.0
+94,Juan Rodríguez Clara,False,5.0,1.0
+93,Jilotepec,True,3.0,2.0
+7,Camarón de Tejeda,False,1.0,1.0
+8,Alpatláhuac,False,0.0,0.0
+9,Alto Lucero de Gutiérrez Barrios,True,3.0,0.0
+71,Huatusco,True,3.0,1.0
+92,Xico,True,3.0,1.0
+91,Jesús Carranza,False,7.0,2.0
+190,Tuxtilla,False,0.0,0.0
+3,Acayucan,True,2.0,0.0
+90,Jamapa,False,0.0,0.0
+89,Jáltipan,False,1.0,0.0
+88,Jalcomulco,True,2.0,0.0
+194,Villa Aldama,False,0.0,0.0
+86,Jalacingo,True,4.0,0.0
+199,Zaragoza,False,0.0,0.0
+206,Nanchital de Lázaro Cárdenas del Río,False,1.0,0.0
+11,Alvarado,False,3.0,0.0
+12,Amatitlán,False,1.0,0.0
+15,Angel R. Cabada,False,2.0,1.0
+16,La Antigua,False,1.0,1.0
+17,Apazapan,True,2.0,0.0
+117,Omealca,True,3.0,0.0
+44,Córdoba,True,2.0,0.0
+47,Coscomatepec,True,3.0,0.0
+49,Cotaxtla,False,1.0,0.0
+52,Cuichapa,True,2.0,0.0
+99,Maltrata,False,2.0,0.0
+100,Manlio Fabio Altamirano,False,3.0,1.0
+198,Zacualpan,True,1.0,0.0
+120,Oteapan,False,0.0,0.0
+20,Atlahuilco,False,0.0,0.0
+21,Atoyac,True,2.0,0.0
+22,Atzacan,True,0.0,0.0
+23,Atzalan,True,2.0,0.0
+24,Tlaltetela,True,1.0,0.0
+25,Ayahualulco,False,0.0,0.0
+26,Banderilla,True,2.0,0.0
+27,Benito Juárez,False,1.0,0.0
+28,Boca del Río,False,0.0,0.0
+29,Calcahualco,False,0.0,0.0
+30,Camerino Z. Mendoza,False,0.0,0.0
+33,Cazones de Herrera,False,1.0,0.0
+34,Cerro Azul,False,0.0,0.0
+2,Acatlán,True,1.0,1.0
+5,Acula,False,1.0,0.0
+121,Ozuluama de Mascareñas,False,6.0,3.0
+119,Otatitlán,False,1.0,0.0
+6,Acultzingo,False,2.0,0.0
+118,Orizaba,False,1.0,0.0
+96,Landero y Coss,False,0.0,0.0
+18,Aquila,False,1.0,0.0
+35,Citlaltépetl,False,1.0,1.0
+36,Coacoatzintla,False,0.0,0.0
+37,Coahuitlán,True,1.0,0.0
+85,Ixtaczoquitlán,True,3.0,0.0
+84,Ixmatlahuacan,False,0.0,0.0
+83,Ixhuatlán de Madero,True,1.0,0.0
+82,Ixhuatlán del Sureste,False,0.0,0.0
+81,Ixhuatlancillo,True,0.0,0.0
+38,Coatepec,True,3.0,2.0
+39,Coatzacoalcos,False,3.0,0.0
+40,Coatzintla,True,1.0,1.0
+32,Catemaco,True,6.0,1.0
+80,Ixhuatlán del Café,True,1.0,0.0
+77,Isla,False,5.0,1.0
+76,Ilamatlán,True,0.0,0.0
+63,Chontla,False,0.0,0.0
+62,Chocamán,True,0.0,0.0
+61,Las Choapas,False,9.0,2.0
+13,Naranjos Amatlán,False,1.0,1.0
+14,Amatlán de los Reyes,True,1.0,0.0
+60,Chinampa de Gorostiza,False,0.0,0.0
+45,Cosamaloapan de Carpio,False,4.0,2.0
+57,Chiconquiaco,True,1.0,0.0

@@ -1,0 +1,46 @@
+{
+  "calidad_filas": {
+    "filas_totales": 2336,
+    "faltantes_numericos": 0,
+    "cosechada_mayor_que_sembrada": 0,
+    "cosechada_mas_siniestrada_mayor_que_sembrada": 0,
+    "produccion_sin_cosecha": 0,
+    "cosecha_sin_produccion": 0,
+    "rendimiento_reportado_no_cuadra_1pct": 0,
+    "precio_reportado_no_cuadra_1pct": 0,
+    "sin_cosecha_ni_siniestro": 26
+  },
+  "revision_manual": {
+    "A4_renglones_sin_cosecha_nulo": 26,
+    "A3_atipico_revision": 3,
+    "A5_obs_cero_dudoso": 2
+  },
+  "panel": {
+    "renglones": 2438,
+    "municipios": 106,
+    "anios": [
+      2003,
+      2025
+    ],
+    "renglones_sin_reporte": 173,
+    "municipio_anio_con_riego": 71
+  },
+  "cafetaleros": {
+    "8": 100,
+    "10": 99,
+    "12": 99
+  },
+  "pct_produccion_estatal_cafetaleros_10": 99.87,
+  "cafetaleros_10_huecos": {
+    "renglones": 2277,
+    "sin_reporte": 42,
+    "municipios_con_algun_hueco": 20
+  },
+  "umbral_sensibilidad": {
+    "entran_con_8_no_con_10": [
+      "San Andrés Tuxtla"
+    ],
+    "salen_con_12": []
+  },
+  "totales_filas_vs_panel_iguales": true
+}

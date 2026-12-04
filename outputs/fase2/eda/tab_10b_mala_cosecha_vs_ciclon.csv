@@ -1,0 +1,5 @@
+evento,valor,n,tasa_mala_15,ic95_inf,ic95_sup
+decl_ciclon,0,1344,0.2686,0.246,0.293
+decl_ciclon,1,477,0.2453,0.209,0.286
+decl_ciclon_ant,0,1365,0.2344,0.213,0.258
+decl_ciclon_ant,1,555,0.2847,0.249,0.324

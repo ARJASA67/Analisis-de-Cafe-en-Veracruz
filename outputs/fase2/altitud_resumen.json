@@ -1,0 +1,74 @@
+{
+  "dem": {
+    "mosaicos": 17,
+    "forma": [
+      7200,
+      7200
+    ]
+  },
+  "mapspam": {
+    "archivos": [
+      "spam2020V2r2_global_physical_area/spam2020_V2r2_global_A_COFF_A.tif",
+      "spam2020V2r2_global_physical_area/spam2020_V2r2_global_A_RCOF_A.tif"
+    ],
+    "ha_en_ventana": 289760.6
+  },
+  "contraste_siap_2020": {
+    "municipios_siap_con_cafe": 100,
+    "de_ellos_sin_cafe_mapspam": [
+      "30137",
+      "30171"
+    ],
+    "ha_siap": 144598.4,
+    "ha_mapspam_en_veracruz": 132002.0,
+    "spearman_ha": 0.563,
+    "pct_ha_mapspam_en_cafetaleros": 47.2,
+    "franja_m": [
+      300.0,
+      1800.0
+    ],
+    "cafetaleros_sin_cafe_en_franja": [
+      "30116",
+      "30137",
+      "30142",
+      "30144"
+    ],
+    "cafetaleros_franja_pct_mediana": 78.8,
+    "cafetaleros_franja_pct_menor_50": [
+      "30003",
+      "30037",
+      "30040",
+      "30042",
+      "30050",
+      "30051",
+      "30053",
+      "30064",
+      "30066",
+      "30072",
+      "30073",
+      "30079",
+      "30083",
+      "30086",
+      "30092",
+      "30101",
+      "30102",
+      "30104",
+      "30106",
+      "30109",
+      "30110",
+      "30114",
+      "30116",
+      "30117",
+      "30124",
+      "30142",
+      "30144",
+      "30159",
+      "30173",
+      "30183",
+      "30192",
+      "30203"
+    ],
+    "cafetaleros_dif_mediana_vs_media_municipio_m": 0.0
+  },
+  "municipios_con_cafe_mapspam": 207
+}

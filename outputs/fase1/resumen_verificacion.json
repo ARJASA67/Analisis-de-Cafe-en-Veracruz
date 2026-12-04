@@ -1,0 +1,430 @@
+{
+  "integridad": {
+    "ok": 935
+  },
+  "archivos_por_fuente": {
+    "Banco Mundial": 2,
+    "Banxico (SIE)": 2,
+    "CENAPRED": 1,
+    "CNPC datos.gob.mx": 2,
+    "CONAPO": 3,
+    "FRED (Fed H.10)": 2,
+    "FRED (OCDE)": 1,
+    "INEGI (BIE)": 1,
+    "INEGI Censo 2020": 1,
+    "INEGI Censo Agropecuario 2022": 5,
+    "INEGI Marco Geoestadístico": 1,
+    "Observatorio UV": 19,
+    "SIAP": 24,
+    "SMN CONAGUA": 379,
+    "TerraClimate": 360,
+    "UNAM ICAyCC UNIATMOS": 132
+  },
+  "bytes_total": 569831131,
+  "siap_variantes_encabezado": {
+    "Anio,Idestado,Nomestado,Idddr,Nomddr,Idcader,Nomcader,Idmuni...": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ]
+  },
+  "siap_modalidades": [
+    "Temporal",
+    "Riego"
+  ],
+  "siap_cultivo": [
+    "Café cereza"
+  ],
+  "siap_anios": [
+    2003,
+    2025
+  ],
+  "siap_produccion_t": {
+    "2003": 343912,
+    "2004": 396692,
+    "2005": 323313,
+    "2006": 318061,
+    "2007": 304781,
+    "2008": 290752,
+    "2009": 318745,
+    "2010": 373726,
+    "2011": 335483,
+    "2012": 369455,
+    "2013": 365333,
+    "2014": 353697,
+    "2015": 276055,
+    "2016": 192341,
+    "2017": 194433,
+    "2018": 209769,
+    "2019": 217633,
+    "2020": 234583,
+    "2021": 229849,
+    "2022": 242805,
+    "2023": 253781,
+    "2024": 256460,
+    "2025": 267792
+  },
+  "municipios_con_cafe_alguna_vez": 106,
+  "municipios_cafetaleros_umbral": {
+    "8": 100,
+    "10": 99,
+    "12": 99
+  },
+  "siap_municipio_anio_con_mas_de_una_fila": 71,
+  "cuadre_uv": {
+    "pares_municipio_anio": 1839,
+    "pares_dentro_0.5pct": 1839,
+    "anios_total_dentro_0.5pct": 19,
+    "anios_comparados": 19,
+    "nombres_solo_en_uv": [
+      "Acajete",
+      "Acatlán",
+      "Altotonga",
+      "Apazapan",
+      "Atzacan",
+      "Banderilla",
+      "Citlaltépetl",
+      "Coatzintla",
+      "Cuitláhuac",
+      "Espinal",
+      "Fuente: Servicio de Información Agroalimentaria y Pesquera (SIAP), Secretaría de Agricultura y Desarrollo Rural, Gobierno Federal.",
+      "Huiloapan de Cuauhtémoc",
+      "Ixhuacán de Los Reyes",
+      "Ixhuatlancillo",
+      "Jalacingo",
+      "Las Minas",
+      "Mariano Escobedo",
+      "Nogales",
+      "Papantla",
+      "Perote"
+    ],
+    "nombres_solo_en_siap": [
+      "Puente Nacional"
+    ]
+  },
+  "cuadre_estatal_uv": {
+    "2003": {
+      "estatal_uv": 343911.67,
+      "suma_mun_siap": 343912,
+      "dif_rel": 0.0
+    },
+    "2004": {
+      "estatal_uv": 396692.24000000005,
+      "suma_mun_siap": 396692,
+      "dif_rel": -0.0
+    },
+    "2005": {
+      "estatal_uv": 323312.87,
+      "suma_mun_siap": 323313,
+      "dif_rel": 0.0
+    },
+    "2006": {
+      "estatal_uv": 318060.62999999995,
+      "suma_mun_siap": 318061,
+      "dif_rel": 0.0
+    },
+    "2007": {
+      "estatal_uv": 304780.62,
+      "suma_mun_siap": 304781,
+      "dif_rel": 0.0
+    },
+    "2008": {
+      "estatal_uv": 290751.63999999996,
+      "suma_mun_siap": 290752,
+      "dif_rel": 0.0
+    },
+    "2009": {
+      "estatal_uv": 318745.16,
+      "suma_mun_siap": 318745,
+      "dif_rel": -0.0
+    },
+    "2010": {
+      "estatal_uv": 373725.62,
+      "suma_mun_siap": 373726,
+      "dif_rel": 0.0
+    },
+    "2011": {
+      "estatal_uv": 335482.9999999999,
+      "suma_mun_siap": 335483,
+      "dif_rel": 0.0
+    },
+    "2012": {
+      "estatal_uv": 369455.2099999999,
+      "suma_mun_siap": 369455,
+      "dif_rel": -0.0
+    },
+    "2013": {
+      "estatal_uv": 365333.4399999999,
+      "suma_mun_siap": 365333,
+      "dif_rel": -0.0
+    },
+    "2014": {
+      "estatal_uv": 353697.22000000015,
+      "suma_mun_siap": 353697,
+      "dif_rel": -0.0
+    },
+    "2015": {
+      "estatal_uv": 276054.71,
+      "suma_mun_siap": 276055,
+      "dif_rel": 0.0
+    },
+    "2016": {
+      "estatal_uv": 192341.14999999997,
+      "suma_mun_siap": 192341,
+      "dif_rel": -0.0
+    },
+    "2017": {
+      "estatal_uv": 194432.56999999998,
+      "suma_mun_siap": 194433,
+      "dif_rel": 0.0
+    },
+    "2018": {
+      "estatal_uv": 209768.53000000006,
+      "suma_mun_siap": 209769,
+      "dif_rel": 0.0
+    },
+    "2019": {
+      "estatal_uv": 217633.05999999997,
+      "suma_mun_siap": 217633,
+      "dif_rel": -0.0
+    },
+    "2020": {
+      "estatal_uv": 234583.31000000003,
+      "suma_mun_siap": 234583,
+      "dif_rel": -0.0
+    },
+    "2021": {
+      "estatal_uv": 229849.01999999987,
+      "suma_mun_siap": 229849,
+      "dif_rel": -0.0
+    }
+  },
+  "smn": {
+    "estaciones": 379,
+    "operando": 126,
+    "con_70pct_lluvia_y_tmax_2003_2025": 77,
+    "municipios_cafetaleros": 99,
+    "cafetaleros_con_alguna_estacion": 68,
+    "cafetaleros_con_estacion_util": 19,
+    "cobertura_pedida_prd": [
+      {
+        "nomgeo": "Zongolica",
+        "estaciones_total": 1.0,
+        "estaciones_utiles_70pct": 0.0
+      },
+      {
+        "nomgeo": "Huatusco",
+        "estaciones_total": 3.0,
+        "estaciones_utiles_70pct": 1.0
+      },
+      {
+        "nomgeo": "Córdoba",
+        "estaciones_total": 2.0,
+        "estaciones_utiles_70pct": 0.0
+      },
+      {
+        "nomgeo": "Atzalan",
+        "estaciones_total": 2.0,
+        "estaciones_utiles_70pct": 0.0
+      },
+      {
+        "nomgeo": "Coatepec",
+        "estaciones_total": 3.0,
+        "estaciones_utiles_70pct": 2.0
+      }
+    ]
+  },
+  "terraclimate": {
+    "def": {
+      "archivos": 45,
+      "anios": [
+        1981,
+        2025
+      ],
+      "archivos_sin_12_meses": 0,
+      "malla": [
+        163,
+        154
+      ],
+      "pct_celdas_sin_dato": 47.6,
+      "media_ultimo_anio": 29.74
+    },
+    "pdsi": {
+      "archivos": 45,
+      "anios": [
+        1981,
+        2025
+      ],
+      "archivos_sin_12_meses": 0,
+      "malla": [
+        163,
+        154
+      ],
+      "pct_celdas_sin_dato": 47.6,
+      "media_ultimo_anio": 1.4
+    },
+    "pet": {
+      "archivos": 45,
+      "anios": [
+        1981,
+        2025
+      ],
+      "archivos_sin_12_meses": 0,
+      "malla": [
+        163,
+        154
+      ],
+      "pct_celdas_sin_dato": 47.6,
+      "media_ultimo_anio": 106.73
+    },
+    "ppt": {
+      "archivos": 45,
+      "anios": [
+        1981,
+        2025
+      ],
+      "archivos_sin_12_meses": 0,
+      "malla": [
+        163,
+        154
+      ],
+      "pct_celdas_sin_dato": 47.6,
+      "media_ultimo_anio": 144.05
+    },
+    "soil": {
+      "archivos": 45,
+      "anios": [
+        1981,
+        2025
+      ],
+      "archivos_sin_12_meses": 0,
+      "malla": [
+        163,
+        154
+      ],
+      "pct_celdas_sin_dato": 47.6,
+      "media_ultimo_anio": 111.11
+    },
+    "tmax": {
+      "archivos": 45,
+      "anios": [
+        1981,
+        2025
+      ],
+      "archivos_sin_12_meses": 0,
+      "malla": [
+        163,
+        154
+      ],
+      "pct_celdas_sin_dato": 47.6,
+      "media_ultimo_anio": 26.76
+    },
+    "tmin": {
+      "archivos": 45,
+      "anios": [
+        1981,
+        2025
+      ],
+      "archivos_sin_12_meses": 0,
+      "malla": [
+        163,
+        154
+      ],
+      "pct_celdas_sin_dato": 47.6,
+      "media_ultimo_anio": 17.21
+    },
+    "vpd": {
+      "archivos": 45,
+      "anios": [
+        1981,
+        2025
+      ],
+      "archivos_sin_12_meses": 0,
+      "malla": [
+        163,
+        154
+      ],
+      "pct_celdas_sin_dato": 47.6,
+      "media_ultimo_anio": 0.79
+    }
+  },
+  "unam_capas_meses": {
+    "chg_4_5_prec_cercano_raster": 12,
+    "chg_4_5_tmax_cercano_raster": 12,
+    "chg_4_5_tmin_cercano_raster": 12,
+    "chg_8_5_prec_cercano_raster": 12,
+    "chg_8_5_tmax_cercano_raster": 12,
+    "chg_8_5_tmin_cercano_raster": 12,
+    "cn_prec_raster": 12,
+    "cn_tmax_raster": 12,
+    "cn_tmaxtmax_raster": 12,
+    "cn_tmin_raster": 12,
+    "cn_tmintmin_raster": 12
+  },
+  "ca2022_cafe_veracruz": {
+    "up_con_cafe": 94141,
+    "sup_cosechada_ha": 132357.5,
+    "produccion_t": 299487.0,
+    "municipios_con_fila": 181,
+    "cafetaleros_siap_presentes": 89,
+    "suma_municipal_t": 299487.0,
+    "tablas_en_upagro": 78
+  },
+  "conapo_municipios_veracruz": 212,
+  "iter_renglones_municipales": 212,
+  "banco_mundial_cafe": {
+    "Coffee, Arabica": {
+      "desde": "1960M01",
+      "hasta": "2026M10",
+      "ultimo_usd_kg": 7.4
+    },
+    "Coffee, Robusta": {
+      "desde": "1960M01",
+      "hasta": "2026M10",
+      "ultimo_usd_kg": 3.63
+    }
+  },
+  "tipo_cambio_mensual": [
+    "1993-11-01",
+    "2026-11-01",
+    18.7061
+  ],
+  "inpc_mensual": [
+    "1969-01-01",
+    "2024-07-01"
+  ],
+  "inpc_inegi": {
+    "archivo": "INEGI_INPC_910392_mensual_corte_2026-12.json",
+    "desde": "1969-01",
+    "hasta": "2026-10",
+    "ultimo": 147.026,
+    "meses_comunes_fred": 655,
+    "dif_max_inflacion_anual_pp": 0.0
+  },
+  "fix_mensual_banxico": {
+    "archivo": "BANXICO_FIX_SF17908_mensual_corte_2026-12.json",
+    "desde": "1991-01-01",
+    "hasta": "2026-11-01",
+    "n": 431,
+    "ultimo": 18.9643,
+    "meses_comunes_fred_h10": 397,
+    "dif_media_vs_h10_pct": 0.084,
+    "dif_max_vs_h10_pct": 2.255
+  },
+  "fix_diario_banxico": {
+    "archivo": "BANXICO_FIX_SF43718_diario_corte_2026-12.json",
+    "desde": "1991-11-12",
+    "hasta": "2026-12-01",
+    "n": 8810,
+    "ultimo": 19.6533
+  },
+  "cenapred_eventos_veracruz": {
+    "total": 780,
+    "anios": [
+      2000,
+      2024
+    ]
+  }
+}

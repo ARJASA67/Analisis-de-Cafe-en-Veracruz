@@ -1,0 +1,406 @@
+{
+  "ca2022": {
+    "municipios": 212,
+    "con_cafe": 181,
+    "cafe_up_confidencial": 22,
+    "cafe_produccion_t_estatal_munis": 299487.0,
+    "columnas": 86
+  },
+  "iter2020": {
+    "municipios": 212,
+    "localidades": 19845,
+    "localidades_sin_poblacion": 0
+  },
+  "conapo": {
+    "2010": 212,
+    "2015": 212,
+    "2020": 212
+  },
+  "mercado": {
+    "anios": [
+      1991,
+      2026
+    ],
+    "renglones": 36,
+    "anios_con_ciclo_completo": [
+      1992,
+      2026
+    ],
+    "ultimo_mes_bm": "2026-10-01",
+    "ultimo_mes_fix": "2026-11-01"
+  },
+  "cenapred": {
+    "cobertura": [
+      2000,
+      2024
+    ],
+    "eventos_veracruz": 780,
+    "eventos_naturales": 426,
+    "naturales_multiestado": 2,
+    "tipos_excluidos": {
+      "Accidente de transporte": 207,
+      "Explosión": 54,
+      "Incendio urbano": 26,
+      "Fuga": 25,
+      "Derrame": 18,
+      "Accidente de trabajo": 7,
+      "Accidente de Transporte": 4,
+      "Sin clasificación": 3,
+      "Sismo": 2,
+      "Accidente urbano": 2,
+      "Epidemia": 1,
+      "Bloqueo": 1,
+      "Amenaza de bomba": 1,
+      "Accidente Aéreo": 1,
+      "Concentración masiva de población": 1,
+      "Flamazo": 1
+    },
+    "eventos_sin_municipio_reconocido": 111,
+    "asignaciones_municipio_evento": 2229
+  },
+  "declaratorias": {
+    "desastre": {
+      "nacional": 122,
+      "anio_reparado": 0,
+      "sin_anio": 0,
+      "cobertura": [
+        2019,
+        2024
+      ],
+      "veracruz": 19
+    },
+    "emergencia": {
+      "nacional": 194,
+      "anio_reparado": 3,
+      "sin_anio": 1,
+      "cobertura": [
+        2018,
+        2024
+      ],
+      "veracruz": 20
+    }
+  },
+  "ciclones_dof": {
+    "declaratorias": [
+      {
+        "evento": "dean",
+        "anio": 2007,
+        "tipo": "desastre",
+        "municipios_titulo": 66,
+        "reconocidos": 66
+      },
+      {
+        "evento": "karl",
+        "anio": 2010,
+        "tipo": "emergencia",
+        "municipios_titulo": 17,
+        "reconocidos": 17
+      },
+      {
+        "evento": "karl",
+        "anio": 2010,
+        "tipo": "emergencia",
+        "municipios_titulo": 62,
+        "reconocidos": 62
+      },
+      {
+        "evento": "karl",
+        "anio": 2010,
+        "tipo": "emergencia",
+        "municipios_titulo": 3,
+        "reconocidos": 3
+      },
+      {
+        "evento": "matthew",
+        "anio": 2010,
+        "tipo": "emergencia",
+        "municipios_titulo": 1,
+        "reconocidos": 1
+      },
+      {
+        "evento": "arlene",
+        "anio": 2011,
+        "tipo": "emergencia",
+        "municipios_titulo": 53,
+        "reconocidos": 53
+      },
+      {
+        "evento": "ernesto",
+        "anio": 2012,
+        "tipo": "emergencia",
+        "municipios_titulo": 40,
+        "reconocidos": 40
+      },
+      {
+        "evento": "ernesto",
+        "anio": 2012,
+        "tipo": "emergencia",
+        "municipios_titulo": 27,
+        "reconocidos": 27
+      },
+      {
+        "evento": "katia",
+        "anio": 2017,
+        "tipo": "desastre",
+        "municipios_titulo": 73,
+        "reconocidos": 73
+      },
+      {
+        "evento": "katia",
+        "anio": 2017,
+        "tipo": "emergencia",
+        "municipios_titulo": 29,
+        "reconocidos": 29
+      },
+      {
+        "evento": "katia",
+        "anio": 2017,
+        "tipo": "emergencia",
+        "municipios_titulo": 11,
+        "reconocidos": 11
+      }
+    ],
+    "municipio_evento_tipo": 382
+  },
+  "declaratorias_atlas": {
+    "cobertura": [
+      2000,
+      2024
+    ],
+    "filas": 5631,
+    "duplicadas_quitadas": 4,
+    "inicio_despues_de_publicacion": 21,
+    "por_tipo": {
+      "emergencia": 3066,
+      "desastre": 2290,
+      "contingencia": 271
+    },
+    "por_grupo": {
+      "lluvia": 2322,
+      "ciclon": 2261,
+      "frio": 471,
+      "otro": 340,
+      "sequia": 233
+    },
+    "validacion_dof": [
+      {
+        "evento": "arlene",
+        "anio": 2011,
+        "tipo": "emergencia",
+        "dof": 53,
+        "sistema_consulta": 77,
+        "en_ambos": 53
+      },
+      {
+        "evento": "dean",
+        "anio": 2007,
+        "tipo": "desastre",
+        "dof": 66,
+        "sistema_consulta": 120,
+        "en_ambos": 62
+      },
+      {
+        "evento": "ernesto",
+        "anio": 2012,
+        "tipo": "emergencia",
+        "dof": 67,
+        "sistema_consulta": 98,
+        "en_ambos": 67
+      },
+      {
+        "evento": "karl",
+        "anio": 2010,
+        "tipo": "emergencia",
+        "dof": 82,
+        "sistema_consulta": 82,
+        "en_ambos": 82
+      },
+      {
+        "evento": "katia",
+        "anio": 2017,
+        "tipo": "desastre",
+        "dof": 73,
+        "sistema_consulta": 73,
+        "en_ambos": 73
+      },
+      {
+        "evento": "katia",
+        "anio": 2017,
+        "tipo": "emergencia",
+        "dof": 40,
+        "sistema_consulta": 40,
+        "en_ambos": 40
+      },
+      {
+        "evento": "matthew",
+        "anio": 2010,
+        "tipo": "emergencia",
+        "dof": 1,
+        "sistema_consulta": 1,
+        "en_ambos": 1
+      }
+    ],
+    "ciclon_agregado_por_dof": [
+      {
+        "cvegeo": "30096",
+        "anio": 2007,
+        "tipo": "desastre"
+      },
+      {
+        "cvegeo": "30133",
+        "anio": 2007,
+        "tipo": "desastre"
+      },
+      {
+        "cvegeo": "30183",
+        "anio": 2007,
+        "tipo": "desastre"
+      },
+      {
+        "cvegeo": "30211",
+        "anio": 2007,
+        "tipo": "desastre"
+      }
+    ],
+    "acuerdo_cnpc": {
+      "desastre": {
+        "anios": [
+          2019,
+          2024
+        ],
+        "municipio_anio": 1272,
+        "coinciden": 0.9992,
+        "con_declaratoria_cnpc": 208,
+        "con_declaratoria_atlas": 207,
+        "solo_cnpc": 1,
+        "solo_atlas": 0
+      },
+      "emergencia": {
+        "anios": [
+          2018,
+          2024
+        ],
+        "municipio_anio": 1484,
+        "coinciden": 0.9319,
+        "con_declaratoria_cnpc": 106,
+        "con_declaratoria_atlas": 205,
+        "solo_cnpc": 1,
+        "solo_atlas": 100
+      }
+    }
+  },
+  "eventos": {
+    "cobertura_cenapred": [
+      2000,
+      2024
+    ],
+    "cobertura_declaratorias": {
+      "desastre": [
+        2019,
+        2024
+      ],
+      "emergencia": [
+        2018,
+        2024
+      ]
+    },
+    "fragmentos_no_encontrados": 22
+  },
+  "panel_completo": {
+    "renglones": 2438,
+    "columnas": 343,
+    "por_bloque": {
+      "estructura_productiva": 86,
+      "social": 75,
+      "clima": 51,
+      "clima_anterior": 51,
+      "eventos": 28,
+      "produccion": 21,
+      "mercado": 16,
+      "geografia": 10,
+      "llave": 5
+    },
+    "cafetaleros_10": 99,
+    "cafetaleros_sin_cafe_en_ca2022": [],
+    "ca2022_vs_siap_2022_cafetaleros_t": {
+      "ca2022": 298134.5,
+      "siap": 242594.8,
+      "correlacion_municipal": 0.739,
+      "razon_mediana_ca_siap": 0.913,
+      "sup_cosechada_ca_entre_siap": 1.03,
+      "municipios_razon_fuera_de_1/3_a_3": {
+        "Mariano Escobedo": 0.0,
+        "Apazapan": 0.01,
+        "Texcatepec": 0.02,
+        "Huiloapan de Cuauhtémoc": 0.02,
+        "Tlachichilco": 0.03,
+        "Río Blanco": 0.11,
+        "Coatzintla": 0.14,
+        "Oluta": 0.15,
+        "Ilamatlán": 0.16,
+        "Ixhuatlán de Madero": 0.16,
+        "Nautla": 0.17,
+        "Acatlán": 0.18,
+        "Filomeno Mata": 0.2,
+        "Coyutla": 0.2,
+        "Chumatlán": 0.23,
+        "Zontecomatlán de López y Fuentes": 0.24,
+        "Mecayapan": 0.26,
+        "Catemaco": 0.27,
+        "Coxquihui": 0.27,
+        "Coahuitlán": 0.29,
+        "Cuitláhuac": 0.3,
+        "Yanga": 0.3,
+        "San Andrés Tenejapan": 0.3,
+        "Zozocolco de Hidalgo": 0.31,
+        "Juchique de Ferrer": 0.31,
+        "Soteapan": 0.32,
+        "Ixhuacán de los Reyes": 3.06,
+        "Tepetlán": 3.11,
+        "Coscomatepec": 3.21,
+        "Tlacotepec de Mejía": 3.23,
+        "Amatlán de los Reyes": 4.27,
+        "Tonayán": 6.05,
+        "Tlilapan": 6.5,
+        "Fortín": 6.82,
+        "Rafael Delgado": 16.26,
+        "Córdoba": 16.4,
+        "Ixtaczoquitlán": 44.0
+      }
+    },
+    "cafetaleros_up_cafe_confidencial_ca2022": [
+      "Cuitláhuac",
+      "Mariano Escobedo"
+    ],
+    "columnas_con_mas_de_20pct_faltante_cafetaleros": [
+      "exp_smn_dias_tmax30_anual",
+      "smn_tmax_abs_anual",
+      "smn_tmin_abs_anual",
+      "exp_smn_dias_tmax30_prim",
+      "smn_tmax_abs_prim",
+      "smn_tmin_abs_prim",
+      "exp_smn_dias_tmax30_mam",
+      "smn_tmax_abs_mam",
+      "smn_tmin_abs_mam",
+      "exp_smn_dias_tmax30_fmam",
+      "smn_tmax_abs_fmam",
+      "smn_tmin_abs_fmam",
+      "ant_exp_smn_dias_tmax30_anual",
+      "ant_smn_tmax_abs_anual",
+      "ant_smn_tmin_abs_anual",
+      "ant_exp_smn_dias_tmax30_prim",
+      "ant_smn_tmax_abs_prim",
+      "ant_smn_tmin_abs_prim",
+      "ant_exp_smn_dias_tmax30_mam",
+      "ant_smn_tmax_abs_mam",
+      "ant_smn_tmin_abs_mam",
+      "ant_exp_smn_dias_tmax30_fmam",
+      "ant_smn_tmax_abs_fmam",
+      "ant_smn_tmin_abs_fmam",
+      "dec_desastre_n",
+      "dec_desastre_hidro_n",
+      "dec_emergencia_n",
+      "dec_emergencia_hidro_n"
+    ]
+  }
+}

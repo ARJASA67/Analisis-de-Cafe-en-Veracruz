@@ -1,0 +1,27 @@
+anio,cvegeo,cve_mun,nommunicipio,idddr,nomddr,nommodalidad,sembrada_ha,cosechada_ha,siniestrada_ha,produccion_t,rendimiento_t_ha,precio_pesos_t,valor_pesos,faltantes_numericos,cosechada_mayor_que_sembrada,cosechada_mas_siniestrada_mayor_que_sembrada,produccion_sin_cosecha,cosecha_sin_produccion,rendimiento_reportado_no_cuadra_1pct,precio_reportado_no_cuadra_1pct,sin_cosecha_ni_siniestro
+2003,30003,3,Acayucan,176,Jáltipan,Temporal,130.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30037,37,Coahuitlán,169,Martínez de la Torre,Temporal,500.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30050,50,Coxquihui,169,Martínez de la Torre,Temporal,550.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30051,51,Coyutla,169,Martínez de la Torre,Temporal,800.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30064,64,Chumatlán,169,Martínez de la Torre,Temporal,200.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30067,67,Filomeno Mata,169,Martínez de la Torre,Temporal,350.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30103,103,Mecatlán,169,Martínez de la Torre,Temporal,820.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30142,142,San Juan Evangelista,176,Jáltipan,Temporal,50.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30144,144,Sayula de Alemán,176,Jáltipan,Temporal,80.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2003,30203,203,Zozocolco de Hidalgo,169,Martínez de la Torre,Temporal,450.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2004,30017,17,Apazapan,170,Coatepec,Temporal,3.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2005,30037,37,Coahuitlán,169,Martínez de la Torre,Temporal,500.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2005,30050,50,Coxquihui,169,Martínez de la Torre,Temporal,550.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2005,30051,51,Coyutla,169,Martínez de la Torre,Temporal,800.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2005,30064,64,Chumatlán,169,Martínez de la Torre,Temporal,200.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2005,30067,67,Filomeno Mata,169,Martínez de la Torre,Temporal,350.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2005,30103,103,Mecatlán,169,Martínez de la Torre,Temporal,820.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2005,30203,203,Zozocolco de Hidalgo,169,Martínez de la Torre,Temporal,450.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2010,30035,35,Citlaltépetl,178,Pánuco,Temporal,135.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2011,30035,35,Citlaltépetl,178,Pánuco,Temporal,270.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2012,30035,35,Citlaltépetl,178,Pánuco,Temporal,32.6,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2013,30035,35,Citlaltépetl,178,Pánuco,Temporal,37.6,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2014,30035,35,Citlaltépetl,178,Pánuco,Temporal,37.6,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2015,30035,35,Citlaltépetl,178,Pánuco,Temporal,37.6,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2020,30134,134,Puente Nacional,172,La Antigua,Temporal,150.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True
+2021,30134,134,Puente Nacional,172,La Antigua,Temporal,140.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False,False,False,True

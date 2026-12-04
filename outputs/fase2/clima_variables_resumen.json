@@ -1,0 +1,176 @@
+{
+  "extremos_revisados": [
+    {
+      "clave": "30008",
+      "fecha": "2004-12-28",
+      "variable": "TMIN",
+      "valor_smn": "-7.0",
+      "veredicto": "plausible"
+    },
+    {
+      "clave": "30008",
+      "fecha": "2004-12-29",
+      "variable": "TMIN",
+      "valor_smn": "-7.0",
+      "veredicto": "plausible"
+    },
+    {
+      "clave": "30012",
+      "fecha": "2010-11-06",
+      "variable": "TMIN",
+      "valor_smn": "-4.0",
+      "veredicto": "plausible"
+    },
+    {
+      "clave": "30148",
+      "fecha": "2013-04-19",
+      "variable": "TMAX",
+      "valor_smn": "48.0",
+      "veredicto": "dudoso"
+    }
+  ],
+  "renglones": 4770,
+  "columnas": 55,
+  "experimentales": [
+    "exp_smn_dias_tmax30_anual",
+    "exp_smn_dias_tmax30_prim",
+    "exp_smn_dias_tmax30_mam",
+    "exp_smn_dias_tmax30_fmam"
+  ],
+  "ventanas": {
+    "prim": "Primavera del calendario, 21 de marzo al 20 de junio",
+    "mam": "Marzo a mayo",
+    "fmam": "Febrero a mayo"
+  },
+  "tc_faltantes": 0,
+  "cafetaleros_2003_2025": {
+    "renglones": 2277,
+    "municipios_con_dias30_algun_anio": 43,
+    "renglones_con_dias30_anual": 610,
+    "renglones_con_dias30_prim": 630,
+    "renglones_con_dias30_mam": 636,
+    "renglones_con_dias30_fmam": 636
+  },
+  "descriptivos_cafetaleros_2003_2025": {
+    "ppt_anual": {
+      "count": 2277.0,
+      "mean": 1867.79,
+      "std": 437.14,
+      "min": 718.54,
+      "25%": 1554.31,
+      "50%": 1843.53,
+      "75%": 2124.49,
+      "max": 4072.94
+    },
+    "tmax_max_anual": {
+      "count": 2277.0,
+      "mean": 27.96,
+      "std": 3.69,
+      "min": 19.6,
+      "25%": 24.93,
+      "50%": 28.11,
+      "75%": 30.64,
+      "max": 38.95
+    },
+    "tmin_min_anual": {
+      "count": 2277.0,
+      "mean": 12.19,
+      "std": 3.44,
+      "min": 3.49,
+      "25%": 9.47,
+      "50%": 12.29,
+      "75%": 14.79,
+      "max": 19.98
+    },
+    "ppt_prim": {
+      "count": 2277.0,
+      "mean": 371.41,
+      "std": 112.48,
+      "min": 101.07,
+      "25%": 290.37,
+      "50%": 364.41,
+      "75%": 449.34,
+      "max": 825.54
+    },
+    "ppt_mam": {
+      "count": 2277.0,
+      "mean": 199.0,
+      "std": 83.1,
+      "min": 10.12,
+      "25%": 136.61,
+      "50%": 193.63,
+      "75%": 247.04,
+      "max": 514.84
+    },
+    "ppt_fmam": {
+      "count": 2277.0,
+      "mean": 240.32,
+      "std": 91.22,
+      "min": 30.56,
+      "25%": 169.75,
+      "50%": 237.29,
+      "75%": 294.6,
+      "max": 572.47
+    },
+    "tmax_max_prim": {
+      "count": 2277.0,
+      "mean": 27.92,
+      "std": 3.68,
+      "min": 19.6,
+      "25%": 24.91,
+      "50%": 28.07,
+      "75%": 30.59,
+      "max": 38.95
+    },
+    "tmax_max_mam": {
+      "count": 2277.0,
+      "mean": 27.82,
+      "std": 3.68,
+      "min": 19.6,
+      "25%": 24.84,
+      "50%": 27.93,
+      "75%": 30.4,
+      "max": 38.95
+    },
+    "tmax_max_fmam": {
+      "count": 2277.0,
+      "mean": 27.82,
+      "std": 3.68,
+      "min": 19.6,
+      "25%": 24.84,
+      "50%": 27.93,
+      "75%": 30.4,
+      "max": 38.95
+    },
+    "exp_smn_dias_tmax30_anual": {
+      "count": 610.0,
+      "mean": 103.86,
+      "std": 94.35,
+      "min": 0.0,
+      "25%": 6.62,
+      "50%": 94.25,
+      "75%": 199.0,
+      "max": 291.0
+    },
+    "smn_tmax_abs_anual": {
+      "count": 610.0,
+      "mean": 36.11,
+      "std": 4.81,
+      "min": 20.0,
+      "25%": 33.0,
+      "50%": 37.0,
+      "75%": 39.86,
+      "max": 48.0
+    },
+    "smn_tmin_abs_anual": {
+      "count": 602.0,
+      "mean": 5.52,
+      "std": 4.43,
+      "min": -7.0,
+      "25%": 2.0,
+      "50%": 6.0,
+      "75%": 9.0,
+      "max": 14.0
+    }
+  }
+}

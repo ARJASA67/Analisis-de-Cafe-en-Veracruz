@@ -1,0 +1,111 @@
+{
+  "tc": {
+    "meses": 540,
+    "desde": "1981-01-01",
+    "hasta": "2025-12-01",
+    "municipios": 106,
+    "celdas_por_municipio": {
+      "count": 106.0,
+      "mean": 31.4,
+      "std": 28.1,
+      "min": 4.0,
+      "25%": 13.0,
+      "50%": 21.5,
+      "75%": 40.5,
+      "max": 152.0
+    },
+    "faltantes": {
+      "ppt": 0,
+      "tmax": 0,
+      "tmin": 0,
+      "pet": 0,
+      "def": 0,
+      "pdsi": 0,
+      "vpd": 0,
+      "soil": 0
+    }
+  },
+  "smn": {
+    "estaciones": 379,
+    "situacion": {
+      "SUSPENDIDA": 253,
+      "OPERANDO": 126
+    },
+    "meses_atipicos": {
+      "ppt": 925,
+      "tmax": 544,
+      "tmin": 1101
+    },
+    "meses_atipicos_2003_2025": {
+      "ppt": 206,
+      "tmax": 96,
+      "tmin": 251
+    },
+    "fuera_de_veracruz_o_sin_municipio": 2,
+    "utiles_70": 77,
+    "control_calidad_diario": {
+      "fuera_de_rango": 17,
+      "tmax_menor_que_tmin": 0,
+      "dias": 4246419
+    },
+    "regla_mes_valido": "faltan <= 3 días"
+  },
+  "excluidas_de_validacion": {
+    "30340": "salto de instrumento frente a ERA5 (+4 °C hasta 2011, +10 °C desde 2012); municipio no cafetalero"
+  },
+  "validacion_estaciones": {
+    "estaciones": 76,
+    "ppt": {
+      "mediana_r": 0.824,
+      "mediana_sesgo": 12.0,
+      "mediana_mae": 49.44
+    },
+    "tmax": {
+      "mediana_r": 0.931,
+      "mediana_sesgo": -1.27,
+      "mediana_mae": 1.62
+    },
+    "tmin": {
+      "mediana_r": 0.96,
+      "mediana_sesgo": 1.63,
+      "mediana_mae": 1.69
+    },
+    "cafetaleras": {
+      "estaciones": 29,
+      "ppt": {
+        "mediana_r": 0.829,
+        "mediana_sesgo": 5.49,
+        "mediana_mae": 51.57
+      },
+      "tmax": {
+        "mediana_r": 0.927,
+        "mediana_sesgo": -1.45,
+        "mediana_mae": 1.56
+      },
+      "tmin": {
+        "mediana_r": 0.958,
+        "mediana_sesgo": 1.71,
+        "mediana_mae": 1.71
+      }
+    }
+  },
+  "validacion_municipios_cafetaleros": {
+    "municipios": 19,
+    "ppt": {
+      "mediana_r": 0.838,
+      "mediana_sesgo": 1.46,
+      "mediana_mae": 51.63
+    },
+    "tmax": {
+      "mediana_r": 0.945,
+      "mediana_sesgo": -1.54,
+      "mediana_mae": 2.15
+    },
+    "tmin": {
+      "mediana_r": 0.974,
+      "mediana_sesgo": 1.28,
+      "mediana_mae": 1.33
+    }
+  },
+  "cafetaleros_con_estacion_util": 19
+}

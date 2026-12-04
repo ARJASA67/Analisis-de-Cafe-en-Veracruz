@@ -1,0 +1,18 @@
+# Datos pesados: los crudos se reproducen con scripts/01_recoleccion y se verifican con data/raw/MANIFIESTO.csv
+# (decisión D6, Fase 2): solo se versiona el manifiesto
+data/raw/**
+!data/raw/
+!data/raw/MANIFIESTO.csv
+# Procesados: se regeneran con scripts/02_limpieza
+data/processed/
+data/interim/
+__pycache__/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+*.tmp
+*.tif
+
+# Tokens de API (INEGI, Banxico): nunca se versionan
+.env
