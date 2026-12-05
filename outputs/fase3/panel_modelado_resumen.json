@@ -1,0 +1,162 @@
+{
+  "imputacion": {
+    "imputados": 60,
+    "por_motivo": {
+      "sin_reporte_siap": 42,
+      "sin_cosecha_nulo": 18
+    },
+    "por_anio": {
+      "2003": 24,
+      "2004": 6,
+      "2005": 12,
+      "2006": 6,
+      "2007": 4,
+      "2009": 6,
+      "2011": 1,
+      "2014": 1
+    },
+    "municipios": 30,
+    "metodo_elegido": "efectos_fijos_mas_residuo_interpolado",
+    "validacion_50_reps": {
+      "aleatorio|efectos_fijos_mas_residuo_interpolado": {
+        "mae_t_ha": 0.2915,
+        "mediana_error_pct": 7.7505,
+        "sesgo_t_ha": -0.0122
+      },
+      "aleatorio|efectos_fijos_mun_anio": {
+        "mae_t_ha": 0.4216,
+        "mediana_error_pct": 16.2263,
+        "sesgo_t_ha": -0.0739
+      },
+      "aleatorio|interpolacion_lineal": {
+        "mae_t_ha": 0.2875,
+        "mediana_error_pct": 6.2851,
+        "sesgo_t_ha": -0.0157
+      },
+      "aleatorio|media_del_municipio": {
+        "mae_t_ha": 0.4733,
+        "mediana_error_pct": 17.7941,
+        "sesgo_t_ha": -0.0932
+      },
+      "borde|efectos_fijos_mas_residuo_interpolado": {
+        "mae_t_ha": 0.5161,
+        "mediana_error_pct": 15.263,
+        "sesgo_t_ha": -0.0037
+      },
+      "borde|efectos_fijos_mun_anio": {
+        "mae_t_ha": 0.7477,
+        "mediana_error_pct": 28.1994,
+        "sesgo_t_ha": -0.1141
+      },
+      "borde|interpolacion_lineal": {
+        "mae_t_ha": 0.4961,
+        "mediana_error_pct": 14.2927,
+        "sesgo_t_ha": 0.1522
+      },
+      "borde|media_del_municipio": {
+        "mae_t_ha": 0.8349,
+        "mediana_error_pct": 33.5492,
+        "sesgo_t_ha": -0.4055
+      }
+    },
+    "pct_produccion_imputada_por_anio": {
+      "2003": 3.45,
+      "2004": 0.13,
+      "2005": 2.56,
+      "2006": 0.14,
+      "2007": 0.1,
+      "2009": 2.12,
+      "2011": 0.01,
+      "2014": 0.35
+    },
+    "rend_imputado_mediana": 2.228,
+    "rend_observado_mediana": 1.95
+  },
+  "atipicos": {
+    "total": 166,
+    "bajos": 106,
+    "altos": 60,
+    "por_anio_top": {
+      "2003": 18,
+      "2016": 18,
+      "2008": 14,
+      "2004": 13,
+      "2007": 13
+    }
+  },
+  "mala_cosecha": {
+    "tasa_global_pct": {
+      "mala_10": 29.7,
+      "mala_15": 24.9,
+      "mala_20": 20.6,
+      "mala_10_fija": 46.7,
+      "mala_15_fija": 40.5,
+      "mala_20_fija": 35.0
+    },
+    "n_movil": 1920,
+    "n_fija": 1962,
+    "acuerdo_movil_fija_15_pct": 74.4,
+    "tasa_2020_2025": {
+      "movil": 2.4,
+      "fija": 49.3
+    }
+  },
+  "panel_modelado": {
+    "renglones": 2277,
+    "columnas": 139,
+    "municipios": 99,
+    "clima_columnas": 68,
+    "sin_smn": true,
+    "faltante_clima_pct": 0.0
+  },
+  "corte": {
+    "municipios": 99,
+    "estructural": 20,
+    "social": 12,
+    "clima": 18,
+    "altitud_estimada": [
+      "Oluta",
+      "Los Reyes",
+      "San Juan Evangelista",
+      "Sayula de Alemán"
+    ],
+    "sup_media_estimada": [
+      "Cuitláhuac",
+      "Mariano Escobedo"
+    ],
+    "faltantes": 0
+  },
+  "ca22_vs_siap_2022": {
+    "por_ddr_razon_produccion": {
+      "Coatepec": 1.09,
+      "Fortín": 1.79,
+      "Huayacocotla": 0.11,
+      "Jáltipan": 0.44,
+      "La Antigua": 2.07,
+      "Martínez de la Torre": 0.47,
+      "San Andrés Tuxtla": 0.27,
+      "Tuxpan": 0.14
+    },
+    "por_ddr_razon_cosechada": {
+      "Coatepec": 0.87,
+      "Fortín": 1.33,
+      "Huayacocotla": 0.14,
+      "Jáltipan": 0.54,
+      "La Antigua": 1.48,
+      "Martínez de la Torre": 0.63,
+      "San Andrés Tuxtla": 0.5,
+      "Tuxpan": 0.59
+    },
+    "total_razon_produccion": 1.229
+  },
+  "marginacion": {
+    "media_por_grado": {
+      "Muy alto": 46.57,
+      "Alto": 51.06,
+      "Medio": 53.48,
+      "Bajo": 55.31,
+      "Muy bajo": 57.95
+    },
+    "mayor_indice_menor_marginacion": true
+  }
+}

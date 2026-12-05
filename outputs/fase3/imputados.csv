@@ -1,0 +1,61 @@
+cvegeo,municipio,anio,motivo_imputacion,sembrada_ha,rend_mod_t_ha,cosechada_mod_ha,produccion_mod_t
+30002,Acatlán,2003,sin_reporte_siap,,1.864,16.464,30.695
+30002,Acatlán,2009,sin_reporte_siap,,1.835,17.476,32.069
+30003,Acayucan,2003,sin_cosecha_nulo,130.0,0.798,30.608,24.426
+30010,Altotonga,2009,sin_reporte_siap,,2.017,2360.153,4759.984
+30017,Apazapan,2003,sin_reporte_siap,,2.29,6.413,14.686
+30017,Apazapan,2004,sin_cosecha_nulo,3.0,2.539,3.0,7.616
+30017,Apazapan,2006,sin_reporte_siap,,2.408,6.871,16.543
+30022,Atzacan,2003,sin_reporte_siap,,3.609,893.427,3223.935
+30026,Banderilla,2003,sin_reporte_siap,,1.568,34.368,53.889
+30037,Coahuitlán,2003,sin_cosecha_nulo,500.0,2.346,500.0,1172.764
+30037,Coahuitlán,2005,sin_cosecha_nulo,500.0,2.244,500.0,1121.766
+30040,Coatzintla,2003,sin_reporte_siap,,4.351,23.759,103.375
+30040,Coatzintla,2004,sin_reporte_siap,,4.823,25.538,123.172
+30040,Coatzintla,2005,sin_reporte_siap,,4.37,25.643,112.056
+30040,Coatzintla,2006,sin_reporte_siap,,4.09,25.454,104.117
+30050,Coxquihui,2003,sin_cosecha_nulo,550.0,2.493,383.053,955.007
+30050,Coxquihui,2005,sin_cosecha_nulo,550.0,2.431,413.426,1005.022
+30051,Coyutla,2003,sin_cosecha_nulo,800.0,2.255,800.0,1804.252
+30051,Coyutla,2005,sin_cosecha_nulo,800.0,2.332,800.0,1865.694
+30053,Cuitláhuac,2003,sin_reporte_siap,,2.706,14.607,39.533
+30064,Chumatlán,2003,sin_cosecha_nulo,200.0,2.03,113.227,229.826
+30064,Chumatlán,2005,sin_cosecha_nulo,200.0,2.151,122.205,262.9
+30066,Espinal,2003,sin_reporte_siap,,2.292,62.802,143.953
+30066,Espinal,2004,sin_reporte_siap,,2.541,67.506,171.521
+30066,Espinal,2005,sin_reporte_siap,,2.302,67.782,156.042
+30066,Espinal,2006,sin_reporte_siap,,2.155,67.284,144.987
+30066,Espinal,2007,sin_reporte_siap,,2.107,67.174,141.552
+30067,Filomeno Mata,2003,sin_cosecha_nulo,350.0,2.32,350.0,811.914
+30067,Filomeno Mata,2005,sin_cosecha_nulo,350.0,2.363,350.0,826.964
+30074,Huiloapan de Cuauhtémoc,2003,sin_reporte_siap,,3.157,41.038,129.576
+30079,Ixhuacán de los Reyes,2014,sin_reporte_siap,,2.212,563.286,1245.711
+30081,Ixhuatlancillo,2003,sin_reporte_siap,,3.609,24.315,87.74
+30086,Jalacingo,2009,sin_reporte_siap,,1.857,625.744,1162.021
+30101,Mariano Escobedo,2003,sin_reporte_siap,,3.609,73.824,266.393
+30103,Mecatlán,2003,sin_cosecha_nulo,820.0,2.409,820.0,1975.656
+30103,Mecatlán,2005,sin_cosecha_nulo,820.0,2.415,820.0,1980.334
+30107,Las Minas,2009,sin_reporte_siap,,1.691,159.799,270.146
+30124,Papantla,2003,sin_reporte_siap,,2.406,11.233,27.031
+30124,Papantla,2004,sin_reporte_siap,,2.667,12.074,32.207
+30124,Papantla,2005,sin_reporte_siap,,2.417,12.124,29.301
+30124,Papantla,2006,sin_reporte_siap,,2.262,12.035,27.225
+30124,Papantla,2007,sin_reporte_siap,,2.212,12.015,26.58
+30124,Papantla,2009,sin_reporte_siap,,1.977,11.923,23.567
+30138,Río Blanco,2003,sin_reporte_siap,,3.157,38.611,121.911
+30140,San Andrés Tenejapan,2003,sin_reporte_siap,,1.49,57.804,86.123
+30140,San Andrés Tenejapan,2004,sin_reporte_siap,,1.652,62.133,102.615
+30140,San Andrés Tenejapan,2005,sin_reporte_siap,,1.496,62.388,93.355
+30140,San Andrés Tenejapan,2006,sin_reporte_siap,,1.401,61.929,86.741
+30140,San Andrés Tenejapan,2007,sin_reporte_siap,,1.37,61.828,84.686
+30142,San Juan Evangelista,2003,sin_cosecha_nulo,50.0,0.74,27.037,20.001
+30144,Sayula de Alemán,2003,sin_cosecha_nulo,80.0,0.812,25.471,20.68
+30156,Tatatila,2009,sin_reporte_siap,,1.746,382.661,668.119
+30159,Tehuipango,2003,sin_reporte_siap,,1.49,34.208,50.967
+30159,Tehuipango,2004,sin_reporte_siap,,1.652,36.77,60.727
+30159,Tehuipango,2005,sin_reporte_siap,,1.496,36.92,55.247
+30159,Tehuipango,2006,sin_reporte_siap,,1.401,36.649,51.332
+30159,Tehuipango,2007,sin_reporte_siap,,1.37,36.589,50.116
+30187,Tonayán,2011,sin_reporte_siap,,1.878,21.777,40.895
+30203,Zozocolco de Hidalgo,2003,sin_cosecha_nulo,450.0,2.005,450.0,902.126
+30203,Zozocolco de Hidalgo,2005,sin_cosecha_nulo,450.0,2.186,450.0,983.854

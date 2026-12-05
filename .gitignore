@@ -16,3 +16,6 @@ __pycache__/
 
 # Tokens de API (INEGI, Banxico): nunca se versionan
 .env
+
+# Biblioteca local de R (scripts/03_supuestos/instalar_paquetes.R)
+.r_lib/

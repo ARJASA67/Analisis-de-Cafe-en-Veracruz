@@ -1,0 +1,333 @@
+{
+  "clima_t_vs_t1": {
+    "n": 2217,
+    "ganador": {
+      "ventana": "prim",
+      "clima": "t",
+      "aic": 1105.17
+    },
+    "tabla": [
+      {
+        "ventana": "fmam",
+        "clima": "t y t-1",
+        "delta_aic": 0,
+        "r2_dentro": 0.029
+      },
+      {
+        "ventana": "prim",
+        "clima": "t y t-1",
+        "delta_aic": 2.029,
+        "r2_dentro": 0.028
+      },
+      {
+        "ventana": "prim",
+        "clima": "t",
+        "delta_aic": 3.677,
+        "r2_dentro": 0.022
+      },
+      {
+        "ventana": "mam",
+        "clima": "t y t-1",
+        "delta_aic": 7.658,
+        "r2_dentro": 0.026
+      },
+      {
+        "ventana": "mam",
+        "clima": "t",
+        "delta_aic": 9.066,
+        "r2_dentro": 0.02
+      },
+      {
+        "ventana": "fmam",
+        "clima": "t",
+        "delta_aic": 14.547,
+        "r2_dentro": 0.017
+      },
+      {
+        "ventana": "fmam",
+        "clima": "t-1",
+        "delta_aic": 34.808,
+        "r2_dentro": 0.008
+      },
+      {
+        "ventana": "prim",
+        "clima": "t-1",
+        "delta_aic": 40.084,
+        "r2_dentro": 0.006
+      },
+      {
+        "ventana": "mam",
+        "clima": "t-1",
+        "delta_aic": 40.518,
+        "r2_dentro": 0.006
+      }
+    ],
+    "ambos_mejor_que_ganador": -3.677,
+    "ganador_en_nivel": {
+      "ventana": "prim",
+      "clima": "t"
+    },
+    "t1_menos_t_aic_por_ventana": {
+      "prim": 36.407,
+      "mam": 31.452,
+      "fmam": 20.261
+    },
+    "variables": ["ppt_anual", "tmax_media_anual", "tmin_media_anual", "ppt_prim", "tmax_max_prim", "tmin_min_prim"]
+  },
+  "escala": {
+    "boxcox_lambda": 0.73,
+    "boxcox_ic95": [0.67, 0.8],
+    "incluye_0_log": false,
+    "incluye_1_nivel": false,
+    "residuos_nivel": {
+      "asimetria": -0.143,
+      "curtosis_exceso": 1.54,
+      "shapiro_W": 0.984,
+      "shapiro_p": 7.5e-15
+    },
+    "residuos_log": {
+      "asimetria": -1.527,
+      "curtosis_exceso": 5.374,
+      "shapiro_W": 0.907,
+      "shapiro_p": 7.44e-35
+    }
+  },
+  "diagnosticos": {
+    "modelo": "ln_rend ~ ppt_anual + tmax_media_anual + tmin_media_anual + ppt_prim + tmax_max_prim + tmin_min_prim | municipio + año",
+    "n": 2217,
+    "reset": {
+      "F": 5.333,
+      "p": 0.0049
+    },
+    "shapiro": {
+      "asimetria": -1.527,
+      "curtosis_exceso": 5.374,
+      "shapiro_W": 0.907,
+      "shapiro_p": 7.44e-35
+    },
+    "breusch_pagan": {
+      "BP": 376.271,
+      "p": 9.66e-27
+    },
+    "wooldridge": {
+      "F": 144.928,
+      "p": 2.47e-32
+    },
+    "vif": {
+      "ppt_anual": 1.739,
+      "tmax_media_anual": 1.534,
+      "tmin_media_anual": 1.821,
+      "ppt_prim": 1.777,
+      "tmax_max_prim": 1.356,
+      "tmin_min_prim": 1.631
+    },
+    "vif_max": 1.821,
+    "cook_mayor_4n": 83,
+    "cook_max": 0.017,
+    "leverage_mayor_3p_n": 0
+  },
+  "diagnosticos_nivel": {
+    "reset_p": 4.46e-07,
+    "breusch_pagan_p": 3.48e-46,
+    "wooldridge_p": 3.7e-66,
+    "cook_mayor_4n": 120
+  },
+  "cuadraticos": {
+    "log": {
+      "reset_p": 0.000772,
+      "delta_aic": -5.708
+    },
+    "nivel": {
+      "reset_p": 4.83e-07,
+      "delta_aic": -2.773
+    }
+  },
+  "sensibilidad": {
+    "signo_estable": {
+      "ppt_anual": false,
+      "ppt_prim": true,
+      "tmax_max_prim": true,
+      "tmax_media_anual": false,
+      "tmin_media_anual": true,
+      "tmin_min_prim": true
+    },
+    "significativo_base_agrupado": {
+      "ppt_anual": false,
+      "tmax_media_anual": false,
+      "tmin_media_anual": true,
+      "ppt_prim": true,
+      "tmax_max_prim": true,
+      "tmin_min_prim": true
+    },
+    "ee_cociente_agrupado_vs_iid": {
+      "ppt_anual": 0.936,
+      "tmax_media_anual": 1.254,
+      "tmin_media_anual": 1.096,
+      "ppt_prim": 0.851,
+      "tmax_max_prim": 0.88,
+      "tmin_min_prim": 0.739
+    }
+  },
+  "corte": {
+    "estructural_social": {
+      "variables_iniciales": 32,
+      "casi_identicas": "ca22_pct_prod_pension",
+      "quitadas_msa": [],
+      "variables_finales": 31,
+      "kmo_inicial": 0.76,
+      "kmo_final": 0.76,
+      "bartlett": {
+        "chi2": 2482.066,
+        "gl": 465,
+        "p": 7.78e-272
+      },
+      "vif_max": 29.301,
+      "shapiro_p_menor_0_05": 28,
+      "mardia": {
+        "1": {
+          "Test": "Mardia Skewness",
+          "Statistic": 7415.273,
+          "p.value": "<0.001",
+          "Method": "asymptotic",
+          "MVN": "✗ Not normal"
+        },
+        "2": {
+          "Test": "Mardia Kurtosis",
+          "Statistic": 8.845,
+          "p.value": "<0.001",
+          "Method": "asymptotic",
+          "MVN": "✗ Not normal"
+        }
+      },
+      "henze_zirkler": {
+        "Test": "Henze-Zirkler",
+        "Statistic": 1.001,
+        "p.value": "<0.001",
+        "Method": "asymptotic",
+        "MVN": "✗ Not normal"
+      },
+      "mahalanobis_atipicos": ["Apazapan", "Banderilla", "Coahuitlán", "Colipa", "Chumatlán", "Huayacocotla", "Ixhuatlancillo", "Las Minas", "Los Reyes", "Tatatila", "Tehuipango", "Texcatepec", "Tlacotepec de Mejía", "Tlachichilco", "Tlilapan", "Zentla", "Zontecomatlán de López y Fuentes"],
+      "mahalanobis_n_atipicos": 17
+    },
+    "estructural": {
+      "variables_iniciales": 20,
+      "casi_identicas": [],
+      "quitadas_msa": ["ca22_pct_prob_mano_obra", "ca22_pct_apoyo_gob", "ca22_pct_perd_plaga", "ca22_pct_perd_enfermedad"],
+      "variables_finales": 16,
+      "kmo_inicial": 0.741,
+      "kmo_final": 0.788,
+      "bartlett": {
+        "chi2": 1018.23,
+        "gl": 120,
+        "p": 3.22e-142
+      },
+      "vif_max": 21.152,
+      "shapiro_p_menor_0_05": 15,
+      "mardia": {
+        "1": {
+          "Test": "Mardia Skewness",
+          "Statistic": 1537.804,
+          "p.value": "<0.001",
+          "Method": "asymptotic",
+          "MVN": "✗ Not normal"
+        },
+        "2": {
+          "Test": "Mardia Kurtosis",
+          "Statistic": 7.643,
+          "p.value": "<0.001",
+          "Method": "asymptotic",
+          "MVN": "✗ Not normal"
+        }
+      },
+      "henze_zirkler": {
+        "Test": "Henze-Zirkler",
+        "Statistic": 1.04,
+        "p.value": "<0.001",
+        "Method": "asymptotic",
+        "MVN": "✗ Not normal"
+      },
+      "mahalanobis_atipicos": ["Apazapan", "Coetzala", "Colipa", "Huayacocotla", "Ilamatlán", "Jalcomulco", "Magdalena", "Martínez de la Torre", "Las Minas", "Mixtla de Altamirano", "Omealca", "Paso del Macho", "Los Reyes", "Texcatepec", "Texhuacán", "Tlachichilco", "Vega de Alatorre", "Yanga", "Zacualpan", "Zentla", "Zontecomatlán de López y Fuentes"],
+      "mahalanobis_n_atipicos": 21
+    },
+    "social": {
+      "variables_iniciales": 12,
+      "casi_identicas": "ca22_pct_prod_pension",
+      "quitadas_msa": [],
+      "variables_finales": 11,
+      "kmo_inicial": 0.845,
+      "kmo_final": 0.845,
+      "bartlett": {
+        "chi2": 900.432,
+        "gl": 55,
+        "p": 3.14e-153
+      },
+      "vif_max": 12.36,
+      "shapiro_p_menor_0_05": 10,
+      "mardia": {
+        "1": {
+          "Test": "Mardia Skewness",
+          "Statistic": 755.044,
+          "p.value": "<0.001",
+          "Method": "asymptotic",
+          "MVN": "✗ Not normal"
+        },
+        "2": {
+          "Test": "Mardia Kurtosis",
+          "Statistic": 9.256,
+          "p.value": "<0.001",
+          "Method": "asymptotic",
+          "MVN": "✗ Not normal"
+        }
+      },
+      "henze_zirkler": {
+        "Test": "Henze-Zirkler",
+        "Statistic": 1.141,
+        "p.value": "<0.001",
+        "Method": "asymptotic",
+        "MVN": "✗ Not normal"
+      },
+      "mahalanobis_atipicos": ["Coetzala", "Coxquihui", "Chumatlán", "Filomeno Mata", "Ilamatlán", "Ixhuatlancillo", "Ixhuatlán de Madero", "Magdalena", "Mecatlán", "Mecayapan", "Mixtla de Altamirano", "Los Reyes", "San Andrés Tenejapan", "Soteapan", "Tehuipango", "Tepatlaxco", "Tequila", "Texcatepec", "Texhuacán", "Tlachichilco", "Zongolica", "Zontecomatlán de López y Fuentes", "Zozocolco de Hidalgo"],
+      "mahalanobis_n_atipicos": 23
+    },
+    "clima": {
+      "variables_iniciales": 18,
+      "casi_identicas": ["tmin_media_anual", "tmax_max_fmam", "tmin_min_anual"],
+      "quitadas_msa": "frec_decl_desastre",
+      "variables_finales": 14,
+      "kmo_inicial": 0.683,
+      "kmo_final": 0.691,
+      "bartlett": {
+        "chi2": 1438.554,
+        "gl": 91,
+        "p": 3.4e-241
+      },
+      "vif_max": 19.453,
+      "shapiro_p_menor_0_05": 11,
+      "mardia": {
+        "1": {
+          "Test": "Mardia Skewness",
+          "Statistic": 1621.073,
+          "p.value": "<0.001",
+          "Method": "asymptotic",
+          "MVN": "✗ Not normal"
+        },
+        "2": {
+          "Test": "Mardia Kurtosis",
+          "Statistic": 6.775,
+          "p.value": "<0.001",
+          "Method": "asymptotic",
+          "MVN": "✗ Not normal"
+        }
+      },
+      "henze_zirkler": {
+        "Test": "Henze-Zirkler",
+        "Statistic": 1.43,
+        "p.value": "<0.001",
+        "Method": "asymptotic",
+        "MVN": "✗ Not normal"
+      },
+      "mahalanobis_atipicos": ["Acayucan", "Actopan", "Catemaco", "Coatzintla", "Huayacocotla", "Hueyapan de Ocampo", "Ilamatlán", "Ixhuatlán de Madero", "Jalacingo", "Mecayapan", "Nautla", "Oluta", "Papantla", "San Juan Evangelista", "Sayula de Alemán", "Soteapan", "Texcatepec", "Tezonapa", "Tlachichilco", "Vega de Alatorre", "Zacualpan", "Zontecomatlán de López y Fuentes"],
+      "mahalanobis_n_atipicos": 22
+    }
+  }
+}
