@@ -1,0 +1,286 @@
+{
+  "n": 2217,
+  "municipios": 99,
+  "anios": [2003, 2025],
+  "umbrales": {
+    "candidatos": {
+      "tmax_max_prim": {
+        "umbral": 32.5,
+        "direccion": "arriba",
+        "delta_aic": -2.645,
+        "coef": 0.039,
+        "p_dk": 0.309,
+        "casos": 223,
+        "borde": true,
+        "reset_p": 0.00396,
+        "adoptable": false
+      },
+      "tmax_media_anual": {
+        "umbral": 23,
+        "direccion": "arriba",
+        "delta_aic": -7.534,
+        "coef": -0.086,
+        "p_dk": 0.0666,
+        "casos": 1500,
+        "borde": false,
+        "reset_p": 0.001,
+        "adoptable": false
+      },
+      "tmin_media_anual": {
+        "umbral": 20.5,
+        "direccion": "arriba",
+        "delta_aic": -12.384,
+        "coef": 0.191,
+        "p_dk": 0.0602,
+        "casos": 287,
+        "borde": true,
+        "reset_p": 0.00107,
+        "adoptable": false
+      },
+      "tmin_min_prim": {
+        "umbral": 11,
+        "direccion": "abajo",
+        "delta_aic": -8.36,
+        "coef": -0.07,
+        "p_dk": 0.0361,
+        "casos": 399,
+        "borde": false,
+        "reset_p": 0.00155,
+        "adoptable": false
+      }
+    },
+    "reset_p_base": 0.0049,
+    "adoptado": false,
+    "termino": [],
+    "regla": "delta AIC <= -4, p DK < 0.05, fuera del borde de la rejilla y RESET no peor"
+  },
+  "diagnosticos": {
+    "reset_p_base": 0.0049,
+    "reset_p_final": 0.0049,
+    "shapiro_p": 7.44e-35,
+    "asimetria": -1.527,
+    "curtosis_exceso": 5.374,
+    "breusch_pagan_p": 9.66e-27,
+    "wooldridge_p": 2.47e-32,
+    "vif": {
+      "ppt_anual": 1.739,
+      "tmax_media_anual": 1.534,
+      "tmin_media_anual": 1.821,
+      "ppt_prim": 1.777,
+      "tmax_max_prim": 1.356,
+      "tmin_min_prim": 1.631
+    },
+    "vif_max": 1.821,
+    "cook_mayor_4n": 83,
+    "cook_max": 0.017,
+    "r2_dentro": 0.022,
+    "r2_total": 0.412,
+    "wald_clima": {
+      "stat": 2.909,
+      "p": 0.0304
+    }
+  },
+  "sensibilidad": {
+    "signo_estable": {
+      "ppt_anual": false,
+      "tmax_media_anual": false,
+      "tmin_media_anual": true,
+      "ppt_prim": true,
+      "tmax_max_prim": true,
+      "tmin_min_prim": true
+    },
+    "significativo_en": {
+      "ppt_anual": 0,
+      "tmax_media_anual": 0,
+      "tmin_media_anual": 9,
+      "ppt_prim": 3,
+      "tmax_max_prim": 9,
+      "tmin_min_prim": 3
+    },
+    "especificaciones": 10
+  },
+  "roya": {
+    "x_tmin": {
+      "coef": 0.019,
+      "ee": 0.006,
+      "p": 0.004,
+      "efecto_pct": 1.941
+    },
+    "x_tipologia": {
+      "tipologia::2:roya": {
+        "efecto_pct": 16.431,
+        "ic": [4.138, 30.175],
+        "p": 0.0139
+      },
+      "tipologia::3:roya": {
+        "efecto_pct": 9.655,
+        "ic": [-4.902, 26.439],
+        "p": 0.218
+      }
+    },
+    "x_tipologia_wald_p": 0.0186,
+    "delta_aic": {
+      "x_tmin": -15.149,
+      "x_tipologia": -14.206
+    }
+  },
+  "tipologia": {
+    "nombres": {
+      "1": "Zona alta central",
+      "2": "Tierra baja tecnificada",
+      "3": "Sierra indígena de bajo manejo"
+    },
+    "wald_conjunta": {
+      "stat": 6.03,
+      "p": 0.000146
+    },
+    "wald_por_variable_p": {
+      "ppt_anual": 0.7,
+      "tmax_media_anual": 0.288,
+      "tmin_media_anual": 0.0415,
+      "ppt_prim": 0.256,
+      "tmax_max_prim": 0.472,
+      "tmin_min_prim": 0.647
+    },
+    "delta_aic": -9.351
+  },
+  "factores": {
+    "wald_conjunta_p": 0.501,
+    "delta_aic": -7.601,
+    "holm_menor_0_05": [],
+    "sin_ajuste_menor_0_05": []
+  },
+  "escenarios_preliminares": {
+    "sd_temperatura": {
+      "ppt_anual": {
+        "sd_dentro_mun_anio": 162.442,
+        "sd_dentro_mun": 281.317,
+        "sd_entre_mun": 337.114
+      },
+      "ppt_prim": {
+        "sd_dentro_mun_anio": 52.264,
+        "sd_dentro_mun": 85.267,
+        "sd_entre_mun": 74.066
+      },
+      "tmax_max_prim": {
+        "sd_dentro_mun_anio": 0.331,
+        "sd_dentro_mun": 1.298,
+        "sd_entre_mun": 3.465
+      },
+      "tmax_media_anual": {
+        "sd_dentro_mun_anio": 0.117,
+        "sd_dentro_mun": 0.52,
+        "sd_entre_mun": 3.069
+      },
+      "tmin_media_anual": {
+        "sd_dentro_mun_anio": 0.104,
+        "sd_dentro_mun": 0.378,
+        "sd_entre_mun": 3.552
+      },
+      "tmin_min_prim": {
+        "sd_dentro_mun_anio": 0.34,
+        "sd_dentro_mun": 0.902,
+        "sd_entre_mun": 3.497
+      }
+    },
+    "tabla": [
+      {
+        "escenario": "+1 °C (todas las temperaturas)",
+        "modelo": "final (efectos de año)",
+        "efecto_pct": 33.306,
+        "ic_inf": 1.546,
+        "ic_sup": 74.999
+      },
+      {
+        "escenario": "+1 °C (todas las temperaturas)",
+        "modelo": "M6 sin efectos de año",
+        "efecto_pct": -9.864,
+        "ic_inf": -26.854,
+        "ic_sup": 11.072
+      },
+      {
+        "escenario": "+1 °C (solo extremos de primavera)",
+        "modelo": "final (efectos de año)",
+        "efecto_pct": -14.446,
+        "ic_inf": -24.975,
+        "ic_sup": -2.441
+      },
+      {
+        "escenario": "+1 °C (solo extremos de primavera)",
+        "modelo": "M6 sin efectos de año",
+        "efecto_pct": -1.339,
+        "ic_inf": -9.18,
+        "ic_sup": 7.179
+      },
+      {
+        "escenario": "-10 % de lluvia",
+        "modelo": "final (efectos de año)",
+        "efecto_pct": 2.594,
+        "ic_inf": -1.308,
+        "ic_sup": 6.65
+      },
+      {
+        "escenario": "-10 % de lluvia",
+        "modelo": "M6 sin efectos de año",
+        "efecto_pct": 0.062,
+        "ic_inf": -3.023,
+        "ic_sup": 3.245
+      }
+    ],
+    "nota": "preliminar; la etapa 6 decide el modelo y la forma de aplicar los escenarios"
+  },
+  "salida_clave": {
+    "ppt_anual": {
+      "etiqueta": "Lluvia anual (100 mm)",
+      "efecto_pct": -0.766,
+      "ic95": [-2.649, 1.155],
+      "p": 0.44,
+      "signo_estable": false,
+      "significativo_en": 0
+    },
+    "ppt_prim": {
+      "etiqueta": "Lluvia de primavera (100 mm)",
+      "efecto_pct": -2.968,
+      "ic95": [-6.66, 0.871],
+      "p": 0.142,
+      "signo_estable": true,
+      "significativo_en": 3
+    },
+    "tmax_max_prim": {
+      "etiqueta": "Tmax máxima de primavera (°C)",
+      "efecto_pct": -8.6,
+      "ic95": [-13.709, -3.187],
+      "p": 0.00569,
+      "signo_estable": true,
+      "significativo_en": 9
+    },
+    "tmax_media_anual": {
+      "etiqueta": "Tmax media anual (°C)",
+      "efecto_pct": 4.465,
+      "ic95": [-17.284, 31.932],
+      "p": 0.717,
+      "signo_estable": false,
+      "significativo_en": 0
+    },
+    "tmin_media_anual": {
+      "etiqueta": "Tmin media anual (°C)",
+      "efecto_pct": 49.156,
+      "ic95": [11.162, 100.137],
+      "p": 0.0141,
+      "signo_estable": true,
+      "significativo_en": 9
+    },
+    "tmin_min_prim": {
+      "etiqueta": "Tmin mínima de primavera (°C)",
+      "efecto_pct": -6.397,
+      "ic95": [-14.874, 2.924],
+      "p": 0.186,
+      "signo_estable": true,
+      "significativo_en": 3
+    }
+  },
+  "modelo_final": {
+    "variables": ["ppt_anual", "tmax_media_anual", "tmin_media_anual", "ppt_prim", "tmax_max_prim", "tmin_min_prim"],
+    "umbral": "ninguno"
+  }
+}

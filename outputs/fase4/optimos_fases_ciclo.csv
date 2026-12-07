@@ -1,0 +1,11 @@
+"clima","fase","meses","efecto_pct","efecto_inf","efecto_sup","p","p_holm"
+"Tmax (°C)","crecimiento vegetativo (año anterior)","jul (año ant.), ago (año ant.), sep (año ant.)",-6.05028018772689,-17.0084937539204,6.35485788910564,0.323977668514794,1
+"Tmax (°C)","cosecha anterior / reposo","oct (año ant.), nov (año ant.), dic (año ant.), ene",8.56373398634118,-5.62961209359524,24.8917652934343,0.250375663051303,1
+"Tmax (°C)","floración","feb, mar, abr",-3.73876060474267,-10.928221484438,4.03100021509182,0.335977114378644,1
+"Tmax (°C)","llenado del grano","may, jun, jul, ago, sep",15.2639638665213,-4.70158261394204,39.4124029615461,0.143255317177018,1
+"Tmax (°C)","maduración y cosecha","oct, nov, dic",-0.74996397865692,-10.9750590810774,10.6495499863244,0.89205400472277,1
+"Lluvia (100 mm)","crecimiento vegetativo (año anterior)","jul (año ant.), ago (año ant.), sep (año ant.)",-2.32544568144468,-8.5549163129115,4.3283922618953,0.484066363501267,1
+"Lluvia (100 mm)","cosecha anterior / reposo","oct (año ant.), nov (año ant.), dic (año ant.), ene",-1.47977274627616,-19.7982762495235,21.0227751254251,0.887047430045274,1
+"Lluvia (100 mm)","floración","feb, mar, abr",-4.94563096435144,-37.7824713096335,45.2216644240364,0.814542832411027,1
+"Lluvia (100 mm)","llenado del grano","may, jun, jul, ago, sep",-10.961694789333,-23.3946473280572,3.48911033329786,0.130265963705827,1
+"Lluvia (100 mm)","maduración y cosecha","oct, nov, dic",-7.06487038001853,-21.1007063202389,9.46787879418329,0.380435306238041,1

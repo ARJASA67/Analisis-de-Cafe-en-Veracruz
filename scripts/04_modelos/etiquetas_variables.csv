@@ -1,0 +1,42 @@
+variable,etiqueta
+ca22_cafe_sup_media_up_ha,Superficie de café por unidad (ha)
+ca22_pct_asistencia_tecnica,Recibe asistencia técnica (%)
+ca22_pct_obtuvo_credito,Obtuvo crédito (%)
+ca22_pct_apoyo_sembrando_vida,Recibe Sembrando Vida (%)
+ca22_pct_semilla_mejorada,Usa semilla mejorada (%)
+ca22_pct_fertilizantes,Usa fertilizantes (%)
+ca22_pct_abonos,Usa abonos naturales (%)
+ca22_pct_herbicida_quim,Usa herbicida químico (%)
+ca22_pct_insecticida_quim,Usa insecticida químico (%)
+ca22_pct_fungicida_quim,Usa fungicida químico (%)
+ca22_pct_podas,Hace podas (%)
+ca22_pct_control_biologico,Usa control biológico (%)
+ca22_pct_monitorea_plagas,Monitorea plagas (%)
+ca22_pct_protege_ambiente,Protege el ambiente (%)
+ca22_pct_prob_costos,Problema: costos altos (%)
+ca22_pct_prob_intermediarios,Problema: intermediarios (%)
+ca22_pct_prod_65_mas,Productores de 65 años o más (%)
+ca22_pct_prod_sin_estudios,Productores sin estudios (%)
+ca22_pct_prod_indigena,Productores indígenas (%)
+ca22_pct_productoras_mujeres,Productoras mujeres (%)
+imm2020_im,Índice de marginación (más alto = menos marginado)
+iter_pct_hli,Habla lengua indígena (%)
+iter_pct_pob_rural,Población rural (%)
+iter_graproes,Escolaridad promedio (años)
+iter_pct_sinder,Población sin servicio de salud (%)
+iter_pct_internet,Viviendas con internet (%)
+iter_pct_piso_tierra,Viviendas con piso de tierra (%)
+ppt_anual,Lluvia anual
+tmax_media_anual,Temperatura máxima media
+def_anual,Déficit hídrico anual
+pdsi_media_anual,Índice de sequía (PDSI)
+vpd_media_anual,Déficit de presión de vapor
+soil_media_anual,Humedad del suelo
+ppt_fmam,Lluvia de febrero a mayo
+cv_ppt_anual,Variabilidad de la lluvia
+sd_tmax_media_anual,Variabilidad de la temperatura máxima
+tend_tmax_decada,Tendencia de la temperatura máxima
+tend_ppt_decada,Tendencia de la lluvia
+tend_def_decada,Tendencia del déficit hídrico
+frec_decl_ciclon,Frecuencia de declaratorias por ciclón
+geo_alt_cafe_media_m,Altitud de la zona cafetalera

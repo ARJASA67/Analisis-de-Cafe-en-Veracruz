@@ -1,0 +1,242 @@
+{
+  "corte": {
+    "geo_alt_cafe_media_m": {
+      "etiqueta": "Altitud cafetalera (m)",
+      "optimo": null,
+      "ic95_boot": [-2046.105, 2483.692],
+      "p_cuadratico": 0.923,
+      "frac_boot_maximo": 0.416,
+      "frac_boot_dentro": 0.35,
+      "rango_obs": [309.7, 1768.1],
+      "dentro": false,
+      "rend_optimo": null,
+      "rend_mediana": 2.04,
+      "ganancia_pct": null
+    },
+    "ppt_anual": {
+      "etiqueta": "Lluvia anual (mm)",
+      "optimo": null,
+      "ic95_boot": [2291.242, 36798.838],
+      "p_cuadratico": 0.0726,
+      "frac_boot_maximo": 0.094,
+      "frac_boot_dentro": 0.032,
+      "rango_obs": [1067.583, 3090.663],
+      "dentro": false,
+      "rend_optimo": null,
+      "rend_mediana": 1.99,
+      "ganancia_pct": null
+    },
+    "tmax_media_anual": {
+      "etiqueta": "Tmax media anual (°C)",
+      "optimo": 22.729,
+      "ic95_boot": [19.145, 23.865],
+      "p_cuadratico": 0.00238,
+      "frac_boot_maximo": 0.979,
+      "frac_boot_dentro": 0.956,
+      "rango_obs": [18.729, 30.422],
+      "dentro": true,
+      "rend_optimo": 2.263,
+      "rend_mediana": 2.158,
+      "ganancia_pct": 4.866
+    },
+    "tmedia_anual": {
+      "etiqueta": "Temperatura media anual (°C)",
+      "optimo": 17.878,
+      "ic95_boot": [-0.219, 20.468],
+      "p_cuadratico": 0.147,
+      "frac_boot_maximo": 0.85,
+      "frac_boot_dentro": 0.764,
+      "rango_obs": [13.726, 26.176],
+      "dentro": true,
+      "rend_optimo": 2.175,
+      "rend_mediana": 2.108,
+      "ganancia_pct": 3.222
+    },
+    "tmin_media_anual": {
+      "etiqueta": "Tmin media anual (°C)",
+      "optimo": null,
+      "ic95_boot": [-19.322, 22.095],
+      "p_cuadratico": 0.7,
+      "frac_boot_maximo": 0.367,
+      "frac_boot_dentro": 0.296,
+      "rango_obs": [8.724, 22.164],
+      "dentro": false,
+      "rend_optimo": null,
+      "rend_mediana": 2.024,
+      "ganancia_pct": null
+    }
+  },
+  "franjas_altitud": {
+    "[300,600]": {
+      "municipios": 32,
+      "rend_mediano": 2.11,
+      "rend_ponderado": 2.307,
+      "tmedia": 23.707,
+      "ppt": 1769.023,
+      "pct_produccion": 15.789
+    },
+    "(600,900]": {
+      "municipios": 18,
+      "rend_mediano": 2.098,
+      "rend_ponderado": 1.984,
+      "tmedia": 22.071,
+      "ppt": 1807.9,
+      "pct_produccion": 37.627
+    },
+    "(900,1200]": {
+      "municipios": 17,
+      "rend_mediano": 2,
+      "rend_ponderado": 2.09,
+      "tmedia": 19.597,
+      "ppt": 1905.639,
+      "pct_produccion": 32.269
+    },
+    "(1200,1500]": {
+      "municipios": 23,
+      "rend_mediano": 2.008,
+      "rend_ponderado": 2.116,
+      "tmedia": 17.217,
+      "ppt": 1873.358,
+      "pct_produccion": 13.557
+    },
+    "(1500,1800]": {
+      "municipios": 9,
+      "rend_mediano": 1.777,
+      "rend_ponderado": 1.845,
+      "tmedia": 15.768,
+      "ppt": 1993.425,
+      "pct_produccion": 0.758
+    }
+  },
+  "panel": {
+    "tmax_max_prim": {
+      "optimo": null,
+      "ic95": [null, null],
+      "p_cuadratico": 0.543,
+      "pct_obs_sobre_optimo": null,
+      "rango_obs": [19.598, 38.947],
+      "delta_aic": -0.831
+    },
+    "tmin_min_prim": {
+      "optimo": 2.627,
+      "ic95": [-22.748, 28.001],
+      "p_cuadratico": 0.322,
+      "pct_obs_sobre_optimo": 100,
+      "rango_obs": [5.899, 22.959],
+      "delta_aic": -0.831
+    }
+  },
+  "meses": {
+    "n": 2217,
+    "significativos_holm": "tmax_m5",
+    "significativos_sin_ajuste": ["tmax_m4", "tmax_m5", "tmax_m6", "tmax_m11", "ppt_a8", "ppt_a10"],
+    "tabla": {
+      "ppt_a10": {
+        "etiqueta": "Lluvia (100 mm) oct (año ant.)",
+        "fase": "cosecha anterior / reposo",
+        "efecto_pct": 6.651,
+        "p": 0.0058,
+        "p_holm": 0.197
+      },
+      "ppt_a8": {
+        "etiqueta": "Lluvia (100 mm) ago (año ant.)",
+        "fase": "crecimiento vegetativo (año anterior)",
+        "efecto_pct": -4.147,
+        "p": 0.0177,
+        "p_holm": 0.549
+      },
+      "tmax_m11": {
+        "etiqueta": "Tmax (°C) nov",
+        "fase": "maduración y cosecha",
+        "efecto_pct": 9.91,
+        "p": 0.00695,
+        "p_holm": 0.223
+      },
+      "tmax_m4": {
+        "etiqueta": "Tmax (°C) abr",
+        "fase": "floración",
+        "efecto_pct": -7.214,
+        "p": 0.00596,
+        "p_holm": 0.197
+      },
+      "tmax_m5": {
+        "etiqueta": "Tmax (°C) may",
+        "fase": "llenado del grano",
+        "efecto_pct": 14.757,
+        "p": 0.00122,
+        "p_holm": 0.044
+      },
+      "tmax_m6": {
+        "etiqueta": "Tmax (°C) jun",
+        "fase": "llenado del grano",
+        "efecto_pct": -10.309,
+        "p": 0.00335,
+        "p_holm": 0.117
+      }
+    }
+  },
+  "fases": {
+    "Lluvia (100 mm) cosecha anterior / reposo": {
+      "meses": "oct (año ant.), nov (año ant.), dic (año ant.), ene",
+      "efecto_pct": [-1.48, -19.798, 21.023],
+      "p": 0.887,
+      "p_holm": 1
+    },
+    "Lluvia (100 mm) crecimiento vegetativo (año anterior)": {
+      "meses": "jul (año ant.), ago (año ant.), sep (año ant.)",
+      "efecto_pct": [-2.325, -8.555, 4.328],
+      "p": 0.484,
+      "p_holm": 1
+    },
+    "Lluvia (100 mm) floración": {
+      "meses": "feb, mar, abr",
+      "efecto_pct": [-4.946, -37.782, 45.222],
+      "p": 0.815,
+      "p_holm": 1
+    },
+    "Lluvia (100 mm) llenado del grano": {
+      "meses": "may, jun, jul, ago, sep",
+      "efecto_pct": [-10.962, -23.395, 3.489],
+      "p": 0.13,
+      "p_holm": 1
+    },
+    "Lluvia (100 mm) maduración y cosecha": {
+      "meses": "oct, nov, dic",
+      "efecto_pct": [-7.065, -21.101, 9.468],
+      "p": 0.38,
+      "p_holm": 1
+    },
+    "Tmax (°C) cosecha anterior / reposo": {
+      "meses": "oct (año ant.), nov (año ant.), dic (año ant.), ene",
+      "efecto_pct": [8.564, -5.63, 24.892],
+      "p": 0.25,
+      "p_holm": 1
+    },
+    "Tmax (°C) crecimiento vegetativo (año anterior)": {
+      "meses": "jul (año ant.), ago (año ant.), sep (año ant.)",
+      "efecto_pct": [-6.05, -17.008, 6.355],
+      "p": 0.324,
+      "p_holm": 1
+    },
+    "Tmax (°C) floración": {
+      "meses": "feb, mar, abr",
+      "efecto_pct": [-3.739, -10.928, 4.031],
+      "p": 0.336,
+      "p_holm": 1
+    },
+    "Tmax (°C) llenado del grano": {
+      "meses": "may, jun, jul, ago, sep",
+      "efecto_pct": [15.264, -4.702, 39.412],
+      "p": 0.143,
+      "p_holm": 1
+    },
+    "Tmax (°C) maduración y cosecha": {
+      "meses": "oct, nov, dic",
+      "efecto_pct": [-0.75, -10.975, 10.65],
+      "p": 0.892,
+      "p_holm": 1
+    }
+  },
+  "municipios_sobre_optimo_tmax": 69,
+  "nota": "El SIAP no registra la fecha de siembra del café (perenne): la época de siembra no se estima con estos datos."
+}

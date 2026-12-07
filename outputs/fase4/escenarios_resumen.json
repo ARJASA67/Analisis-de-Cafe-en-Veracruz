@@ -1,0 +1,304 @@
+{
+  "parametros": {
+    "periodo_base": [2019, 2025],
+    "tasa_descuento": 0.1,
+    "factor_anualidad": [3.791, 6.145],
+    "escenarios": [
+      {
+        "escenario": "+1 °C",
+        "dT": 1,
+        "dLluvia": 0
+      },
+      {
+        "escenario": "+2 °C",
+        "dT": 2,
+        "dLluvia": 0
+      },
+      {
+        "escenario": "-10 % de lluvia",
+        "dT": 0,
+        "dLluvia": -0.1
+      },
+      {
+        "escenario": "+1 °C y -10 % de lluvia",
+        "dT": 1,
+        "dLluvia": -0.1
+      },
+      {
+        "escenario": "+2 °C y -10 % de lluvia",
+        "dT": 2,
+        "dLluvia": -0.1
+      }
+    ],
+    "variantes": {
+      "A": {
+        "nombre": "A: modelo final, extremos de primavera",
+        "temperaturas": ["tmax_max_prim", "tmin_min_prim"]
+      },
+      "B": {
+        "nombre": "B: M6 sin efectos de año, todas las temperaturas",
+        "temperaturas": ["tmax_media_anual", "tmin_media_anual", "tmax_max_prim", "tmin_min_prim"]
+      }
+    },
+    "lluvia": "-10 % sobre la normal 2003-2025 de cada municipio, anual y de primavera"
+  },
+  "base_estado": {
+    "municipios": 99,
+    "produccion_t": 243116,
+    "cosechada_ha": 131889,
+    "valor_mill_mxn_2025": 1918.504,
+    "precio_medio_mxn_t": 7891
+  },
+  "estado": {
+    "-10 % de lluvia": {
+      "pct_A": [2.665, -1.403, 6.733],
+      "pct_B": [0.065, -3.129, 3.259],
+      "t_A": 6479,
+      "t_B": 158,
+      "mill_mxn_A": 51.156,
+      "mill_mxn_B": 1.252,
+      "techo_10_mill_mxn": [0, 0],
+      "techo_10_mxn_ha": [0, 0]
+    },
+    "+1 °C": {
+      "pct_A": [-14.446, -25.681, -3.212],
+      "pct_B": [-9.864, -28.69, 8.962],
+      "t_A": -35122,
+      "t_B": -23981,
+      "mill_mxn_A": -277.156,
+      "mill_mxn_B": -189.24,
+      "techo_10_mill_mxn": [1162.801, 1703.006],
+      "techo_10_mxn_ha": [8817, 12912]
+    },
+    "+1 °C y -10 % de lluvia": {
+      "pct_A": [-12.167, -22.944, -1.39],
+      "pct_B": [-9.805, -29.416, 9.805],
+      "t_A": -29579,
+      "t_B": -23838,
+      "mill_mxn_A": -233.391,
+      "mill_mxn_B": -188.112,
+      "techo_10_mill_mxn": [1155.865, 1434.087],
+      "techo_10_mxn_ha": [8764, 10873]
+    },
+    "+2 °C": {
+      "pct_A": [-26.806, -46.028, -7.583],
+      "pct_B": [-18.755, -52.692, 15.182],
+      "t_A": -65170,
+      "t_B": -45596,
+      "mill_mxn_A": -514.274,
+      "mill_mxn_B": -359.814,
+      "techo_10_mill_mxn": [2210.903, 3159.988],
+      "techo_10_mxn_ha": [16763, 23960]
+    },
+    "+2 °C y -10 % de lluvia": {
+      "pct_A": [-24.856, -43.72, -5.991],
+      "pct_B": [-18.702, -53.268, 15.864],
+      "t_A": -60428,
+      "t_B": -45468,
+      "mill_mxn_A": -476.831,
+      "mill_mxn_B": -358.797,
+      "techo_10_mill_mxn": [2204.652, 2929.918],
+      "techo_10_mxn_ha": [16716, 22215]
+    }
+  },
+  "tipologias": {
+    "tipologia_1": {
+      "nombre": "Zona alta central",
+      "municipios": 49,
+      "produccion_t": 148210,
+      "escenarios": {
+        "-10 % de lluvia": {
+          "pct_A": 2.68,
+          "pct_B": 0.071,
+          "mill_mxn_A": 31.746,
+          "mill_mxn_B": 0.836,
+          "techo_10_mxn_ha": [0, 0]
+        },
+        "+1 °C": {
+          "pct_A": -14.446,
+          "pct_B": -9.864,
+          "mill_mxn_A": -171.13,
+          "mill_mxn_B": -116.846,
+          "techo_10_mxn_ha": [9092, 13315]
+        },
+        "+1 °C y -10 % de lluvia": {
+          "pct_A": -12.154,
+          "pct_B": -9.8,
+          "mill_mxn_A": -143.97,
+          "mill_mxn_B": -116.092,
+          "techo_10_mxn_ha": [9033, 11202]
+        },
+        "+2 °C": {
+          "pct_A": -26.806,
+          "pct_B": -18.755,
+          "mill_mxn_A": -317.537,
+          "mill_mxn_B": -222.167,
+          "techo_10_mxn_ha": [17287, 24707]
+        },
+        "+2 °C y -10 % de lluvia": {
+          "pct_A": -24.845,
+          "pct_B": -18.698,
+          "mill_mxn_A": -294.301,
+          "mill_mxn_B": -221.487,
+          "techo_10_mxn_ha": [17234, 22899]
+        }
+      }
+    },
+    "tipologia_2": {
+      "nombre": "Tierra baja tecnificada",
+      "municipios": 28,
+      "produccion_t": 44235,
+      "escenarios": {
+        "-10 % de lluvia": {
+          "pct_A": 2.456,
+          "pct_B": 0.046,
+          "mill_mxn_A": 8.406,
+          "mill_mxn_B": 0.16,
+          "techo_10_mxn_ha": [0, 0]
+        },
+        "+1 °C": {
+          "pct_A": -14.446,
+          "pct_B": -9.864,
+          "mill_mxn_A": -49.633,
+          "mill_mxn_B": -33.889,
+          "techo_10_mxn_ha": [9667, 14159]
+        },
+        "+1 °C y -10 % de lluvia": {
+          "pct_A": -12.345,
+          "pct_B": -9.822,
+          "mill_mxn_A": -42.441,
+          "mill_mxn_B": -33.745,
+          "techo_10_mxn_ha": [9626, 12107]
+        },
+        "+2 °C": {
+          "pct_A": -26.806,
+          "pct_B": -18.755,
+          "mill_mxn_A": -92.096,
+          "mill_mxn_B": -64.435,
+          "techo_10_mxn_ha": [18381, 26272]
+        },
+        "+2 °C y -10 % de lluvia": {
+          "pct_A": -25.008,
+          "pct_B": -18.717,
+          "mill_mxn_A": -85.943,
+          "mill_mxn_B": -64.305,
+          "techo_10_mxn_ha": [18344, 24517]
+        }
+      }
+    },
+    "tipologia_3": {
+      "nombre": "Sierra indígena de bajo manejo",
+      "municipios": 22,
+      "produccion_t": 50671,
+      "escenarios": {
+        "-10 % de lluvia": {
+          "pct_A": 2.803,
+          "pct_B": 0.065,
+          "mill_mxn_A": 11.004,
+          "mill_mxn_B": 0.256,
+          "techo_10_mxn_ha": [0, 0]
+        },
+        "+1 °C": {
+          "pct_A": -14.446,
+          "pct_B": -9.864,
+          "mill_mxn_A": -56.394,
+          "mill_mxn_B": -38.505,
+          "techo_10_mxn_ha": [7540, 11043]
+        },
+        "+1 °C y -10 % de lluvia": {
+          "pct_A": -12.048,
+          "pct_B": -9.805,
+          "mill_mxn_A": -46.98,
+          "mill_mxn_B": -38.275,
+          "techo_10_mxn_ha": [7495, 9199]
+        },
+        "+2 °C": {
+          "pct_A": -26.806,
+          "pct_B": -18.755,
+          "mill_mxn_A": -104.64,
+          "mill_mxn_B": -73.212,
+          "techo_10_mxn_ha": [14336, 20490]
+        },
+        "+2 °C y -10 % de lluvia": {
+          "pct_A": -24.754,
+          "pct_B": -18.702,
+          "mill_mxn_A": -96.586,
+          "mill_mxn_B": -73.004,
+          "techo_10_mxn_ha": [14295, 18913]
+        }
+      }
+    }
+  },
+  "riesgo_L2": {
+    "-10 % de lluvia": {
+      "prob_base": 0.361,
+      "prob_escenario": 0.322,
+      "cambio_pp": [-3.892, -5.21, -2.575]
+    },
+    "+1 °C": {
+      "prob_base": 0.361,
+      "prob_escenario": 0.47,
+      "cambio_pp": [10.887, 6.078, 15.697]
+    },
+    "+1 °C y -10 % de lluvia": {
+      "prob_base": 0.361,
+      "prob_escenario": 0.428,
+      "cambio_pp": [6.673, 1.901, 11.444]
+    },
+    "+2 °C": {
+      "prob_base": 0.361,
+      "prob_escenario": 0.581,
+      "cambio_pp": [21.98, 12.622, 31.338]
+    },
+    "+2 °C y -10 % de lluvia": {
+      "prob_base": 0.361,
+      "prob_escenario": 0.539,
+      "cambio_pp": [17.812, 8.334, 27.289]
+    }
+  },
+  "linea2_mala_cosecha": {
+    "2006-2018 (años de roya)": {
+      "prob_media": 0.378,
+      "severidad_media": 0.358,
+      "perdida_actual_mill_mxn": 263.258,
+      "techo_10_actual_mill_mxn": 1617.608,
+      "techo_10_ha_actual": 12265,
+      "escenarios_mill_mxn": {
+        "-10 % de lluvia": [263.258, 226.458, 214.119, 238.797],
+        "+1 °C": [263.258, 360.687, 318.319, 403.056],
+        "+1 °C y -10 % de lluvia": [263.258, 320.99, 278.186, 363.794],
+        "+2 °C": [263.258, 454.911, 379.063, 530.76],
+        "+2 °C y -10 % de lluvia": [263.258, 418.337, 338.228, 498.446]
+      }
+    },
+    "2006-2025 (principal)": {
+      "prob_media": 0.269,
+      "severidad_media": 0.347,
+      "perdida_actual_mill_mxn": 181.444,
+      "techo_10_actual_mill_mxn": 1114.894,
+      "techo_10_ha_actual": 8453,
+      "escenarios_mill_mxn": {
+        "-10 % de lluvia": [181.444, 151.883, 142.224, 161.541],
+        "+1 °C": [181.444, 267.675, 227.531, 307.82],
+        "+1 °C y -10 % de lluvia": [181.444, 231.199, 192.857, 269.541],
+        "+2 °C": [181.444, 363.309, 280.893, 445.725],
+        "+2 °C y -10 % de lluvia": [181.444, 324.729, 242.26, 407.197]
+      }
+    },
+    "2019-2025 (después de la roya)": {
+      "prob_media": 0.07,
+      "severidad_media": 0.293,
+      "perdida_actual_mill_mxn": 30.796,
+      "techo_10_actual_mill_mxn": 189.228,
+      "techo_10_ha_actual": 1435,
+      "escenarios_mill_mxn": {
+        "-10 % de lluvia": [30.796, 24.985, 23.144, 26.827],
+        "+1 °C": [30.796, 49.674, 40.117, 59.231],
+        "+1 °C y -10 % de lluvia": [30.796, 41.22, 32.744, 49.696],
+        "+2 °C": [30.796, 74.758, 51.005, 98.512],
+        "+2 °C y -10 % de lluvia": [30.796, 63.922, 41.98, 85.865]
+      }
+    }
+  },
+  "notas": ["Línea 1 (pérdida crónica) y línea 2 (mala cosecha) no se suman: se traslapan.", "A no mueve las medias anuales: con efectos de año no están identificadas para +1 °C.", "Con la lluvia los coeficientes son negativos (menos lluvia, más rendimiento) y no significativos.", "El techo usa la pérdida anual del escenario completo desde el año 1: es una cota superior.", "El riesgo con L2 es ilustrativo: el clima de primavera no predice fuera de muestra (AUC 0.35)."]
+}

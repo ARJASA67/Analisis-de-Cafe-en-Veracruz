@@ -1,0 +1,7 @@
+"bloque","metodo","k","var_explicada","rmsr","tli","rmsea","chi2","gl","p","phi_max","elegida"
+"estructural","varimax",3,0.535,0.038,0.816,0.116,175.759,75,4.58e-10,0,FALSE
+"estructural","promax",3,0.535,0.038,0.816,0.116,175.759,75,4.58e-10,0.458,TRUE
+"social","varimax",2,0.626,0.034,0.824,0.164,124.469,34,3.03e-12,0,FALSE
+"social","promax",2,0.626,0.034,0.824,0.164,124.469,34,3.03e-12,0.663,TRUE
+"clima","varimax",3,0.706,0.037,0.601,0.241,352.144,52,3.55e-46,0,TRUE
+"clima","promax",3,0.706,0.037,0.601,0.241,352.144,52,3.55e-46,0.158,FALSE

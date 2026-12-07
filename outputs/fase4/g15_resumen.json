@@ -1,0 +1,108 @@
+{
+  "mapspam_ha_ventana": 265312.0,
+  "municipios_sin_cafe_mapspam": [
+    "30137"
+  ],
+  "gaez": {
+    "factor_cereza_a_verde": 0.2347,
+    "veracruz": {
+      "grupo": "Veracruz",
+      "municipios": 99.0,
+      "aptitud_hist": 2812.7,
+      "alcanzable_hist_kg_ha": 1885.12,
+      "observado_verde_kg_ha": 432.62,
+      "pct_del_alcanzable": 22.95,
+      "pct_cafe_aptitud_buena": 1.83,
+      "cambio_si_45_2020_pct": 12.16,
+      "cambio_y_45_2020_pct": 14.02,
+      "cambio_si_45_2050_pct": 17.93,
+      "cambio_si0_45_2020_pct": 10.19,
+      "cambio_y0_45_2020_pct": 9.46,
+      "cambio_si0_45_2050_pct": 13.25,
+      "cambio_y0_45_2050_pct": 12.37,
+      "cambio_si_85_2020_pct": 13.19,
+      "cambio_y_85_2020_pct": 15.31,
+      "cambio_si_85_2050_pct": 17.22,
+      "cambio_si0_85_2020_pct": 11.35,
+      "cambio_y0_85_2020_pct": 10.29,
+      "cambio_si0_85_2050_pct": 10.3,
+      "cambio_y0_85_2050_pct": 14.4
+    },
+    "spearman": {
+      "aptitud_vs_rendimiento_observado": -0.011,
+      "alcanzable_vs_rendimiento_observado": -0.181,
+      "aptitud_vs_tmax_media": 0.411,
+      "aptitud_vs_altitud": -0.295,
+      "pct_del_alcanzable_vs_brecha_t_ha": -0.693
+    },
+    "vertice_aptitud_tmax_media_c": 25.79,
+    "vertice_aptitud_tmedia_c": 20.94,
+    "optimo_propio_tmax_media_c": 22.73,
+    "aptitud_media_arriba_vs_abajo_optimo": [
+      3010.0,
+      1585.0
+    ]
+  },
+  "unam": {
+    "referencia": "cambios contra 1981-2010; variable del modelo: Tmax más alta de marzo a junio",
+    "beta_por_c": {
+      "A": -0.156,
+      "B": -0.1039
+    },
+    "rcp4.5": {
+      "delta_2021-2040": 0.88,
+      "delta_2041-2060": 1.42,
+      "delta_2081-2100": 1.74,
+      "calentamiento_a_2022_proyectado": 0.66,
+      "calentamiento_2019_2025_observado": 1.73,
+      "anio_mas1c_desde_base_proyectada": 2080.94,
+      "anio_mas1c_desde_base_observada": NaN,
+      "anio_mas2c_desde_base_proyectada": NaN,
+      "anio_mas2c_desde_base_observada": NaN,
+      "incremento_2030": 0.2,
+      "perdida_pct_2030_A": -3.08,
+      "perdida_mill_2030_A": 59.05,
+      "perdida_pct_2030_B": -2.06,
+      "perdida_mill_2030_B": 39.51,
+      "incremento_2040": 0.47,
+      "perdida_pct_2040_A": -7.07,
+      "perdida_mill_2040_A": 135.55,
+      "perdida_pct_2040_B": -4.76,
+      "perdida_mill_2040_B": 91.32,
+      "incremento_2050": 0.74,
+      "perdida_pct_2050_A": -10.9,
+      "perdida_mill_2050_A": 209.17,
+      "perdida_pct_2050_B": -7.4,
+      "perdida_mill_2050_B": 141.89
+    },
+    "rcp8.5": {
+      "delta_2021-2040": 1.18,
+      "delta_2041-2060": 1.97,
+      "delta_2081-2100": 4.33,
+      "calentamiento_a_2022_proyectado": 0.89,
+      "calentamiento_2019_2025_observado": 1.73,
+      "anio_mas1c_desde_base_proyectada": 2048.55,
+      "anio_mas1c_desde_base_observada": 2063.29,
+      "anio_mas2c_desde_base_proyectada": 2066.12,
+      "anio_mas2c_desde_base_observada": 2080.22,
+      "incremento_2030": 0.27,
+      "perdida_pct_2030_A": -4.12,
+      "perdida_mill_2030_A": 78.98,
+      "perdida_pct_2030_B": -2.76,
+      "perdida_mill_2030_B": 52.94,
+      "incremento_2040": 0.66,
+      "perdida_pct_2040_A": -9.81,
+      "perdida_mill_2040_A": 188.27,
+      "perdida_pct_2040_B": -6.64,
+      "perdida_mill_2040_B": 127.46,
+      "incremento_2050": 1.06,
+      "perdida_pct_2050_A": -15.21,
+      "perdida_mill_2050_A": 291.81,
+      "perdida_pct_2050_B": -10.4,
+      "perdida_mill_2050_B": 199.53
+    },
+    "tendencia_observada_c_por_anio": 0.104,
+    "anio_mas1c_si_sigue_tendencia_observada": 2031.6,
+    "anio_mas2c_si_sigue_tendencia_observada": 2041.3
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "entrada": ["est_F1", "est_F2", "est_F3", "soc_F1", "soc_F2", "cli_F1", "cli_F2", "cli_F3"],
+  "n": 99,
+  "k_elegido": 3,
+  "regla": "mayor silueta con Jaccard >= 0.75 y tamaño >= 5",
+  "nombres": [
+    "Zona alta central",
+    "Tierra baja tecnificada",
+    "Sierra indígena de bajo manejo"
+  ],
+  "indices_kmedias": {
+    "2": {
+      "k": 2,
+      "silueta": 0.269,
+      "calinski_harabasz": 28.685,
+      "wss": 605.068,
+      "tam_min": 24,
+      "jaccard_min": 0.743,
+      "jaccard_medio": 0.799,
+      "clusters_disueltos": 0,
+      "ari_ward_kmedias": 0.914
+    },
+    "3": {
+      "k": 3,
+      "silueta": 0.237,
+      "calinski_harabasz": 29.3,
+      "wss": 486.83,
+      "tam_min": 22,
+      "jaccard_min": 0.829,
+      "jaccard_medio": 0.879,
+      "clusters_disueltos": 0,
+      "ari_ward_kmedias": 0.831
+    },
+    "4": {
+      "k": 4,
+      "silueta": 0.271,
+      "calinski_harabasz": 26.723,
+      "wss": 425.189,
+      "tam_min": 9,
+      "jaccard_min": 0.625,
+      "jaccard_medio": 0.777,
+      "clusters_disueltos": 0,
+      "ari_ward_kmedias": 0.817
+    },
+    "5": {
+      "k": 5,
+      "silueta": 0.251,
+      "calinski_harabasz": 26.027,
+      "wss": 372,
+      "tam_min": 8,
+      "jaccard_min": 0.725,
+      "jaccard_medio": 0.779,
+      "clusters_disueltos": 0,
+      "ari_ward_kmedias": 0.744
+    },
+    "6": {
+      "k": 6,
+      "silueta": 0.261,
+      "calinski_harabasz": 24.974,
+      "wss": 334.657,
+      "tam_min": 7,
+      "jaccard_min": 0.672,
+      "jaccard_medio": 0.747,
+      "clusters_disueltos": 0,
+      "ari_ward_kmedias": 0.752
+    },
+    "7": {
+      "k": 7,
+      "silueta": 0.221,
+      "calinski_harabasz": 24.583,
+      "wss": 301.165,
+      "tam_min": 7,
+      "jaccard_min": 0.526,
+      "jaccard_medio": 0.742,
+      "clusters_disueltos": 1,
+      "ari_ward_kmedias": 0.498
+    },
+    "8": {
+      "k": 8,
+      "silueta": 0.25,
+      "calinski_harabasz": 24.497,
+      "wss": 271.812,
+      "tam_min": 7,
+      "jaccard_min": 0.571,
+      "jaccard_medio": 0.761,
+      "clusters_disueltos": 0,
+      "ari_ward_kmedias": 0.537
+    }
+  },
+  "k_validos": 3,
+  "tamanos": {
+    "1": 49,
+    "2": 28,
+    "3": 22
+  },
+  "jaccard_elegido": [0.904, 0.903, 0.829],
+  "silueta_elegida": 0.237,
+  "silueta_negativa": ["Alto Lucero de Gutiérrez Barrios", "Catemaco", "Colipa", "Coxquihui", "Emiliano Zapata", "Jalcomulco", "Misantla", "Tezonapa", "Zongolica"],
+  "sensibilidad": {
+    "Ward con el mismo k": 0.831,
+    "sin atípicos multivariados (MCD)": 0.332,
+    "componentes en lugar de factores": 0.752,
+    "factores + superficie media por unidad": 0.811,
+    "factores + respuestas": 0.695
+  },
+  "atipicos_mcd": ["Acayucan", "Actopan", "Catemaco", "Cuitláhuac", "Huayacocotla", "Hueyapan de Ocampo", "Ilamatlán", "Ixhuatlán de Madero", "Mecayapan", "Mixtla de Altamirano", "Oluta", "Omealca", "Paso del Macho", "Los Reyes", "San Juan Evangelista", "Sayula de Alemán", "Soteapan", "Tehuipango", "Texcatepec", "Tlachichilco", "Yanga", "Zacualpan", "Zontecomatlán de López y Fuentes"],
+  "silueta_sin_atipicos_por_k": {
+    "2": 0.216,
+    "3": 0.247,
+    "4": 0.234,
+    "5": 0.21,
+    "6": 0.215,
+    "7": 0.23,
+    "8": 0.225
+  },
+  "municipios": {
+    "1": ["Acatlán", "Altotonga", "Amatlán de los Reyes", "Atoyac", "Atzacan", "Atzalan", "Banderilla", "Chiconquiaco", "Chocamán", "Coatepec", "Córdoba", "Cosautlán de Carvajal", "Coscomatepec", "Cuichapa", "Fortín", "Huatusco", "Huiloapan de Cuauhtémoc", "Ixhuacán de los Reyes", "Ixhuatlán del Café", "Ixhuatlancillo", "Ixtaczoquitlán", "Jalacingo", "Jilotepec", "Juchique de Ferrer", "Las Minas", "Mariano Escobedo", "Miahuatlán", "Naolinco", "Naranjal", "Rafael Delgado", "Río Blanco", "Sochiapa", "Tatatila", "Tenampa", "Tenochtitlán", "Teocelo", "Tepatlaxco", "Tepetlán", "Tlacotepec de Mejía", "Tlaltetela", "Tlapacoyan", "Tlilapan", "Tomatlán", "Tonayán", "Totutla", "Vega de Alatorre", "Xalapa", "Xico", "Yecuatla"],
+    "2": ["Acayucan", "Actopan", "Alto Lucero de Gutiérrez Barrios", "Apazapan", "Catemaco", "Coatzintla", "Colipa", "Comapa", "Coxquihui", "Coyutla", "Cuitláhuac", "Emiliano Zapata", "Espinal", "Hueyapan de Ocampo", "Jalcomulco", "Martínez de la Torre", "Mecayapan", "Misantla", "Nautla", "Oluta", "Omealca", "Papantla", "Paso del Macho", "San Juan Evangelista", "Sayula de Alemán", "Soteapan", "Yanga", "Zentla"],
+    "3": ["Chumatlán", "Coahuitlán", "Coetzala", "Filomeno Mata", "Huayacocotla", "Ilamatlán", "Ixhuatlán de Madero", "Los Reyes", "Magdalena", "Mecatlán", "Mixtla de Altamirano", "San Andrés Tenejapan", "Tehuipango", "Tequila", "Texcatepec", "Texhuacán", "Tezonapa", "Tlachichilco", "Zacualpan", "Zongolica", "Zontecomatlán de López y Fuentes", "Zozocolco de Hidalgo"]
+  },
+  "ddr": {
+    "1": {
+      "Fortín": 25,
+      "Coatepec": 18,
+      "Martínez de la Torre": 6
+    },
+    "2": {
+      "Martínez de la Torre": 8,
+      "Jáltipan": 7,
+      "Fortín": 6,
+      "Coatepec": 3,
+      "La Antigua": 2,
+      "San Andrés Tuxtla": 1,
+      "Tuxpan": 1
+    },
+    "3": {
+      "Fortín": 10,
+      "Huayacocotla": 7,
+      "Martínez de la Torre": 5
+    }
+  }
+}

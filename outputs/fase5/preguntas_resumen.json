@@ -1,0 +1,74 @@
+{
+ "rend_estatal": 1.8433395955029317,
+ "grupos": {
+  "Grande y rinde": {
+   "municipios": 35,
+   "prod_t": 126922.73,
+   "ha": 58671.52,
+   "brecha_t": 3824.03,
+   "brecha_mill": 30.81,
+   "pct_produccion": 52.21,
+   "pct_superficie": 44.49,
+   "pct_brecha": 10.53,
+   "rend_t_ha": 2.16
+  },
+  "Grande y rinde poco": {
+   "municipios": 35,
+   "prod_t": 114134.51,
+   "ha": 72198.92,
+   "brecha_t": 32587.16,
+   "brecha_mill": 260.44,
+   "pct_produccion": 46.95,
+   "pct_superficie": 54.74,
+   "pct_brecha": 88.98,
+   "rend_t_ha": 1.58
+  },
+  "Chico y rinde": {
+   "municipios": 16,
+   "prod_t": 1549.79,
+   "ha": 698.89,
+   "brecha_t": 27.68,
+   "brecha_mill": 0.23,
+   "pct_produccion": 0.64,
+   "pct_superficie": 0.53,
+   "pct_brecha": 0.08,
+   "rend_t_ha": 2.22
+  },
+  "Chico y rinde poco": {
+   "municipios": 13,
+   "prod_t": 508.66,
+   "ha": 319.39,
+   "brecha_t": 156.67,
+   "brecha_mill": 1.2,
+   "pct_produccion": 0.21,
+   "pct_superficie": 0.24,
+   "pct_brecha": 0.41,
+   "rend_t_ha": 1.59
+  }
+ },
+ "grandes_que_rinden_poco_por_brecha": [
+  "Tezonapa",
+  "Coatepec",
+  "Emiliano Zapata",
+  "Atzalan",
+  "Cosautlán de Carvajal",
+  "Alto Lucero de Gutiérrez Barrios",
+  "Xico",
+  "Totutla",
+  "Amatlán de los Reyes",
+  "Teocelo"
+ ],
+ "brecha_10_mayores_pct": 63.52778079086294,
+ "brecha_top10": [
+  "Tezonapa",
+  "Coatepec",
+  "Emiliano Zapata",
+  "Atzalan",
+  "Cosautlán de Carvajal",
+  "Alto Lucero de Gutiérrez Barrios",
+  "Huatusco",
+  "Xico",
+  "Totutla",
+  "Ixhuatlán del Café"
+ ]
+}

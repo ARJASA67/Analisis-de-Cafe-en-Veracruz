@@ -1,0 +1,141 @@
+{
+  "n": 2217,
+  "dif_relativa_max_contra_06": 3.04760974608568e-14,
+  "factor_anualidad": {
+    "a5": 3.791,
+    "a10": 6.145
+  },
+  "veracruz": {
+    "-10 % de lluvia": {
+      "ERA5-Land A": {
+        "pct": [2.8, -1.97, 7.57],
+        "perdida_anual_mill": 0,
+        "techo_10_mill": 0,
+        "techo_10_ha": 0
+      },
+      "ERA5-Land B": {
+        "pct": [-0.68, -4.29, 2.92],
+        "perdida_anual_mill": 13.1,
+        "techo_10_mill": 80.4,
+        "techo_10_ha": 609
+      },
+      "TerraClimate A": {
+        "pct": [2.66, -1.4, 6.73],
+        "perdida_anual_mill": 0,
+        "techo_10_mill": 0,
+        "techo_10_ha": 0
+      },
+      "TerraClimate B": {
+        "pct": [0.07, -3.13, 3.26],
+        "perdida_anual_mill": 0,
+        "techo_10_mill": 0,
+        "techo_10_ha": 0
+      }
+    },
+    "+1 °C": {
+      "ERA5-Land A": {
+        "pct": [-7.49, -20.34, 5.35],
+        "perdida_anual_mill": 143.7,
+        "techo_10_mill": 883,
+        "techo_10_ha": 6695
+      },
+      "ERA5-Land B": {
+        "pct": [-9.6, -25.34, 6.13],
+        "perdida_anual_mill": 184.2,
+        "techo_10_mill": 1131.8,
+        "techo_10_ha": 8582
+      },
+      "TerraClimate A": {
+        "pct": [-14.45, -25.68, -3.21],
+        "perdida_anual_mill": 277.2,
+        "techo_10_mill": 1703,
+        "techo_10_ha": 12912
+      },
+      "TerraClimate B": {
+        "pct": [-9.86, -28.69, 8.96],
+        "perdida_anual_mill": 189.2,
+        "techo_10_mill": 1162.8,
+        "techo_10_ha": 8817
+      }
+    },
+    "+1 °C y -10 % de lluvia": {
+      "ERA5-Land A": {
+        "pct": [-4.9, -18.32, 8.52],
+        "perdida_anual_mill": 93.9,
+        "techo_10_mill": 577.2,
+        "techo_10_ha": 4377
+      },
+      "ERA5-Land B": {
+        "pct": [-10.22, -27.33, 6.89],
+        "perdida_anual_mill": 196,
+        "techo_10_mill": 1204.5,
+        "techo_10_ha": 9132
+      },
+      "TerraClimate A": {
+        "pct": [-12.17, -22.94, -1.39],
+        "perdida_anual_mill": 233.4,
+        "techo_10_mill": 1434.1,
+        "techo_10_ha": 10873
+      },
+      "TerraClimate B": {
+        "pct": [-9.81, -29.42, 9.81],
+        "perdida_anual_mill": 188.1,
+        "techo_10_mill": 1155.9,
+        "techo_10_ha": 8764
+      }
+    },
+    "+2 °C": {
+      "ERA5-Land A": {
+        "pct": [-14.42, -38.19, 9.34],
+        "perdida_anual_mill": 276.7,
+        "techo_10_mill": 1699.9,
+        "techo_10_ha": 12889
+      },
+      "ERA5-Land B": {
+        "pct": [-18.28, -46.73, 10.17],
+        "perdida_anual_mill": 350.7,
+        "techo_10_mill": 2155,
+        "techo_10_ha": 16339
+      },
+      "TerraClimate A": {
+        "pct": [-26.81, -46.03, -7.58],
+        "perdida_anual_mill": 514.3,
+        "techo_10_mill": 3160,
+        "techo_10_ha": 23960
+      },
+      "TerraClimate B": {
+        "pct": [-18.75, -52.69, 15.18],
+        "perdida_anual_mill": 359.8,
+        "techo_10_mill": 2210.9,
+        "techo_10_ha": 16763
+      }
+    },
+    "+2 °C y -10 % de lluvia": {
+      "ERA5-Land A": {
+        "pct": [-12.02, -36.31, 12.27],
+        "perdida_anual_mill": 230.6,
+        "techo_10_mill": 1417,
+        "techo_10_ha": 10744
+      },
+      "ERA5-Land B": {
+        "pct": [-18.84, -48.32, 10.64],
+        "perdida_anual_mill": 361.4,
+        "techo_10_mill": 2220.6,
+        "techo_10_ha": 16837
+      },
+      "TerraClimate A": {
+        "pct": [-24.86, -43.72, -5.99],
+        "perdida_anual_mill": 476.8,
+        "techo_10_mill": 2929.9,
+        "techo_10_ha": 22215
+      },
+      "TerraClimate B": {
+        "pct": [-18.7, -53.27, 15.86],
+        "perdida_anual_mill": 358.8,
+        "techo_10_mill": 2204.7,
+        "techo_10_ha": 16716
+      }
+    }
+  },
+  "generado": "2026-12-06"
+}

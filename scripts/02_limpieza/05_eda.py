@@ -223,21 +223,27 @@ def ranking_y_mapas() -> pd.DataFrame:
     ax.set_xlabel("superficie cosechada media (ha, escala logarítmica)")
     ax.set_ylabel("rendimiento 2003-2025 (t/ha)")
     marcar = pd.concat([k.head(5), k.nlargest(3, "rendimiento_periodo_t_ha"), k.nsmallest(3, "rendimiento_periodo_t_ha")]).drop_duplicates("cvegeo")
+    # Posición a mano de las etiquetas que se encimaban (D7, Fase 6)
+    pos = {"Atzalan": (6, 10, "left"), "Huatusco": (14, 1, "left"), "Ixhuatlán del Café": (6, -11, "left"),
+           "Tezonapa": (0, 8, "center"), "Ixhuatlancillo": (0, 8, "center"), "Mariano Escobedo": (8, -3, "left"),
+           "San Juan Evangelista": (12, -15, "right"), "Acayucan": (8, -3, "left")}
     for _, f in marcar.iterrows():
-        ax.annotate(f.municipio, (f.cosechada_media_ha, f.rendimiento_periodo_t_ha), xytext=(5, 3),
-                    textcoords="offset points", fontsize=8, color=TXT)
+        dx, dy, ha = pos.get(f.municipio, (5, 3, "left"))
+        ax.annotate(f.municipio, (f.cosechada_media_ha, f.rendimiento_periodo_t_ha), xytext=(dx, dy),
+                    textcoords="offset points", fontsize=8, color=TXT, ha=ha)
     ax.set_title(f"Producir mucho no es producir bien (Spearman {RES['ranking']['spearman_tamano_vs_rendimiento']:+.2f})")
     guardar(fig, "fig_03_tamano_vs_rendimiento", F_SIAP + "; 99 municipios cafetaleros")
     # Mapas
     mg = gpd.read_file(RAW / "inegi_mg/mgem_30_veracruz.geojson")[["cvegeo", "geometry"]].merge(k, on="cvegeo", how="left")
-    fig, ax = plt.subplots(1, 2, figsize=(11, 7))
+    fig, ax = plt.subplots(1, 2, figsize=(11, 6.2))
     for a_, col, tit in [(ax[0], "pct_produccion_estatal", "Participación en la producción estatal (%)"),
                          (ax[1], "rendimiento_periodo_t_ha", "Rendimiento 2003-2025 (t/ha)")]:
         mg[mg[col].isna()].plot(ax=a_, color="#efefef", edgecolor=SURF, linewidth=0.3)
         mg[mg[col].notna()].plot(ax=a_, column=col, cmap=SEQ, edgecolor=SURF, linewidth=0.3, legend=True,
                                  legend_kwds={"shrink": 0.5, "orientation": "horizontal", "pad": 0.02})
-        a_.set_title(tit)
+        a_.set_title(tit, loc="center")
         a_.set_axis_off()
+    fig.subplots_adjust(left=0.01, right=0.99, top=0.90, bottom=0.03, wspace=0.02)
     fig.suptitle("Dónde está el café y dónde rinde más (gris: no cafetalero)", x=0.02, ha="left", fontsize=12, fontweight="bold")
     guardar(fig, "fig_04_mapas_produccion_rendimiento", F_SIAP + "; límites municipales INEGI")
     return k

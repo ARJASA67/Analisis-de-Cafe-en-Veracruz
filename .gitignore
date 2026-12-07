@@ -19,3 +19,14 @@ __pycache__/
 
 # Biblioteca local de R (scripts/03_supuestos/instalar_paquetes.R)
 .r_lib/
+
+# Programas locales para generar el reporte (Fase 6): pandoc, docx de npm y PyMuPDF
+.herramientas/
+
+# Registros de corridas y descargas
+*.log
+outputs/fase1/era5land_horaria_trabajos.json
+
+# Fase 6: intermedios que se regeneran (los spec llevan rutas locales); sí se suben los Word y los PDF
+outputs/fase6/*/spec.json
+outputs/fase6/*/preview/*.jpg

@@ -1,0 +1,765 @@
+{
+  "L1 explicativo": {
+    "n_entrena": 1121,
+    "n_prueba": 594,
+    "anios_prueba": [2019, 2024],
+    "vif_max": 3.893
+  },
+  "L2 alerta temprana": {
+    "n_entrena": 1121,
+    "n_prueba": 693,
+    "anios_prueba": [2019, 2025],
+    "vif_max": 1.43
+  },
+  "L3 alerta solo dinámica": {
+    "n_entrena": 1121,
+    "n_prueba": 693,
+    "anios_prueba": [2019, 2025],
+    "vif_max": 2.179
+  },
+  "comparacion_L2_L3": [
+    {
+      "muestra": "prueba 2019+",
+      "n": 693,
+      "eventos": 32,
+      "auc_L2": 0.667,
+      "auc_L3": 0.865,
+      "delong_z": -5.859,
+      "delong_p": 4.66e-09,
+      "spearman_global": 0.688,
+      "comunes_top_media": 5.857,
+      "aciertos_top_L2": 12,
+      "aciertos_top_L3": 12,
+      "eventos_en_anios": 32
+    },
+    {
+      "muestra": "ventana creciente 2010+",
+      "n": 1565,
+      "eventos": 351,
+      "auc_L2": 0.802,
+      "auc_L3": 0.845,
+      "delong_z": -4.861,
+      "delong_p": 1.17e-06,
+      "spearman_global": 0.828,
+      "comunes_top_media": 7.188,
+      "aciertos_top_L2": 76,
+      "aciertos_top_L3": 74,
+      "eventos_en_anios": 351
+    }
+  ],
+  "metricas": [
+    {
+      "modelo": "L1 explicativo",
+      "muestra": "entrenamiento (2006-2018)",
+      "n": 1121,
+      "eventos": 405,
+      "tasa": 0.361,
+      "media_pred": 0.361,
+      "auc": 0.826,
+      "auc_ic": [0.8, 0.852],
+      "brier": 0.156,
+      "brier_ref": 0.231,
+      "cal": [-0, 1],
+      "hl_p": 0.00337
+    },
+    {
+      "modelo": "L1 explicativo",
+      "muestra": "prueba (2019+)",
+      "n": 594,
+      "eventos": 32,
+      "tasa": 0.054,
+      "media_pred": 0.444,
+      "auc": 0.749,
+      "auc_ic": [0.687, 0.812],
+      "brier": 0.254,
+      "brier_ref": 0.051,
+      "cal": [-3.438, 0.586],
+      "hl_p": 0
+    },
+    {
+      "modelo": "L2 alerta temprana",
+      "muestra": "entrenamiento (2006-2018)",
+      "n": 1121,
+      "eventos": 405,
+      "tasa": 0.361,
+      "media_pred": 0.361,
+      "auc": 0.797,
+      "auc_ic": [0.77, 0.825],
+      "brier": 0.169,
+      "brier_ref": 0.231,
+      "cal": [-0, 1],
+      "hl_p": 0.0397
+    },
+    {
+      "modelo": "L2 alerta temprana",
+      "muestra": "prueba (2019+)",
+      "n": 693,
+      "eventos": 32,
+      "tasa": 0.046,
+      "media_pred": 0.286,
+      "auc": 0.667,
+      "auc_ic": [0.589, 0.746],
+      "brier": 0.131,
+      "brier_ref": 0.044,
+      "cal": [-2.397, 0.532],
+      "hl_p": 0
+    },
+    {
+      "modelo": "L3 alerta solo dinámica",
+      "muestra": "entrenamiento (2006-2018)",
+      "n": 1121,
+      "eventos": 405,
+      "tasa": 0.361,
+      "media_pred": 0.361,
+      "auc": 0.778,
+      "auc_ic": [0.75, 0.806],
+      "brier": 0.18,
+      "brier_ref": 0.231,
+      "cal": [-0, 1],
+      "hl_p": 0.0651
+    },
+    {
+      "modelo": "L3 alerta solo dinámica",
+      "muestra": "prueba (2019+)",
+      "n": 693,
+      "eventos": 32,
+      "tasa": 0.046,
+      "media_pred": 0.181,
+      "auc": 0.865,
+      "auc_ic": [0.796, 0.935],
+      "brier": 0.058,
+      "brier_ref": 0.044,
+      "cal": [-1.634, 1.845],
+      "hl_p": 0
+    },
+    {
+      "modelo": "referencia: tasa histórica del municipio",
+      "muestra": "prueba (2019+)",
+      "n": 693,
+      "eventos": 32,
+      "tasa": 0.046,
+      "media_pred": 0.362,
+      "auc": 0.484,
+      "auc_ic": [0.374, 0.593],
+      "brier": 0.171,
+      "brier_ref": 0.044,
+      "cal": [-2.625, 0.049],
+      "hl_p": 0
+    },
+    {
+      "modelo": "referencia: persistencia (mala el año anterior)",
+      "muestra": "prueba (2019+)",
+      "n": 693,
+      "eventos": 32,
+      "tasa": 0.046,
+      "media_pred": 0.146,
+      "auc": 0.804,
+      "auc_ic": [0.722, 0.887],
+      "brier": 0.083,
+      "brier_ref": 0.044,
+      "cal": [-3.284, 0.552],
+      "hl_p": null
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "muestra": "2010-2025, un año a la vez",
+      "n": 1565,
+      "eventos": 351,
+      "tasa": 0.224,
+      "media_pred": 0.271,
+      "auc": 0.802,
+      "auc_ic": [0.775, 0.829],
+      "brier": 0.134,
+      "brier_ref": 0.174,
+      "cal": [-0.315, 1.114],
+      "hl_p": 7.56e-07
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "muestra": "2010-2025, un año a la vez",
+      "n": 1565,
+      "eventos": 351,
+      "tasa": 0.224,
+      "media_pred": 0.228,
+      "auc": 0.845,
+      "auc_ic": [0.822, 0.868],
+      "brier": 0.124,
+      "brier_ref": 0.174,
+      "cal": [-0.024, 1.568],
+      "hl_p": 1.94e-06
+    },
+    {
+      "modelo": "L2 con mala_10",
+      "muestra": "prueba (2019+)",
+      "n": 693,
+      "eventos": 47,
+      "tasa": 0.068,
+      "media_pred": 0.322,
+      "auc": 0.718,
+      "auc_ic": [0.652, 0.784],
+      "brier": 0.15,
+      "brier_ref": 0.063,
+      "cal": [-2.158, 0.75],
+      "hl_p": 0
+    },
+    {
+      "modelo": "L2 con mala_20",
+      "muestra": "prueba (2019+)",
+      "n": 693,
+      "eventos": 19,
+      "tasa": 0.027,
+      "media_pred": 0.263,
+      "auc": 0.595,
+      "auc_ic": [0.5, 0.691],
+      "brier": 0.117,
+      "brier_ref": 0.027,
+      "cal": [-2.839, 0.272],
+      "hl_p": 0
+    },
+    {
+      "modelo": "L2 con mala_15_fija",
+      "muestra": "prueba (2019+)",
+      "n": 693,
+      "eventos": 350,
+      "tasa": 0.505,
+      "media_pred": 0.401,
+      "auc": 0.757,
+      "auc_ic": [0.72, 0.794],
+      "brier": 0.219,
+      "brier_ref": 0.25,
+      "cal": [0.481, 1.046],
+      "hl_p": 0
+    }
+  ],
+  "razones_momios_significativas": {
+    "L1 explicativo": {
+      "an_tmin_media_anual": {
+        "or": 10.019,
+        "ic": [3.627, 27.679],
+        "p": 8.8e-06
+      },
+      "an_ppt_prim": {
+        "or": 1.628,
+        "ic": [1.255, 2.112],
+        "p": 0.000239
+      },
+      "an_tmax_max_prim": {
+        "or": 1.496,
+        "ic": [1.129, 1.983],
+        "p": 0.00503
+      },
+      "decl_ciclon_ant": {
+        "or": 0.72,
+        "ic": [0.542, 0.958],
+        "p": 0.0239
+      },
+      "rel_ant": {
+        "or": 0.706,
+        "ic": [0.649, 0.768],
+        "p": 5.48e-16
+      },
+      "base_rel": {
+        "or": 1.407,
+        "ic": [1.297, 1.527],
+        "p": 1.86e-16
+      },
+      "cli_F2": {
+        "or": 1.36,
+        "ic": [1.047, 1.767],
+        "p": 0.0213
+      }
+    },
+    "L2 alerta temprana": {
+      "an_ppt_prim": {
+        "or": 1.849,
+        "ic": [1.563, 2.189],
+        "p": 8.79e-13
+      },
+      "an_tmax_max_prim": {
+        "or": 1.247,
+        "ic": [1.033, 1.505],
+        "p": 0.0216
+      },
+      "an_tmin_min_prim": {
+        "or": 1.478,
+        "ic": [1.217, 1.795],
+        "p": 8.16e-05
+      },
+      "decl_ciclon_ant": {
+        "or": 0.581,
+        "ic": [0.425, 0.793],
+        "p": 0.000636
+      },
+      "rel_ant": {
+        "or": 0.713,
+        "ic": [0.662, 0.767],
+        "p": 1.8e-19
+      },
+      "base_rel": {
+        "or": 1.428,
+        "ic": [1.33, 1.533],
+        "p": 8.56e-23
+      }
+    },
+    "L2 con mala_10": {
+      "an_ppt_prim": {
+        "or": 1.735,
+        "ic": [1.489, 2.02],
+        "p": 1.44e-12
+      },
+      "an_tmin_min_prim": {
+        "or": 1.496,
+        "ic": [1.246, 1.796],
+        "p": 1.57e-05
+      },
+      "decl_ciclon_ant": {
+        "or": 0.695,
+        "ic": [0.525, 0.92],
+        "p": 0.0109
+      },
+      "rel_ant": {
+        "or": 0.692,
+        "ic": [0.641, 0.748],
+        "p": 1.3e-20
+      },
+      "base_rel": {
+        "or": 1.409,
+        "ic": [1.328, 1.496],
+        "p": 2.07e-29
+      }
+    },
+    "L2 con mala_15_fija": {
+      "an_ppt_prim": {
+        "or": 1.308,
+        "ic": [1.101, 1.554],
+        "p": 0.00224
+      },
+      "an_tmin_min_prim": {
+        "or": 1.636,
+        "ic": [1.42, 1.884],
+        "p": 9.83e-12
+      },
+      "decl_ciclon_ant": {
+        "or": 0.661,
+        "ic": [0.493, 0.887],
+        "p": 0.00574
+      },
+      "rel_ant": {
+        "or": 0.717,
+        "ic": [0.667, 0.77],
+        "p": 9.19e-20
+      },
+      "base_rel": {
+        "or": 0.827,
+        "ic": [0.755, 0.906],
+        "p": 4.21e-05
+      }
+    },
+    "L2 con mala_20": {
+      "an_ppt_prim": {
+        "or": 1.839,
+        "ic": [1.515, 2.231],
+        "p": 6.7e-10
+      },
+      "an_tmax_max_prim": {
+        "or": 1.347,
+        "ic": [1.117, 1.625],
+        "p": 0.00181
+      },
+      "an_tmin_min_prim": {
+        "or": 1.491,
+        "ic": [1.229, 1.808],
+        "p": 4.95e-05
+      },
+      "decl_ciclon_ant": {
+        "or": 0.553,
+        "ic": [0.397, 0.77],
+        "p": 0.000444
+      },
+      "rel_ant": {
+        "or": 0.731,
+        "ic": [0.677, 0.789],
+        "p": 7.47e-16
+      },
+      "base_rel": {
+        "or": 1.423,
+        "ic": [1.305, 1.553],
+        "p": 1.87e-15
+      },
+      "tipologia3": {
+        "or": 0.683,
+        "ic": [0.47, 0.995],
+        "p": 0.0467
+      }
+    },
+    "L3 alerta solo dinámica": {
+      "rel_ant": {
+        "or": 0.805,
+        "ic": [0.744, 0.872],
+        "p": 1.04e-07
+      },
+      "base_rel": {
+        "or": 1.37,
+        "ic": [1.256, 1.494],
+        "p": 1.26e-12
+      },
+      "mala_ant": {
+        "or": 2.487,
+        "ic": [1.713, 3.611],
+        "p": 1.69e-06
+      }
+    }
+  },
+  "clasificacion": [
+    {
+      "modelo": "L1 explicativo",
+      "muestra": "entrenamiento",
+      "umbral": 0.365965360041215,
+      "sensibilidad": 0.758024691358025,
+      "especificidad": 0.756983240223464,
+      "vpp": 0.638253638253638,
+      "alertas": 481,
+      "_row": "L1 explicativo.1"
+    },
+    {
+      "modelo": "L1 explicativo",
+      "muestra": "prueba",
+      "umbral": 0.365965360041215,
+      "sensibilidad": 0.9375,
+      "especificidad": 0.459074733096085,
+      "vpp": 0.0898203592814371,
+      "alertas": 334,
+      "_row": "L1 explicativo.2"
+    },
+    {
+      "modelo": "L2 alerta temprana",
+      "muestra": "entrenamiento",
+      "umbral": 0.390019385825877,
+      "sensibilidad": 0.701234567901235,
+      "especificidad": 0.761173184357542,
+      "vpp": 0.624175824175824,
+      "alertas": 455,
+      "_row": "L2 alerta temprana.1"
+    },
+    {
+      "modelo": "L2 alerta temprana",
+      "muestra": "prueba",
+      "umbral": 0.390019385825877,
+      "sensibilidad": 0.4375,
+      "especificidad": 0.714069591527988,
+      "vpp": 0.0689655172413793,
+      "alertas": 203,
+      "_row": "L2 alerta temprana.2"
+    },
+    {
+      "modelo": "L3 alerta solo dinámica",
+      "muestra": "entrenamiento",
+      "umbral": 0.360310996068435,
+      "sensibilidad": 0.708641975308642,
+      "especificidad": 0.756983240223464,
+      "vpp": 0.622559652928417,
+      "alertas": 461,
+      "_row": "L3 alerta solo dinámica.1"
+    },
+    {
+      "modelo": "L3 alerta solo dinámica",
+      "muestra": "prueba",
+      "umbral": 0.360310996068435,
+      "sensibilidad": 0.59375,
+      "especificidad": 0.942511346444781,
+      "vpp": 0.333333333333333,
+      "alertas": 57,
+      "_row": "L3 alerta solo dinámica.2"
+    }
+  ],
+  "ventana_por_anio": [
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2010,
+      "n": 89,
+      "tasa": 0.123595505617978,
+      "media_pred": 0.314340683104056,
+      "auc": 0.857808857808858,
+      "_row": "L2.2010"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2011,
+      "n": 94,
+      "tasa": 0.180851063829787,
+      "media_pred": 0.146451611105736,
+      "auc": 0.757066462948816,
+      "_row": "L2.2011"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2012,
+      "n": 97,
+      "tasa": 0.175257731958763,
+      "media_pred": 0.306521634606353,
+      "auc": 0.727205882352941,
+      "_row": "L2.2012"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2013,
+      "n": 99,
+      "tasa": 0.151515151515152,
+      "media_pred": 0.337837241128044,
+      "auc": 0.70952380952381,
+      "_row": "L2.2013"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2014,
+      "n": 98,
+      "tasa": 0.183673469387755,
+      "media_pred": 0.240419355991993,
+      "auc": 0.868055555555556,
+      "_row": "L2.2014"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2015,
+      "n": 98,
+      "tasa": 0.581632653061224,
+      "media_pred": 0.186880714943026,
+      "auc": 0.598202824133504,
+      "_row": "L2.2015"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2016,
+      "n": 99,
+      "tasa": 0.808080808080808,
+      "media_pred": 0.479607125239024,
+      "auc": 0.801973684210526,
+      "_row": "L2.2016"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2017,
+      "n": 99,
+      "tasa": 0.626262626262626,
+      "media_pred": 0.61070346400131,
+      "auc": 0.738012205754141,
+      "_row": "L2.2017"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2018,
+      "n": 99,
+      "tasa": 0.424242424242424,
+      "media_pred": 0.461534346324461,
+      "auc": 0.788220551378446,
+      "_row": "L2.2018"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2019,
+      "n": 99,
+      "tasa": 0.181818181818182,
+      "media_pred": 0.239562516973995,
+      "auc": 0.780521262002744,
+      "_row": "L2.2019"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2020,
+      "n": 99,
+      "tasa": 0.0202020202020202,
+      "media_pred": 0.257367837120284,
+      "auc": 0.5,
+      "_row": "L2.2020"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2021,
+      "n": 99,
+      "tasa": 0.0505050505050505,
+      "media_pred": 0.170414673864318,
+      "auc": 0.751063829787234,
+      "_row": "L2.2021"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2022,
+      "n": 99,
+      "tasa": 0.0202020202020202,
+      "media_pred": 0.0648109491764765,
+      "auc": 0.969072164948454,
+      "_row": "L2.2022"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2023,
+      "n": 99,
+      "tasa": 0.0303030303030303,
+      "media_pred": 0.168536302041836,
+      "auc": 0.802083333333333,
+      "_row": "L2.2023"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2024,
+      "n": 99,
+      "tasa": 0.0202020202020202,
+      "media_pred": 0.135538302575368,
+      "auc": 0.922680412371134,
+      "_row": "L2.2024"
+    },
+    {
+      "modelo": "L2 ventana creciente",
+      "anio": 2025,
+      "n": 99,
+      "tasa": 0,
+      "media_pred": 0.211570247139753,
+      "auc": null,
+      "_row": "L2.2025"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2010,
+      "n": 89,
+      "tasa": 0.123595505617978,
+      "media_pred": 0.290174782049939,
+      "auc": 0.884615384615385,
+      "_row": "L3.2010"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2011,
+      "n": 94,
+      "tasa": 0.180851063829787,
+      "media_pred": 0.205336680893013,
+      "auc": 0.949579831932773,
+      "_row": "L3.2011"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2012,
+      "n": 97,
+      "tasa": 0.175257731958763,
+      "media_pred": 0.201769073503296,
+      "auc": 0.791176470588235,
+      "_row": "L3.2012"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2013,
+      "n": 99,
+      "tasa": 0.151515151515152,
+      "media_pred": 0.200744253051627,
+      "auc": 0.692063492063492,
+      "_row": "L3.2013"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2014,
+      "n": 98,
+      "tasa": 0.183673469387755,
+      "media_pred": 0.202866135204872,
+      "auc": 0.841666666666667,
+      "_row": "L3.2014"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2015,
+      "n": 98,
+      "tasa": 0.581632653061224,
+      "media_pred": 0.23752569901505,
+      "auc": 0.640564826700899,
+      "_row": "L3.2015"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2016,
+      "n": 99,
+      "tasa": 0.808080808080808,
+      "media_pred": 0.372196498848303,
+      "auc": 0.8375,
+      "_row": "L3.2016"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2017,
+      "n": 99,
+      "tasa": 0.626262626262626,
+      "media_pred": 0.481756298049545,
+      "auc": 0.765475152571927,
+      "_row": "L3.2017"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2018,
+      "n": 99,
+      "tasa": 0.424242424242424,
+      "media_pred": 0.388220322147561,
+      "auc": 0.815789473684211,
+      "_row": "L3.2018"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2019,
+      "n": 99,
+      "tasa": 0.181818181818182,
+      "media_pred": 0.278788640298529,
+      "auc": 0.829218106995885,
+      "_row": "L3.2019"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2020,
+      "n": 99,
+      "tasa": 0.0202020202020202,
+      "media_pred": 0.167914884576625,
+      "auc": 0.525773195876289,
+      "_row": "L3.2020"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2021,
+      "n": 99,
+      "tasa": 0.0505050505050505,
+      "media_pred": 0.105197849955288,
+      "auc": 0.834042553191489,
+      "_row": "L3.2021"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2022,
+      "n": 99,
+      "tasa": 0.0202020202020202,
+      "media_pred": 0.131215131710844,
+      "auc": 0.979381443298969,
+      "_row": "L3.2022"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2023,
+      "n": 99,
+      "tasa": 0.0303030303030303,
+      "media_pred": 0.12477939686018,
+      "auc": 0.850694444444444,
+      "_row": "L3.2023"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2024,
+      "n": 99,
+      "tasa": 0.0202020202020202,
+      "media_pred": 0.132127461749656,
+      "auc": 0.989690721649485,
+      "_row": "L3.2024"
+    },
+    {
+      "modelo": "L3 ventana creciente",
+      "anio": 2025,
+      "n": 99,
+      "tasa": 0,
+      "media_pred": 0.128796139840726,
+      "auc": null,
+      "_row": "L3.2025"
+    }
+  ]
+}

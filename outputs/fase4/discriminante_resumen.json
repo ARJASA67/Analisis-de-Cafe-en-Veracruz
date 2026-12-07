@@ -1,0 +1,242 @@
+{
+  "n": 99,
+  "tamanos": {
+    "1": 49,
+    "2": 28,
+    "3": 22
+  },
+  "nombres": {
+    "1": "Zona alta central",
+    "2": "Tierra baja tecnificada",
+    "3": "Sierra indígena de bajo manejo"
+  },
+  "azar": {
+    "proporcional": 0.374,
+    "maximo": 0.495
+  },
+  "A_factores": {
+    "normalidad_por_tipologia": [
+      {
+        "tipologia": "1",
+        "n": 49,
+        "mardia_asimetria_p": "<0.001",
+        "mardia_curtosis_p": "0.245",
+        "henze_zirkler_p": "<0.001"
+      },
+      {
+        "tipologia": "2",
+        "n": 28,
+        "mardia_asimetria_p": "0.132",
+        "mardia_curtosis_p": "0.154",
+        "henze_zirkler_p": "<0.001"
+      },
+      {
+        "tipologia": "3",
+        "n": 22,
+        "mardia_asimetria_p": "0.309",
+        "mardia_curtosis_p": "0.355",
+        "henze_zirkler_p": "<0.001"
+      }
+    ],
+    "box_m": {
+      "chi2": 226.005,
+      "gl": 72,
+      "p": 8.44e-18
+    },
+    "wilks": {
+      "lambda": 0.058,
+      "p": 1.57e-46
+    },
+    "pillai": {
+      "traza": 1.514,
+      "p": 9.64e-47
+    },
+    "proporcion_traza": [0.592, 0.408],
+    "correlacion_canonica": [0.889, 0.85],
+    "exactitud_resustitucion": 0.98,
+    "lda_loo": {
+      "exactitud": 0.939,
+      "kappa": 0.902,
+      "q_press": 163.636,
+      "sensibilidad": {
+        "1": 1,
+        "2": 0.857,
+        "3": 0.909
+      }
+    },
+    "qda_loo": {
+      "exactitud": 0.879,
+      "kappa": 0.808,
+      "sensibilidad": {
+        "1": 0.878,
+        "2": 0.857,
+        "3": 0.909
+      }
+    },
+    "lda_loo_sin_atipicos": {
+      "n": 76,
+      "exactitud": 0.921,
+      "kappa": 0.848
+    },
+    "mal_clasificados_lda": ["Coahuitlán", "Colipa", "Coxquihui", "Emiliano Zapata", "Misantla", "Tezonapa"]
+  },
+  "B_originales": {
+    "variables_candidatas": 41,
+    "seleccionadas": ["ca22_pct_insecticida_quim", "iter_pct_hli", "ca22_pct_prob_costos", "ppt_fmam", "tend_tmax_decada", "ca22_pct_monitorea_plagas", "ca22_pct_prob_intermediarios", "iter_pct_pob_rural"],
+    "pasos": [
+      {
+        "paso": 1,
+        "variable": "ca22_pct_insecticida_quim",
+        "wilks": 0.284667073822313,
+        "f_parcial": 120.618025806389,
+        "p": 6.42965073869885e-27
+      },
+      {
+        "paso": 2,
+        "variable": "iter_pct_hli",
+        "wilks": 0.102861635558196,
+        "f_parcial": 83.9550943428237,
+        "p": 1.00234897484361e-21
+      },
+      {
+        "paso": 3,
+        "variable": "ca22_pct_prob_costos",
+        "wilks": 0.0662039394577561,
+        "f_parcial": 26.0243080824528,
+        "p": 1.01304594458742e-09
+      },
+      {
+        "paso": 4,
+        "variable": "ppt_fmam",
+        "wilks": 0.0559675283220781,
+        "f_parcial": 8.50480862885014,
+        "p": 0.000405444777612687
+      },
+      {
+        "paso": 5,
+        "variable": "tend_tmax_decada",
+        "wilks": 0.0502975346374094,
+        "f_parcial": 5.18553665452966,
+        "p": 0.0073465975748388
+      },
+      {
+        "paso": 6,
+        "variable": "ca22_pct_monitorea_plagas",
+        "wilks": 0.0460184648696687,
+        "f_parcial": 4.23085982949702,
+        "p": 0.0174999577173535
+      },
+      {
+        "paso": 7,
+        "variable": "ca22_pct_prob_intermediarios",
+        "wilks": 0.0413342336584624,
+        "f_parcial": 5.09965676988247,
+        "p": 0.00797993484100216
+      },
+      {
+        "paso": 8,
+        "variable": "iter_pct_pob_rural",
+        "wilks": 0.0374485253528396,
+        "f_parcial": 4.61737860092009,
+        "p": 0.0123610385316182
+      }
+    ],
+    "wilks_final": 0.037,
+    "proporcion_traza": [0.636, 0.364],
+    "correlacion_canonica": [0.919, 0.87],
+    "normalidad_por_tipologia": [
+      {
+        "tipologia": "1",
+        "n": 49,
+        "mardia_asimetria_p": "<0.001",
+        "mardia_curtosis_p": "<0.001",
+        "henze_zirkler_p": "<0.001"
+      },
+      {
+        "tipologia": "2",
+        "n": 28,
+        "mardia_asimetria_p": "0.016",
+        "mardia_curtosis_p": "0.767",
+        "henze_zirkler_p": "0.004"
+      },
+      {
+        "tipologia": "3",
+        "n": 22,
+        "mardia_asimetria_p": "0.658",
+        "mardia_curtosis_p": "0.251",
+        "henze_zirkler_p": "0.134"
+      }
+    ],
+    "box_m": {
+      "chi2": 230.784,
+      "gl": 72,
+      "p": 1.59e-18
+    },
+    "exactitud_resustitucion": 0.96,
+    "lda_loo_seleccion_con_todos": 0.96,
+    "lda_loo_anidada": {
+      "exactitud": 0.939,
+      "kappa": 0.904,
+      "q_press": 163.636,
+      "sensibilidad": {
+        "1": 0.939,
+        "2": 0.929,
+        "3": 0.955
+      }
+    },
+    "qda_loo": {
+      "exactitud": 0.899,
+      "kappa": 0.84,
+      "sensibilidad": {
+        "1": 0.918,
+        "2": 0.893,
+        "3": 0.864
+      }
+    },
+    "seleccion_en_pliegues": {
+      "ca22_pct_insecticida_quim": 1,
+      "ca22_pct_prob_costos": 1,
+      "iter_pct_hli": 1,
+      "ppt_fmam": 1,
+      "ca22_pct_monitorea_plagas": 0.97979797979798,
+      "ca22_pct_prob_intermediarios": 0.97979797979798,
+      "iter_pct_pob_rural": 0.939393939393939,
+      "tend_tmax_decada": 0.505050505050505,
+      "tend_ppt_decada": 0.444444444444444,
+      "ca22_pct_apoyo_sembrando_vida": 0.383838383838384,
+      "iter_graproes": 0.242424242424242,
+      "iter_pct_internet": 0.242424242424242,
+      "sd_tmax_media_anual": 0.161616161616162,
+      "ca22_pct_prod_sin_estudios": 0.0505050505050505,
+      "imm2020_im": 0.0404040404040404,
+      "iter_pct_piso_tierra": 0.0101010101010101,
+      "tend_def_decada": 0.0101010101010101,
+      "geo_alt_cafe_media_m": 0.0101010101010101
+    },
+    "top_estructura_ld1": {
+      "iter_pct_hli": -0.854,
+      "ca22_pct_prob_costos": 0.777,
+      "imm2020_im": 0.768,
+      "ca22_pct_prod_indigena": -0.701,
+      "iter_pct_piso_tierra": -0.646,
+      "ca22_pct_fertilizantes": 0.635,
+      "iter_pct_sinder": 0.595,
+      "ca22_pct_prod_sin_estudios": -0.59,
+      "iter_pct_internet": 0.53,
+      "iter_graproes": 0.523
+    },
+    "top_estructura_ld2": {
+      "ca22_pct_insecticida_quim": -0.89,
+      "ca22_pct_herbicida_quim": -0.833,
+      "ca22_pct_fungicida_quim": -0.766,
+      "tmax_media_anual": -0.748,
+      "vpd_media_anual": -0.745,
+      "geo_alt_cafe_media_m": 0.652,
+      "def_anual": -0.621,
+      "ca22_pct_control_biologico": -0.619,
+      "ca22_pct_protege_ambiente": -0.549,
+      "ca22_pct_monitorea_plagas": -0.458
+    },
+    "mal_clasificados_anidada": ["Coahuitlán", "Coxquihui", "Misantla", "Rafael Delgado", "Tepetlán", "Vega de Alatorre"]
+  }
+}

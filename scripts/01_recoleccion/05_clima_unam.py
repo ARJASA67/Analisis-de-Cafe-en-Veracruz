@@ -13,9 +13,22 @@ en las normales y como 2030-MM-01 en los cambios proyectados):
   Tmax y Tmin. Solo sirven de referencia para elegir los escenarios simples de la
   etapa 6 del PRD; el proyecto no proyecta clima propio.
 
+Agregado en la sesión 8 (G15, fechar +1 °C y +2 °C):
+- Cambio proyectado de Tmax media en los horizontes medio 2041-2060 y lejano
+  2081-2100 (RCP 4.5 y 8.5).
+- Escenarios de Tmax extrema mensual (valor absoluto) en los tres horizontes. El
+  portal no publica el cambio de la Tmax extrema como capa; se obtiene restando
+  la normal cn_tmaxtmax_raster.
+El año ficticio con el que el servidor codifica el mes cambia por capa (2014,
+2030, 2050, 2090), así que se lee de DescribeCoverage.
+
 El repositorio ri.atmosfera.unam.mx que cita el atlas no resuelve en DNS al 2026-12-01.
 """
-from _descarga import RAW, descargar
+import re
+
+import requests
+
+from _descarga import RAW, UA, descargar
 
 DESTINO = RAW / "clima" / "unam_uniatmos"
 WCS = ("https://uniatmos.atmosfera.unam.mx/geoserver/wcs?service=WCS&version=2.0.1"
@@ -35,14 +48,35 @@ CAPAS = {
     "chg_8_5_prec_cercano_raster": "Cambio de precipitación, RCP 8.5, 2021-2040",
     "chg_8_5_tmax_cercano_raster": "Cambio de temperatura máxima, RCP 8.5, 2021-2040",
     "chg_8_5_tmin_cercano_raster": "Cambio de temperatura mínima, RCP 8.5, 2021-2040",
+    # G15 (sesión 8)
+    "chg_4_5_tmax_medio_raster": "Cambio de temperatura máxima, RCP 4.5, 2041-2060",
+    "chg_4_5_tmax_lejano_raster": "Cambio de temperatura máxima, RCP 4.5, 2081-2100",
+    "chg_8_5_tmax_medio_raster": "Cambio de temperatura máxima, RCP 8.5, 2041-2060",
+    "chg_8_5_tmax_lejano_raster": "Cambio de temperatura máxima, RCP 8.5, 2081-2100",
+    "esc_4_5_tmaxtmax_c_raster": "Tmax extrema mensual, escenario RCP 4.5, 2021-2040",
+    "esc_4_5_tmaxtmax_m_raster": "Tmax extrema mensual, escenario RCP 4.5, 2041-2060",
+    "esc_4_5_tmaxtmax_l_raster": "Tmax extrema mensual, escenario RCP 4.5, 2081-2100",
+    "esc_8_5_tmaxtmax_c_raster": "Tmax extrema mensual, escenario RCP 8.5, 2021-2040",
+    "esc_8_5_tmaxtmax_m_raster": "Tmax extrema mensual, escenario RCP 8.5, 2041-2060",
+    "esc_8_5_tmaxtmax_l_raster": "Tmax extrema mensual, escenario RCP 8.5, 2081-2100",
 }
+
+DESCRIBE = ("https://uniatmos.atmosfera.unam.mx/geoserver/wcs?service=WCS&version=2.0.1"
+            "&request=DescribeCoverage&coverageId=uniatmosar6__{capa}")
+
+
+def anio_ficticio(capa: str) -> int:
+    """Año con el que el servidor codifica los 12 meses de la capa."""
+    xml = requests.get(DESCRIBE.format(capa=capa), headers=UA, timeout=120).text
+    return int(re.search(r"<gml:timePosition>(\d{4})-", xml).group(1))
 
 
 def main() -> None:
     for capa, desc in CAPAS.items():
         print(f"UNAM: {capa}")
-        # Las normales usan 2014 como año ficticio; los cambios proyectados usan 2030
-        anio_ref = 2030 if capa.startswith("chg_") else 2014
+        if all((DESTINO / capa / f"{capa}_mes{m:02d}.tif").exists() for m in range(1, 13)):
+            continue
+        anio_ref = anio_ficticio(capa)
         for mes in range(1, 13):
             fecha = f"{anio_ref}-{mes:02d}-01"
             descargar(WCS.format(capa=capa, fecha=fecha),

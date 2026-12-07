@@ -1,0 +1,13 @@
+indicador,variable,promedio_ponderado_por_up,mediana_municipal,minimo,maximo,nota
+Superficie media de café por unidad (ha),ca22_cafe_sup_media_up_ha,1.55,1.26,0.25,4.24,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Productores de 65 años o más (%),ca22_pct_prod_65_mas,24.85,25.35,12.09,45.45,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Productoras mujeres (%),ca22_pct_productoras_mujeres,24.04,19.6,5.52,52.95,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Productores indígenas (%),ca22_pct_prod_indigena,34.46,25.83,1.8,99.69,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Recibió asistencia técnica (% de las UP con tecnología),ca22_pct_asistencia_tecnica,5.61,5.28,0.0,20.75,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Obtuvo crédito (% de todas las UP),ca22_pct_obtuvo_credito,4.48,3.27,0.0,27.64,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Usa fertilizantes (%),ca22_pct_fertilizantes,47.74,52.77,2.13,88.49,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Costos altos de insumos (% de las UP con problemas),ca22_pct_prob_costos,87.11,90.96,28.72,98.91,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Intermediarios (% de las UP con problemas),ca22_pct_prob_intermediarios,20.21,16.63,0.0,61.82,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Falta de mano de obra (% de las UP con problemas),ca22_pct_prob_mano_obra,18.58,16.22,0.96,70.99,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Pérdidas por enfermedad (% de las UP con pérdidas biológicas),ca22_pct_perd_enfermedad,26.6,25.87,0.0,77.27,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"
+Pérdidas por plaga (% de las UP con pérdidas biológicas),ca22_pct_perd_plaga,89.05,90.07,40.91,100.0,"CA2022: todas las UP agrícolas del municipio, no solo las de café; promedio ponderado por UP de café"

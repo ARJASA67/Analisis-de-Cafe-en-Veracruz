@@ -1,0 +1,111 @@
+ranking,posicion,municipio,ddr,tipologia,valor,unidad
+Más producción,1,Tezonapa,Fortín,Sierra indígena de bajo manejo,21283.06,t/año
+Más producción,2,Atzalan,Martínez de la Torre,Zona alta central,14926.28,t/año
+Más producción,3,Zongolica,Fortín,Sierra indígena de bajo manejo,12495.334,t/año
+Más producción,4,Huatusco,Fortín,Zona alta central,12173.087,t/año
+Más producción,5,Coatepec,Coatepec,Zona alta central,11669.029,t/año
+Más producción,6,Juchique de Ferrer,Martínez de la Torre,Zona alta central,11520.146,t/año
+Más producción,7,Ixhuatlán del Café,Fortín,Zona alta central,9904.896,t/año
+Más producción,8,Misantla,Martínez de la Torre,Tierra baja tecnificada,9087.731,t/año
+Más producción,9,Totutla,Fortín,Zona alta central,8983.454,t/año
+Más producción,10,Tlaltetela,Fortín,Zona alta central,7257.857,t/año
+Menos producción,1,Oluta,Jáltipan,Tierra baja tecnificada,6.593,t/año
+Menos producción,2,Apazapan,Coatepec,Tierra baja tecnificada,12.956,t/año
+Menos producción,3,Acayucan,Jáltipan,Tierra baja tecnificada,16.294,t/año
+Menos producción,4,Papantla,Martínez de la Torre,Tierra baja tecnificada,17.08,t/año
+Menos producción,5,Sayula de Alemán,Jáltipan,Tierra baja tecnificada,18.009,t/año
+Menos producción,6,Cuitláhuac,Fortín,Tierra baja tecnificada,23.869,t/año
+Menos producción,7,San Juan Evangelista,Jáltipan,Tierra baja tecnificada,24.23,t/año
+Menos producción,8,Tlilapan,Fortín,Zona alta central,30.057,t/año
+Menos producción,9,Rafael Delgado,Fortín,Zona alta central,31.107,t/año
+Menos producción,10,Huayacocotla,Huayacocotla,Sierra indígena de bajo manejo,31.566,t/año
+Mejor rendimiento (>=100 ha),1,Catemaco,San Andrés Tuxtla,Tierra baja tecnificada,3.055,t/ha
+Mejor rendimiento (>=100 ha),2,Tenochtitlán,Martínez de la Torre,Zona alta central,2.903,t/ha
+Mejor rendimiento (>=100 ha),3,Yecuatla,Martínez de la Torre,Zona alta central,2.817,t/ha
+Mejor rendimiento (>=100 ha),4,Atzacan,Fortín,Zona alta central,2.713,t/ha
+Mejor rendimiento (>=100 ha),5,Juchique de Ferrer,Martínez de la Torre,Zona alta central,2.655,t/ha
+Mejor rendimiento (>=100 ha),6,Misantla,Martínez de la Torre,Tierra baja tecnificada,2.602,t/ha
+Mejor rendimiento (>=100 ha),7,Soteapan,Jáltipan,Tierra baja tecnificada,2.531,t/ha
+Mejor rendimiento (>=100 ha),8,Hueyapan de Ocampo,Jáltipan,Tierra baja tecnificada,2.517,t/ha
+Mejor rendimiento (>=100 ha),9,Vega de Alatorre,Martínez de la Torre,Zona alta central,2.231,t/ha
+Mejor rendimiento (>=100 ha),10,Mecayapan,Jáltipan,Tierra baja tecnificada,2.148,t/ha
+Peor rendimiento (>=100 ha),1,Texcatepec,Huayacocotla,Sierra indígena de bajo manejo,1.259,t/ha
+Peor rendimiento (>=100 ha),2,Ilamatlán,Huayacocotla,Sierra indígena de bajo manejo,1.263,t/ha
+Peor rendimiento (>=100 ha),3,Zacualpan,Huayacocotla,Sierra indígena de bajo manejo,1.273,t/ha
+Peor rendimiento (>=100 ha),4,Alto Lucero de Gutiérrez Barrios,La Antigua,Tierra baja tecnificada,1.301,t/ha
+Peor rendimiento (>=100 ha),5,Zontecomatlán de López y Fuentes,Huayacocotla,Sierra indígena de bajo manejo,1.303,t/ha
+Peor rendimiento (>=100 ha),6,Naranjal,Fortín,Zona alta central,1.318,t/ha
+Peor rendimiento (>=100 ha),7,Fortín,Fortín,Zona alta central,1.322,t/ha
+Peor rendimiento (>=100 ha),8,Amatlán de los Reyes,Fortín,Zona alta central,1.328,t/ha
+Peor rendimiento (>=100 ha),9,Córdoba,Fortín,Zona alta central,1.331,t/ha
+Peor rendimiento (>=100 ha),10,Coetzala,Fortín,Sierra indígena de bajo manejo,1.385,t/ha
+Más valor de la producción,1,Tezonapa,Fortín,Sierra indígena de bajo manejo,166.35,millones $ 2025/año
+Más valor de la producción,2,Atzalan,Martínez de la Torre,Zona alta central,118.308,millones $ 2025/año
+Más valor de la producción,3,Zongolica,Fortín,Sierra indígena de bajo manejo,98.118,millones $ 2025/año
+Más valor de la producción,4,Huatusco,Fortín,Zona alta central,98.028,millones $ 2025/año
+Más valor de la producción,5,Coatepec,Coatepec,Zona alta central,95.903,millones $ 2025/año
+Más valor de la producción,6,Juchique de Ferrer,Martínez de la Torre,Zona alta central,83.233,millones $ 2025/año
+Más valor de la producción,7,Ixhuatlán del Café,Fortín,Zona alta central,79.192,millones $ 2025/año
+Más valor de la producción,8,Totutla,Fortín,Zona alta central,72.205,millones $ 2025/año
+Más valor de la producción,9,Misantla,Martínez de la Torre,Tierra baja tecnificada,65.452,millones $ 2025/año
+Más valor de la producción,10,Tlaltetela,Fortín,Zona alta central,57.383,millones $ 2025/año
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",1,Hueyapan de Ocampo,Jáltipan,Tierra baja tecnificada,108.327,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",2,Tenochtitlán,Martínez de la Torre,Zona alta central,74.68,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",3,Soteapan,Jáltipan,Tierra baja tecnificada,54.771,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",4,Atzalan,Martínez de la Torre,Zona alta central,53.802,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",5,Filomeno Mata,Martínez de la Torre,Sierra indígena de bajo manejo,31.184,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",6,Misantla,Martínez de la Torre,Tierra baja tecnificada,28.166,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",7,Tequila,Fortín,Sierra indígena de bajo manejo,27.227,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",8,Ixhuatlán de Madero,Huayacocotla,Sierra indígena de bajo manejo,26.158,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",9,Juchique de Ferrer,Martínez de la Torre,Zona alta central,20.041,%
+"Más crecieron (2003-07 a 2021-25, base >=500 t)",10,Zongolica,Fortín,Sierra indígena de bajo manejo,17.543,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",1,Ixtaczoquitlán,Fortín,Zona alta central,-81.414,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",2,Fortín,Fortín,Zona alta central,-80.307,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",3,Córdoba,Fortín,Zona alta central,-76.571,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",4,Jalcomulco,Coatepec,Tierra baja tecnificada,-76.503,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",5,Amatlán de los Reyes,Fortín,Zona alta central,-76.27,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",6,Xalapa,Coatepec,Zona alta central,-71.664,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",7,Texcatepec,Huayacocotla,Sierra indígena de bajo manejo,-71.118,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",8,Naranjal,Fortín,Zona alta central,-60.636,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",9,Teocelo,Coatepec,Zona alta central,-57.864,%
+"Más cayeron (2003-07 a 2021-25, base >=500 t)",10,Tlapacoyan,Martínez de la Torre,Zona alta central,-56.553,%
+Más pérdida con +1 °C (escenario A),1,Tezonapa,Fortín,Sierra indígena de bajo manejo,24.032,millones $/año
+Más pérdida con +1 °C (escenario A),2,Atzalan,Martínez de la Torre,Zona alta central,17.091,millones $/año
+Más pérdida con +1 °C (escenario A),3,Zongolica,Fortín,Sierra indígena de bajo manejo,14.175,millones $/año
+Más pérdida con +1 °C (escenario A),4,Huatusco,Fortín,Zona alta central,14.162,millones $/año
+Más pérdida con +1 °C (escenario A),5,Coatepec,Coatepec,Zona alta central,13.855,millones $/año
+Más pérdida con +1 °C (escenario A),6,Juchique de Ferrer,Martínez de la Torre,Zona alta central,12.024,millones $/año
+Más pérdida con +1 °C (escenario A),7,Ixhuatlán del Café,Fortín,Zona alta central,11.44,millones $/año
+Más pérdida con +1 °C (escenario A),8,Totutla,Fortín,Zona alta central,10.431,millones $/año
+Más pérdida con +1 °C (escenario A),9,Misantla,Martínez de la Torre,Tierra baja tecnificada,9.456,millones $/año
+Más pérdida con +1 °C (escenario A),10,Tlaltetela,Fortín,Zona alta central,8.29,millones $/año
+Más brecha contra el p75 de su tipología,1,Tezonapa,Fortín,Sierra indígena de bajo manejo,57.948,millones $/año
+Más brecha contra el p75 de su tipología,2,Coatepec,Coatepec,Zona alta central,28.086,millones $/año
+Más brecha contra el p75 de su tipología,3,Emiliano Zapata,Coatepec,Tierra baja tecnificada,17.479,millones $/año
+Más brecha contra el p75 de su tipología,4,Atzalan,Martínez de la Torre,Zona alta central,15.994,millones $/año
+Más brecha contra el p75 de su tipología,5,Cosautlán de Carvajal,Coatepec,Zona alta central,14.812,millones $/año
+Más brecha contra el p75 de su tipología,6,Alto Lucero de Gutiérrez Barrios,La Antigua,Tierra baja tecnificada,13.454,millones $/año
+Más brecha contra el p75 de su tipología,7,Huatusco,Fortín,Zona alta central,10.337,millones $/año
+Más brecha contra el p75 de su tipología,8,Xico,Coatepec,Zona alta central,10.081,millones $/año
+Más brecha contra el p75 de su tipología,9,Totutla,Fortín,Zona alta central,9.781,millones $/año
+Más brecha contra el p75 de su tipología,10,Ixhuatlán del Café,Fortín,Zona alta central,7.962,millones $/año
+Rendimiento más inestable (CV),1,Amatlán de los Reyes,Fortín,Zona alta central,0.455,CV
+Rendimiento más inestable (CV),2,Córdoba,Fortín,Zona alta central,0.454,CV
+Rendimiento más inestable (CV),3,Jalcomulco,Coatepec,Tierra baja tecnificada,0.445,CV
+Rendimiento más inestable (CV),4,Alto Lucero de Gutiérrez Barrios,La Antigua,Tierra baja tecnificada,0.443,CV
+Rendimiento más inestable (CV),5,Fortín,Fortín,Zona alta central,0.438,CV
+Rendimiento más inestable (CV),6,Coetzala,Fortín,Sierra indígena de bajo manejo,0.434,CV
+Rendimiento más inestable (CV),7,Naranjal,Fortín,Zona alta central,0.433,CV
+Rendimiento más inestable (CV),8,Actopan,La Antigua,Tierra baja tecnificada,0.43,CV
+Rendimiento más inestable (CV),9,Ixtaczoquitlán,Fortín,Zona alta central,0.424,CV
+Rendimiento más inestable (CV),10,Apazapan,Coatepec,Tierra baja tecnificada,0.405,CV
+Más unidades de producción de café (CA2022),1,Zongolica,Fortín,Sierra indígena de bajo manejo,7789.0,UP
+Más unidades de producción de café (CA2022),2,Tezonapa,Fortín,Sierra indígena de bajo manejo,7165.0,UP
+Más unidades de producción de café (CA2022),3,Ixhuatlán del Café,Fortín,Zona alta central,4170.0,UP
+Más unidades de producción de café (CA2022),4,Atzalan,Martínez de la Torre,Zona alta central,3737.0,UP
+Más unidades de producción de café (CA2022),5,Huatusco,Fortín,Zona alta central,3647.0,UP
+Más unidades de producción de café (CA2022),6,Ixtaczoquitlán,Fortín,Zona alta central,3490.0,UP
+Más unidades de producción de café (CA2022),7,Cosautlán de Carvajal,Coatepec,Zona alta central,3116.0,UP
+Más unidades de producción de café (CA2022),8,Córdoba,Fortín,Zona alta central,2912.0,UP
+Más unidades de producción de café (CA2022),9,Totutla,Fortín,Zona alta central,2533.0,UP
+Más unidades de producción de café (CA2022),10,Tlaltetela,Fortín,Zona alta central,2388.0,UP

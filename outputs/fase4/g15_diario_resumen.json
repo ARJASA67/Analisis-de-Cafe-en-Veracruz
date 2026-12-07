@@ -1,0 +1,263 @@
+{
+  "anios": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+  "n": 2217,
+  "municipios": 99,
+  "base": {
+    "aic": 1105.1705,
+    "coef_tmax_max_prim": -0.0899,
+    "efecto_pct_tmax_max_prim": -8.5995,
+    "p_tmax_max_prim": 0.0057
+  },
+  "umbrales": {
+    "mejor_cambio": {
+      "ventana": "mam",
+      "variable": "dias_tmax34",
+      "d_aic": 12.3788,
+      "p": 0.2049,
+      "efecto_pct_10": 4.3076,
+      "efecto_pct_1de": 1.3381,
+      "cumple_regla": false
+    },
+    "mejor_suma": {
+      "ventana": "mam",
+      "variable": "dias_tmax34",
+      "d_aic": -4.1254,
+      "p": 0.1772,
+      "efecto_pct_10": 5.1067,
+      "efecto_pct_1de": 1.5821,
+      "cumple_regla": false
+    },
+    "cumplen_regla": [],
+    "mejor_c_por_ventana": {
+      "anual": {
+        "umbral": 34,
+        "d_aic": 15.745,
+        "p": 0.5664,
+        "en_el_borde": true
+      },
+      "mam": {
+        "umbral": 34,
+        "d_aic": 12.3788,
+        "p": 0.2049,
+        "en_el_borde": true
+      },
+      "prim": {
+        "umbral": 30,
+        "d_aic": 13.0341,
+        "p": 0.2015,
+        "en_el_borde": false
+      }
+    }
+  },
+  "replica_tmax": [
+    {
+      "version": "Base: TerraClimate, mes más caluroso",
+      "variable": "tmax_max_prim",
+      "coef": -0.0899,
+      "ee": 0.0294,
+      "p": 0.0057,
+      "efecto_pct_1c": -8.5995,
+      "ic_inf": -13.9972,
+      "ic_sup": -2.863,
+      "de_dentro": 0.3309,
+      "efecto_pct_1de": -2.9313,
+      "d_aic": 0,
+      "n": 2217
+    },
+    {
+      "version": "Solo se cambia la de primavera: ERA5-Land, mes más caluroso",
+      "variable": "e_tmax_mesmax_prim",
+      "coef": -0.0349,
+      "ee": 0.0384,
+      "p": 0.3731,
+      "efecto_pct_1c": -3.4309,
+      "ic_inf": -10.8231,
+      "ic_sup": 4.574,
+      "de_dentro": 0.3633,
+      "efecto_pct_1de": -1.2605,
+      "d_aic": 13.2389,
+      "n": 2217
+    },
+    {
+      "version": "Todas las temperaturas de ERA5-Land, mes más caluroso (mismo modelo)",
+      "variable": "e_tmax_mesmax_prim",
+      "coef": -0.0351,
+      "ee": 0.034,
+      "p": 0.3135,
+      "efecto_pct_1c": -3.4474,
+      "ic_inf": -10.0225,
+      "ic_sup": 3.6081,
+      "de_dentro": 0.3633,
+      "efecto_pct_1de": -1.2666,
+      "d_aic": 25.2424,
+      "n": 2217
+    },
+    {
+      "version": "TerraClimate, media de primavera",
+      "variable": "tmax_media_prim",
+      "coef": -0.0054,
+      "ee": 0.0414,
+      "p": 0.8968,
+      "efecto_pct_1c": -0.5418,
+      "ic_inf": -8.7216,
+      "ic_sup": 8.3711,
+      "de_dentro": 0.2192,
+      "efecto_pct_1de": -0.119,
+      "d_aic": 16.7554,
+      "n": 2217
+    },
+    {
+      "version": "Solo se cambia la de primavera: ERA5-Land, media",
+      "variable": "e_tmax_media_prim",
+      "coef": 0.0354,
+      "ee": 0.0367,
+      "p": 0.3457,
+      "efecto_pct_1c": 3.6019,
+      "ic_inf": -3.9944,
+      "ic_sup": 11.7993,
+      "de_dentro": 0.24,
+      "efecto_pct_1de": 0.853,
+      "d_aic": 15.4959,
+      "n": 2217
+    },
+    {
+      "version": "Solo se cambia la de primavera: ERA5-Land, día más caluroso",
+      "variable": "e_tmax_max_prim",
+      "coef": 0.0017,
+      "ee": 0.0276,
+      "p": 0.9518,
+      "efecto_pct_1c": 0.1692,
+      "ic_inf": -5.4112,
+      "ic_sup": 6.0788,
+      "de_dentro": 0.6359,
+      "efecto_pct_1de": 0.1076,
+      "d_aic": 16.7427,
+      "n": 2217
+    },
+    {
+      "version": "Todas las temperaturas de ERA5-Land, media",
+      "variable": "e_tmax_media_prim",
+      "coef": 0.0836,
+      "ee": 0.0518,
+      "p": 0.1207,
+      "efecto_pct_1c": 8.716,
+      "ic_inf": -2.3517,
+      "ic_sup": 21.0382,
+      "de_dentro": 0.24,
+      "efecto_pct_1de": 2.0262,
+      "d_aic": 23.9988,
+      "n": 2217
+    },
+    {
+      "version": "Todas las temperaturas de ERA5-Land, día más caluroso",
+      "variable": "e_tmax_max_prim",
+      "coef": 0.0082,
+      "ee": 0.026,
+      "p": 0.7547,
+      "efecto_pct_1c": 0.826,
+      "ic_inf": -4.4664,
+      "ic_sup": 6.4116,
+      "de_dentro": 0.6359,
+      "efecto_pct_1de": 0.5245,
+      "d_aic": 28.0945,
+      "n": 2217
+    }
+  ],
+  "optimos": [
+    {
+      "enfoque": "dentro del municipio (panel)",
+      "variable": "tmedia_mam",
+      "optimo": null,
+      "ic_inf": null,
+      "ic_sup": null,
+      "p_b2": 0.1873,
+      "pct_obs_sobre_optimo": null,
+      "optimo_terraclimate": null
+    },
+    {
+      "enfoque": "dentro del municipio (panel)",
+      "variable": "tmedia_prim",
+      "optimo": null,
+      "ic_inf": null,
+      "ic_sup": null,
+      "p_b2": 0.3608,
+      "pct_obs_sobre_optimo": null,
+      "optimo_terraclimate": null
+    },
+    {
+      "enfoque": "dentro del municipio (panel)",
+      "variable": "tmedia_anual",
+      "optimo": null,
+      "ic_inf": null,
+      "ic_sup": null,
+      "p_b2": 0.0773,
+      "pct_obs_sobre_optimo": null,
+      "optimo_terraclimate": null
+    },
+    {
+      "enfoque": "dentro del municipio (panel)",
+      "variable": "tmax_media_prim",
+      "optimo": null,
+      "ic_inf": null,
+      "ic_sup": null,
+      "p_b2": 0.6932,
+      "pct_obs_sobre_optimo": null,
+      "optimo_terraclimate": null
+    },
+    {
+      "enfoque": "dentro del municipio (panel)",
+      "variable": "gd10_mam",
+      "optimo": null,
+      "ic_inf": null,
+      "ic_sup": null,
+      "p_b2": 0.1867,
+      "pct_obs_sobre_optimo": null,
+      "optimo_terraclimate": null
+    },
+    {
+      "enfoque": "entre municipios (corte)",
+      "variable": "tmedia_anual",
+      "optimo": 17.1482,
+      "ic_inf": -4.0744,
+      "ic_sup": 21.0128,
+      "p_b2": 0.2495,
+      "pct_obs_sobre_optimo": 82.8283,
+      "optimo_terraclimate": 17.878
+    },
+    {
+      "enfoque": "entre municipios (corte)",
+      "variable": "tmax_media_anual",
+      "optimo": 22.3801,
+      "ic_inf": 13.7238,
+      "ic_sup": 24.5307,
+      "p_b2": 0.0174,
+      "pct_obs_sobre_optimo": 70.7071,
+      "optimo_terraclimate": 22.7293
+    },
+    {
+      "enfoque": "entre municipios (corte)",
+      "variable": "tmin_media_anual",
+      "optimo": null,
+      "ic_inf": -70.0924,
+      "ic_sup": 21.8866,
+      "p_b2": 0.8205,
+      "pct_obs_sobre_optimo": null,
+      "optimo_terraclimate": null
+    },
+    {
+      "enfoque": "entre municipios (corte)",
+      "variable": "tmedia_mam",
+      "optimo": 18.0652,
+      "ic_inf": -10.3156,
+      "ic_sup": 21.654,
+      "p_b2": 0.1452,
+      "pct_obs_sobre_optimo": 83.8384,
+      "optimo_terraclimate": null
+    }
+  ],
+  "corte_spearman": {
+    "dias_tmax30_anual": -0.0317,
+    "gdc30_prim": -0.0372
+  },
+  "generado": "2026-12-06"
+}

@@ -1,0 +1,595 @@
+cvegeo,rcp,horizonte,d_tmax_max_prim,d_tmax_media_prim,d_tmaxext_prim,d_tmax_anual,obs_2019_2025,municipio,nombre_tipologia
+30002,4.5,c,0.853,0.88,0.947,0.783,1.959,Acatlán,Zona alta central
+30002,4.5,l,1.593,2.039,2.161,1.896,1.959,Acatlán,Zona alta central
+30002,4.5,m,1.359,1.388,1.525,1.305,1.959,Acatlán,Zona alta central
+30002,8.5,c,1.121,1.119,1.223,1.003,1.959,Acatlán,Zona alta central
+30002,8.5,l,4.217,4.265,4.649,3.889,1.959,Acatlán,Zona alta central
+30002,8.5,m,1.897,2.063,2.253,1.849,1.959,Acatlán,Zona alta central
+30003,4.5,c,0.854,0.881,0.952,0.775,1.415,Acayucan,Tierra baja tecnificada
+30003,4.5,l,1.439,2.016,2.164,1.832,1.415,Acayucan,Tierra baja tecnificada
+30003,4.5,m,1.379,1.316,1.444,1.216,1.415,Acayucan,Tierra baja tecnificada
+30003,8.5,c,1.145,1.157,1.252,0.983,1.415,Acayucan,Tierra baja tecnificada
+30003,8.5,l,4.199,4.239,4.678,3.716,1.415,Acayucan,Tierra baja tecnificada
+30003,8.5,m,1.886,2.06,2.285,1.769,1.415,Acayucan,Tierra baja tecnificada
+30004,4.5,c,0.827,0.851,0.937,0.779,1.7,Actopan,Tierra baja tecnificada
+30004,4.5,l,1.599,2.072,2.173,1.918,1.7,Actopan,Tierra baja tecnificada
+30004,4.5,m,1.38,1.413,1.533,1.328,1.7,Actopan,Tierra baja tecnificada
+30004,8.5,c,1.112,1.116,1.211,0.995,1.7,Actopan,Tierra baja tecnificada
+30004,8.5,l,4.111,4.161,4.523,3.801,1.7,Actopan,Tierra baja tecnificada
+30004,8.5,m,1.865,2.026,2.2,1.818,1.7,Actopan,Tierra baja tecnificada
+30009,4.5,c,0.822,0.851,0.915,0.765,1.662,Alto Lucero de Gutiérrez Barrios,Tierra baja tecnificada
+30009,4.5,l,1.571,2.016,2.131,1.875,1.662,Alto Lucero de Gutiérrez Barrios,Tierra baja tecnificada
+30009,4.5,m,1.352,1.383,1.501,1.294,1.662,Alto Lucero de Gutiérrez Barrios,Tierra baja tecnificada
+30009,8.5,c,1.092,1.094,1.188,0.982,1.662,Alto Lucero de Gutiérrez Barrios,Tierra baja tecnificada
+30009,8.5,l,4.077,4.12,4.478,3.776,1.662,Alto Lucero de Gutiérrez Barrios,Tierra baja tecnificada
+30009,8.5,m,1.839,1.999,2.17,1.799,1.662,Alto Lucero de Gutiérrez Barrios,Tierra baja tecnificada
+30010,4.5,c,0.925,0.972,1.075,0.867,1.714,Altotonga,Zona alta central
+30010,4.5,l,1.696,2.109,2.232,1.951,1.714,Altotonga,Zona alta central
+30010,4.5,m,1.354,1.441,1.662,1.357,1.714,Altotonga,Zona alta central
+30010,8.5,c,1.215,1.215,1.327,1.079,1.714,Altotonga,Zona alta central
+30010,8.5,l,4.396,4.506,4.846,4.069,1.714,Altotonga,Zona alta central
+30010,8.5,m,2.015,2.187,2.362,1.943,1.714,Altotonga,Zona alta central
+30014,4.5,c,0.879,0.866,1.026,0.822,1.698,Amatlán de los Reyes,Zona alta central
+30014,4.5,l,1.726,2.247,2.314,2.018,1.698,Amatlán de los Reyes,Zona alta central
+30014,4.5,m,1.443,1.479,1.599,1.39,1.698,Amatlán de los Reyes,Zona alta central
+30014,8.5,c,1.198,1.208,1.307,1.044,1.698,Amatlán de los Reyes,Zona alta central
+30014,8.5,l,4.323,4.394,4.734,3.933,1.698,Amatlán de los Reyes,Zona alta central
+30014,8.5,m,1.972,2.141,2.29,1.886,1.698,Amatlán de los Reyes,Zona alta central
+30017,4.5,c,0.873,0.889,1.005,0.826,1.879,Apazapan,Tierra baja tecnificada
+30017,4.5,l,1.699,2.186,2.284,2.017,1.879,Apazapan,Tierra baja tecnificada
+30017,4.5,m,1.45,1.475,1.619,1.404,1.879,Apazapan,Tierra baja tecnificada
+30017,8.5,c,1.176,1.178,1.282,1.04,1.879,Apazapan,Tierra baja tecnificada
+30017,8.5,l,4.316,4.382,4.767,3.972,1.879,Apazapan,Tierra baja tecnificada
+30017,8.5,m,1.973,2.139,2.328,1.906,1.879,Apazapan,Tierra baja tecnificada
+30021,4.5,c,0.879,0.866,1.026,0.822,1.716,Atoyac,Zona alta central
+30021,4.5,l,1.726,2.246,2.314,2.018,1.716,Atoyac,Zona alta central
+30021,4.5,m,1.444,1.479,1.6,1.39,1.716,Atoyac,Zona alta central
+30021,8.5,c,1.198,1.207,1.307,1.044,1.716,Atoyac,Zona alta central
+30021,8.5,l,4.323,4.394,4.734,3.933,1.716,Atoyac,Zona alta central
+30021,8.5,m,1.972,2.141,2.29,1.886,1.716,Atoyac,Zona alta central
+30022,4.5,c,1.043,1.051,1.146,0.942,1.465,Atzacan,Zona alta central
+30022,4.5,l,2.111,2.303,2.433,2.098,1.465,Atzacan,Zona alta central
+30022,4.5,m,1.499,1.577,1.738,1.496,1.465,Atzacan,Zona alta central
+30022,8.5,c,1.301,1.333,1.424,1.17,1.465,Atzacan,Zona alta central
+30022,8.5,l,4.869,4.789,5.111,4.342,1.465,Atzacan,Zona alta central
+30022,8.5,m,2.154,2.297,2.452,2.066,1.465,Atzacan,Zona alta central
+30023,4.5,c,0.919,0.967,1.073,0.862,1.731,Atzalan,Zona alta central
+30023,4.5,l,1.691,2.11,2.234,1.95,1.731,Atzalan,Zona alta central
+30023,4.5,m,1.353,1.441,1.663,1.355,1.731,Atzalan,Zona alta central
+30023,8.5,c,1.213,1.214,1.326,1.078,1.731,Atzalan,Zona alta central
+30023,8.5,l,4.386,4.497,4.835,4.061,1.731,Atzalan,Zona alta central
+30023,8.5,m,2.011,2.184,2.359,1.94,1.731,Atzalan,Zona alta central
+30024,4.5,c,0.874,0.89,1.006,0.827,1.714,Tlaltetela,Zona alta central
+30024,4.5,l,1.7,2.186,2.284,2.018,1.714,Tlaltetela,Zona alta central
+30024,4.5,m,1.45,1.475,1.62,1.405,1.714,Tlaltetela,Zona alta central
+30024,8.5,c,1.176,1.179,1.283,1.041,1.714,Tlaltetela,Zona alta central
+30024,8.5,l,4.317,4.384,4.769,3.973,1.714,Tlaltetela,Zona alta central
+30024,8.5,m,1.974,2.14,2.328,1.906,1.714,Tlaltetela,Zona alta central
+30026,4.5,c,0.853,0.88,0.947,0.783,1.799,Banderilla,Zona alta central
+30026,4.5,l,1.593,2.039,2.161,1.896,1.799,Banderilla,Zona alta central
+30026,4.5,m,1.359,1.388,1.525,1.305,1.799,Banderilla,Zona alta central
+30026,8.5,c,1.121,1.119,1.223,1.003,1.799,Banderilla,Zona alta central
+30026,8.5,l,4.217,4.265,4.649,3.889,1.799,Banderilla,Zona alta central
+30026,8.5,m,1.897,2.063,2.253,1.849,1.799,Banderilla,Zona alta central
+30032,4.5,c,0.824,0.864,0.956,0.766,1.629,Catemaco,Tierra baja tecnificada
+30032,4.5,l,1.396,2.021,2.178,1.837,1.629,Catemaco,Tierra baja tecnificada
+30032,4.5,m,1.329,1.307,1.444,1.214,1.629,Catemaco,Tierra baja tecnificada
+30032,8.5,c,1.122,1.148,1.24,0.976,1.629,Catemaco,Tierra baja tecnificada
+30032,8.5,l,4.143,4.181,4.651,3.665,1.629,Catemaco,Tierra baja tecnificada
+30032,8.5,m,1.851,2.033,2.264,1.75,1.629,Catemaco,Tierra baja tecnificada
+30037,4.5,c,0.772,0.821,0.974,0.724,1.972,Coahuitlán,Sierra indígena de bajo manejo
+30037,4.5,l,1.96,2.205,2.34,2.007,1.972,Coahuitlán,Sierra indígena de bajo manejo
+30037,4.5,m,1.396,1.42,1.619,1.326,1.972,Coahuitlán,Sierra indígena de bajo manejo
+30037,8.5,c,1.159,1.157,1.282,1.037,1.972,Coahuitlán,Sierra indígena de bajo manejo
+30037,8.5,l,4.303,4.338,4.704,3.933,1.972,Coahuitlán,Sierra indígena de bajo manejo
+30037,8.5,m,1.976,2.12,2.326,1.872,1.972,Coahuitlán,Sierra indígena de bajo manejo
+30038,4.5,c,0.907,0.926,1.033,0.851,1.738,Coatepec,Zona alta central
+30038,4.5,l,1.735,2.182,2.296,2.014,1.738,Coatepec,Zona alta central
+30038,4.5,m,1.438,1.482,1.642,1.409,1.738,Coatepec,Zona alta central
+30038,8.5,c,1.202,1.207,1.314,1.066,1.738,Coatepec,Zona alta central
+30038,8.5,l,4.36,4.452,4.826,4.035,1.738,Coatepec,Zona alta central
+30038,8.5,m,2.0,2.168,2.352,1.935,1.738,Coatepec,Zona alta central
+30040,4.5,c,0.772,0.821,0.973,0.723,2.196,Coatzintla,Tierra baja tecnificada
+30040,4.5,l,2.086,2.203,2.339,2.005,2.196,Coatzintla,Tierra baja tecnificada
+30040,4.5,m,1.396,1.42,1.619,1.325,2.196,Coatzintla,Tierra baja tecnificada
+30040,8.5,c,1.159,1.156,1.281,1.036,2.196,Coatzintla,Tierra baja tecnificada
+30040,8.5,l,4.3,4.336,4.701,3.931,2.196,Coatzintla,Tierra baja tecnificada
+30040,8.5,m,1.974,2.119,2.325,1.871,2.196,Coatzintla,Tierra baja tecnificada
+30041,4.5,c,0.879,0.866,1.026,0.822,1.682,Coetzala,Sierra indígena de bajo manejo
+30041,4.5,l,1.726,2.247,2.314,2.018,1.682,Coetzala,Sierra indígena de bajo manejo
+30041,4.5,m,1.443,1.479,1.599,1.39,1.682,Coetzala,Sierra indígena de bajo manejo
+30041,8.5,c,1.198,1.208,1.307,1.044,1.682,Coetzala,Sierra indígena de bajo manejo
+30041,8.5,l,4.323,4.394,4.734,3.933,1.682,Coetzala,Sierra indígena de bajo manejo
+30041,8.5,m,1.972,2.141,2.29,1.886,1.682,Coetzala,Sierra indígena de bajo manejo
+30042,4.5,c,0.853,0.88,0.947,0.783,1.652,Colipa,Tierra baja tecnificada
+30042,4.5,l,1.863,2.039,2.161,1.896,1.652,Colipa,Tierra baja tecnificada
+30042,4.5,m,1.359,1.388,1.525,1.305,1.652,Colipa,Tierra baja tecnificada
+30042,8.5,c,1.121,1.119,1.223,1.003,1.652,Colipa,Tierra baja tecnificada
+30042,8.5,l,4.217,4.265,4.649,3.889,1.652,Colipa,Tierra baja tecnificada
+30042,8.5,m,1.897,2.063,2.253,1.849,1.652,Colipa,Tierra baja tecnificada
+30043,4.5,c,0.873,0.889,1.005,0.826,1.775,Comapa,Tierra baja tecnificada
+30043,4.5,l,1.698,2.186,2.283,2.017,1.775,Comapa,Tierra baja tecnificada
+30043,4.5,m,1.45,1.475,1.619,1.404,1.775,Comapa,Tierra baja tecnificada
+30043,8.5,c,1.175,1.178,1.282,1.04,1.775,Comapa,Tierra baja tecnificada
+30043,8.5,l,4.315,4.381,4.766,3.97,1.775,Comapa,Tierra baja tecnificada
+30043,8.5,m,1.973,2.138,2.327,1.905,1.775,Comapa,Tierra baja tecnificada
+30044,4.5,c,0.878,0.868,1.024,0.823,1.606,Córdoba,Zona alta central
+30044,4.5,l,1.724,2.241,2.311,2.018,1.606,Córdoba,Zona alta central
+30044,4.5,m,1.444,1.478,1.601,1.391,1.606,Córdoba,Zona alta central
+30044,8.5,c,1.196,1.205,1.305,1.044,1.606,Córdoba,Zona alta central
+30044,8.5,l,4.323,4.393,4.737,3.936,1.606,Córdoba,Zona alta central
+30044,8.5,m,1.972,2.141,2.293,1.888,1.606,Córdoba,Zona alta central
+30046,4.5,c,0.874,0.89,1.006,0.827,1.569,Cosautlán de Carvajal,Zona alta central
+30046,4.5,l,1.809,2.186,2.284,2.018,1.569,Cosautlán de Carvajal,Zona alta central
+30046,4.5,m,1.45,1.475,1.62,1.405,1.569,Cosautlán de Carvajal,Zona alta central
+30046,8.5,c,1.176,1.179,1.283,1.041,1.569,Cosautlán de Carvajal,Zona alta central
+30046,8.5,l,4.317,4.384,4.768,3.973,1.569,Cosautlán de Carvajal,Zona alta central
+30046,8.5,m,1.974,2.14,2.328,1.906,1.569,Cosautlán de Carvajal,Zona alta central
+30047,4.5,c,1.026,1.054,1.141,0.946,1.428,Coscomatepec,Zona alta central
+30047,4.5,l,1.996,2.194,2.363,2.027,1.428,Coscomatepec,Zona alta central
+30047,4.5,m,1.416,1.52,1.74,1.443,1.428,Coscomatepec,Zona alta central
+30047,8.5,c,1.304,1.319,1.435,1.163,1.428,Coscomatepec,Zona alta central
+30047,8.5,l,4.842,4.715,5.05,4.269,1.428,Coscomatepec,Zona alta central
+30047,8.5,m,2.109,2.281,2.448,2.048,1.428,Coscomatepec,Zona alta central
+30050,4.5,c,0.771,0.82,0.972,0.722,1.933,Coxquihui,Tierra baja tecnificada
+30050,4.5,l,2.048,2.201,2.337,2.003,1.933,Coxquihui,Tierra baja tecnificada
+30050,4.5,m,1.395,1.42,1.618,1.324,1.933,Coxquihui,Tierra baja tecnificada
+30050,8.5,c,1.157,1.155,1.28,1.035,1.933,Coxquihui,Tierra baja tecnificada
+30050,8.5,l,4.294,4.331,4.696,3.927,1.933,Coxquihui,Tierra baja tecnificada
+30050,8.5,m,1.972,2.117,2.323,1.869,1.933,Coxquihui,Tierra baja tecnificada
+30051,4.5,c,0.772,0.821,0.974,0.724,2.062,Coyutla,Tierra baja tecnificada
+30051,4.5,l,2.02,2.205,2.34,2.007,2.062,Coyutla,Tierra baja tecnificada
+30051,4.5,m,1.396,1.42,1.619,1.326,2.062,Coyutla,Tierra baja tecnificada
+30051,8.5,c,1.159,1.157,1.282,1.037,2.062,Coyutla,Tierra baja tecnificada
+30051,8.5,l,4.303,4.338,4.704,3.933,2.062,Coyutla,Tierra baja tecnificada
+30051,8.5,m,1.976,2.12,2.326,1.872,2.062,Coyutla,Tierra baja tecnificada
+30052,4.5,c,0.879,0.866,1.026,0.822,1.776,Cuichapa,Zona alta central
+30052,4.5,l,1.726,2.247,2.314,2.018,1.776,Cuichapa,Zona alta central
+30052,4.5,m,1.443,1.479,1.599,1.39,1.776,Cuichapa,Zona alta central
+30052,8.5,c,1.198,1.208,1.307,1.044,1.776,Cuichapa,Zona alta central
+30052,8.5,l,4.323,4.394,4.734,3.933,1.776,Cuichapa,Zona alta central
+30052,8.5,m,1.972,2.141,2.29,1.886,1.776,Cuichapa,Zona alta central
+30053,4.5,c,0.862,0.851,1.013,0.807,1.786,Cuitláhuac,Tierra baja tecnificada
+30053,4.5,l,1.686,2.228,2.292,2.001,1.786,Cuitláhuac,Tierra baja tecnificada
+30053,4.5,m,1.422,1.461,1.581,1.373,1.786,Cuitláhuac,Tierra baja tecnificada
+30053,8.5,c,1.187,1.197,1.294,1.034,1.786,Cuitláhuac,Tierra baja tecnificada
+30053,8.5,l,4.282,4.348,4.695,3.89,1.786,Cuitláhuac,Tierra baja tecnificada
+30053,8.5,m,1.95,2.12,2.27,1.868,1.786,Cuitláhuac,Tierra baja tecnificada
+30057,4.5,c,0.853,0.88,0.947,0.783,1.979,Chiconquiaco,Zona alta central
+30057,4.5,l,1.593,2.039,2.161,1.896,1.979,Chiconquiaco,Zona alta central
+30057,4.5,m,1.359,1.388,1.525,1.305,1.979,Chiconquiaco,Zona alta central
+30057,8.5,c,1.121,1.119,1.223,1.003,1.979,Chiconquiaco,Zona alta central
+30057,8.5,l,4.217,4.265,4.649,3.889,1.979,Chiconquiaco,Zona alta central
+30057,8.5,m,1.897,2.063,2.253,1.849,1.979,Chiconquiaco,Zona alta central
+30062,4.5,c,1.043,1.051,1.146,0.942,1.474,Chocamán,Zona alta central
+30062,4.5,l,1.984,2.303,2.433,2.098,1.474,Chocamán,Zona alta central
+30062,4.5,m,1.499,1.577,1.738,1.496,1.474,Chocamán,Zona alta central
+30062,8.5,c,1.301,1.333,1.424,1.169,1.474,Chocamán,Zona alta central
+30062,8.5,l,4.743,4.788,5.11,4.342,1.474,Chocamán,Zona alta central
+30062,8.5,m,2.154,2.297,2.452,2.066,1.474,Chocamán,Zona alta central
+30064,4.5,c,0.772,0.821,0.974,0.724,1.945,Chumatlán,Sierra indígena de bajo manejo
+30064,4.5,l,2.029,2.205,2.34,2.007,1.945,Chumatlán,Sierra indígena de bajo manejo
+30064,4.5,m,1.396,1.42,1.619,1.326,1.945,Chumatlán,Sierra indígena de bajo manejo
+30064,8.5,c,1.159,1.157,1.282,1.037,1.945,Chumatlán,Sierra indígena de bajo manejo
+30064,8.5,l,4.303,4.338,4.704,3.933,1.945,Chumatlán,Sierra indígena de bajo manejo
+30064,8.5,m,1.976,2.12,2.326,1.872,1.945,Chumatlán,Sierra indígena de bajo manejo
+30065,4.5,c,0.869,0.887,0.992,0.817,1.911,Emiliano Zapata,Tierra baja tecnificada
+30065,4.5,l,1.675,2.153,2.257,1.99,1.911,Emiliano Zapata,Tierra baja tecnificada
+30065,4.5,m,1.43,1.456,1.598,1.382,1.911,Emiliano Zapata,Tierra baja tecnificada
+30065,8.5,c,1.163,1.165,1.269,1.032,1.911,Emiliano Zapata,Tierra baja tecnificada
+30065,8.5,l,4.294,4.356,4.741,3.953,1.911,Emiliano Zapata,Tierra baja tecnificada
+30065,8.5,m,1.956,2.122,2.311,1.893,1.911,Emiliano Zapata,Tierra baja tecnificada
+30066,4.5,c,0.74,0.792,0.936,0.697,2.018,Espinal,Tierra baja tecnificada
+30066,4.5,l,1.985,2.116,2.258,1.917,2.018,Espinal,Tierra baja tecnificada
+30066,4.5,m,1.358,1.4,1.588,1.276,2.018,Espinal,Tierra baja tecnificada
+30066,8.5,c,1.122,1.121,1.243,1.004,2.018,Espinal,Tierra baja tecnificada
+30066,8.5,l,4.102,4.171,4.511,3.804,2.018,Espinal,Tierra baja tecnificada
+30066,8.5,m,1.886,2.044,2.245,1.817,2.018,Espinal,Tierra baja tecnificada
+30067,4.5,c,0.772,0.821,0.974,0.724,1.912,Filomeno Mata,Sierra indígena de bajo manejo
+30067,4.5,l,1.888,2.205,2.34,2.007,1.912,Filomeno Mata,Sierra indígena de bajo manejo
+30067,4.5,m,1.396,1.42,1.619,1.326,1.912,Filomeno Mata,Sierra indígena de bajo manejo
+30067,8.5,c,1.159,1.157,1.282,1.037,1.912,Filomeno Mata,Sierra indígena de bajo manejo
+30067,8.5,l,4.303,4.338,4.704,3.933,1.912,Filomeno Mata,Sierra indígena de bajo manejo
+30067,8.5,m,1.976,2.12,2.326,1.872,1.912,Filomeno Mata,Sierra indígena de bajo manejo
+30068,4.5,c,1.006,1.009,1.119,0.915,1.565,Fortín,Zona alta central
+30068,4.5,l,1.901,2.29,2.406,2.08,1.565,Fortín,Zona alta central
+30068,4.5,m,1.487,1.555,1.706,1.472,1.565,Fortín,Zona alta central
+30068,8.5,c,1.278,1.304,1.398,1.141,1.565,Fortín,Zona alta central
+30068,8.5,l,4.58,4.699,5.025,4.249,1.565,Fortín,Zona alta central
+30068,8.5,m,2.113,2.261,2.415,2.025,1.565,Fortín,Zona alta central
+30071,4.5,c,0.902,0.921,1.031,0.849,1.551,Huatusco,Zona alta central
+30071,4.5,l,1.733,2.188,2.299,2.019,1.551,Huatusco,Zona alta central
+30071,4.5,m,1.443,1.484,1.642,1.412,1.551,Huatusco,Zona alta central
+30071,8.5,c,1.2,1.205,1.311,1.063,1.551,Huatusco,Zona alta central
+30071,8.5,l,4.357,4.446,4.821,4.028,1.551,Huatusco,Zona alta central
+30071,8.5,m,1.999,2.166,2.351,1.933,1.551,Huatusco,Zona alta central
+30072,4.5,c,0.896,0.972,1.135,0.841,1.952,Huayacocotla,Sierra indígena de bajo manejo
+30072,4.5,l,1.904,2.3,2.454,2.073,1.952,Huayacocotla,Sierra indígena de bajo manejo
+30072,4.5,m,1.409,1.459,1.656,1.386,1.952,Huayacocotla,Sierra indígena de bajo manejo
+30072,8.5,c,1.261,1.264,1.4,1.127,1.952,Huayacocotla,Sierra indígena de bajo manejo
+30072,8.5,l,4.651,4.73,5.075,4.276,1.952,Huayacocotla,Sierra indígena de bajo manejo
+30072,8.5,m,2.139,2.275,2.485,2.018,1.952,Huayacocotla,Sierra indígena de bajo manejo
+30073,4.5,c,0.836,0.874,0.982,0.777,1.524,Hueyapan de Ocampo,Tierra baja tecnificada
+30073,4.5,l,1.414,2.049,2.213,1.855,1.524,Hueyapan de Ocampo,Tierra baja tecnificada
+30073,4.5,m,1.338,1.307,1.472,1.218,1.524,Hueyapan de Ocampo,Tierra baja tecnificada
+30073,8.5,c,1.153,1.179,1.283,0.99,1.524,Hueyapan de Ocampo,Tierra baja tecnificada
+30073,8.5,l,4.285,4.317,4.781,3.747,1.524,Hueyapan de Ocampo,Tierra baja tecnificada
+30073,8.5,m,1.905,2.087,2.337,1.784,1.524,Hueyapan de Ocampo,Tierra baja tecnificada
+30074,4.5,c,1.061,1.051,1.146,0.942,1.44,Huiloapan de Cuauhtémoc,Zona alta central
+30074,4.5,l,2.298,2.303,2.433,2.098,1.44,Huiloapan de Cuauhtémoc,Zona alta central
+30074,4.5,m,1.577,1.577,1.738,1.496,1.44,Huiloapan de Cuauhtémoc,Zona alta central
+30074,8.5,c,1.335,1.333,1.424,1.17,1.44,Huiloapan de Cuauhtémoc,Zona alta central
+30074,8.5,l,5.056,4.789,5.111,4.342,1.44,Huiloapan de Cuauhtémoc,Zona alta central
+30074,8.5,m,2.292,2.297,2.452,2.066,1.44,Huiloapan de Cuauhtémoc,Zona alta central
+30076,4.5,c,0.795,0.862,1.013,0.741,2.142,Ilamatlán,Sierra indígena de bajo manejo
+30076,4.5,l,1.953,2.258,2.402,2.05,2.142,Ilamatlán,Sierra indígena de bajo manejo
+30076,4.5,m,1.343,1.372,1.546,1.334,2.142,Ilamatlán,Sierra indígena de bajo manejo
+30076,8.5,c,1.178,1.166,1.303,1.066,2.142,Ilamatlán,Sierra indígena de bajo manejo
+30076,8.5,l,4.451,4.481,4.862,4.092,2.142,Ilamatlán,Sierra indígena de bajo manejo
+30076,8.5,m,2.013,2.164,2.388,1.928,2.142,Ilamatlán,Sierra indígena de bajo manejo
+30079,4.5,c,1.022,1.049,1.137,0.942,1.564,Ixhuacán de los Reyes,Zona alta central
+30079,4.5,l,2.065,2.194,2.361,2.026,1.564,Ixhuacán de los Reyes,Zona alta central
+30079,4.5,m,1.416,1.519,1.737,1.442,1.564,Ixhuacán de los Reyes,Zona alta central
+30079,8.5,c,1.301,1.315,1.431,1.159,1.564,Ixhuacán de los Reyes,Zona alta central
+30079,8.5,l,4.901,4.705,5.042,4.26,1.564,Ixhuacán de los Reyes,Zona alta central
+30079,8.5,m,2.146,2.277,2.445,2.044,1.564,Ixhuacán de los Reyes,Zona alta central
+30080,4.5,c,0.875,0.882,1.011,0.825,1.567,Ixhuatlán del Café,Zona alta central
+30080,4.5,l,1.707,2.205,2.293,2.017,1.567,Ixhuatlán del Café,Zona alta central
+30080,4.5,m,1.448,1.476,1.613,1.4,1.567,Ixhuatlán del Café,Zona alta central
+30080,8.5,c,1.182,1.187,1.29,1.041,1.567,Ixhuatlán del Café,Zona alta central
+30080,8.5,l,4.318,4.386,4.757,3.96,1.567,Ixhuatlán del Café,Zona alta central
+30080,8.5,m,1.973,2.14,2.316,1.9,1.567,Ixhuatlán del Café,Zona alta central
+30081,4.5,c,1.061,1.051,1.146,0.942,1.371,Ixhuatlancillo,Zona alta central
+30081,4.5,l,2.298,2.303,2.433,2.098,1.371,Ixhuatlancillo,Zona alta central
+30081,4.5,m,1.577,1.577,1.738,1.496,1.371,Ixhuatlancillo,Zona alta central
+30081,8.5,c,1.335,1.333,1.424,1.17,1.371,Ixhuatlancillo,Zona alta central
+30081,8.5,l,5.056,4.789,5.111,4.342,1.371,Ixhuatlancillo,Zona alta central
+30081,8.5,m,2.292,2.297,2.452,2.066,1.371,Ixhuatlancillo,Zona alta central
+30083,4.5,c,0.77,0.826,0.978,0.71,2.573,Ixhuatlán de Madero,Sierra indígena de bajo manejo
+30083,4.5,l,2.091,2.211,2.359,2.013,2.573,Ixhuatlán de Madero,Sierra indígena de bajo manejo
+30083,4.5,m,1.325,1.361,1.525,1.31,2.573,Ixhuatlán de Madero,Sierra indígena de bajo manejo
+30083,8.5,c,1.153,1.141,1.271,1.044,2.573,Ixhuatlán de Madero,Sierra indígena de bajo manejo
+30083,8.5,l,4.331,4.368,4.733,3.999,2.573,Ixhuatlán de Madero,Sierra indígena de bajo manejo
+30083,8.5,m,1.96,2.115,2.328,1.891,2.573,Ixhuatlán de Madero,Sierra indígena de bajo manejo
+30085,4.5,c,1.012,1.016,1.123,0.919,1.548,Ixtaczoquitlán,Zona alta central
+30085,4.5,l,2.055,2.292,2.41,2.083,1.548,Ixtaczoquitlán,Zona alta central
+30085,4.5,m,1.489,1.558,1.711,1.476,1.548,Ixtaczoquitlán,Zona alta central
+30085,8.5,c,1.282,1.309,1.402,1.146,1.548,Ixtaczoquitlán,Zona alta central
+30085,8.5,l,4.759,4.713,5.038,4.264,1.548,Ixtaczoquitlán,Zona alta central
+30085,8.5,m,2.119,2.267,2.421,2.032,1.548,Ixtaczoquitlán,Zona alta central
+30086,4.5,c,0.93,0.978,1.083,0.872,1.625,Jalacingo,Zona alta central
+30086,4.5,l,1.702,2.113,2.236,1.954,1.625,Jalacingo,Zona alta central
+30086,4.5,m,1.354,1.445,1.671,1.361,1.625,Jalacingo,Zona alta central
+30086,8.5,c,1.221,1.222,1.333,1.084,1.625,Jalacingo,Zona alta central
+30086,8.5,l,4.407,4.522,4.859,4.08,1.625,Jalacingo,Zona alta central
+30086,8.5,m,2.022,2.196,2.369,1.949,1.625,Jalacingo,Zona alta central
+30087,4.5,c,0.854,0.88,0.948,0.783,1.861,Xalapa,Zona alta central
+30087,4.5,l,1.593,2.04,2.162,1.897,1.861,Xalapa,Zona alta central
+30087,4.5,m,1.36,1.389,1.526,1.305,1.861,Xalapa,Zona alta central
+30087,8.5,c,1.121,1.12,1.224,1.003,1.861,Xalapa,Zona alta central
+30087,8.5,l,4.218,4.266,4.65,3.889,1.861,Xalapa,Zona alta central
+30087,8.5,m,1.898,2.063,2.253,1.85,1.861,Xalapa,Zona alta central
+30088,4.5,c,0.873,0.889,1.005,0.826,1.844,Jalcomulco,Tierra baja tecnificada
+30088,4.5,l,1.699,2.186,2.284,2.017,1.844,Jalcomulco,Tierra baja tecnificada
+30088,4.5,m,1.45,1.475,1.619,1.404,1.844,Jalcomulco,Tierra baja tecnificada
+30088,8.5,c,1.176,1.178,1.282,1.04,1.844,Jalcomulco,Tierra baja tecnificada
+30088,8.5,l,4.316,4.382,4.767,3.972,1.844,Jalcomulco,Tierra baja tecnificada
+30088,8.5,m,1.973,2.139,2.328,1.906,1.844,Jalcomulco,Tierra baja tecnificada
+30092,4.5,c,1.01,1.036,1.126,0.933,1.644,Xico,Zona alta central
+30092,4.5,l,1.932,2.193,2.354,2.025,1.644,Xico,Zona alta central
+30092,4.5,m,1.419,1.515,1.727,1.439,1.644,Xico,Zona alta central
+30092,8.5,c,1.291,1.304,1.419,1.149,1.644,Xico,Zona alta central
+30092,8.5,l,4.743,4.679,5.019,4.236,1.644,Xico,Zona alta central
+30092,8.5,m,2.094,2.266,2.435,2.033,1.644,Xico,Zona alta central
+30093,4.5,c,0.853,0.88,0.947,0.783,1.851,Jilotepec,Zona alta central
+30093,4.5,l,1.593,2.039,2.161,1.896,1.851,Jilotepec,Zona alta central
+30093,4.5,m,1.359,1.388,1.525,1.305,1.851,Jilotepec,Zona alta central
+30093,8.5,c,1.121,1.119,1.223,1.003,1.851,Jilotepec,Zona alta central
+30093,8.5,l,4.217,4.265,4.649,3.889,1.851,Jilotepec,Zona alta central
+30093,8.5,m,1.897,2.063,2.253,1.849,1.851,Jilotepec,Zona alta central
+30095,4.5,c,0.853,0.88,0.947,0.783,1.77,Juchique de Ferrer,Zona alta central
+30095,4.5,l,1.593,2.039,2.161,1.896,1.77,Juchique de Ferrer,Zona alta central
+30095,4.5,m,1.359,1.388,1.525,1.305,1.77,Juchique de Ferrer,Zona alta central
+30095,8.5,c,1.121,1.119,1.223,1.003,1.77,Juchique de Ferrer,Zona alta central
+30095,8.5,l,4.217,4.265,4.649,3.889,1.77,Juchique de Ferrer,Zona alta central
+30095,8.5,m,1.897,2.063,2.253,1.849,1.77,Juchique de Ferrer,Zona alta central
+30098,4.5,c,1.061,1.051,1.146,0.942,1.525,Magdalena,Sierra indígena de bajo manejo
+30098,4.5,l,2.298,2.303,2.433,2.098,1.525,Magdalena,Sierra indígena de bajo manejo
+30098,4.5,m,1.577,1.577,1.738,1.496,1.525,Magdalena,Sierra indígena de bajo manejo
+30098,8.5,c,1.335,1.333,1.424,1.17,1.525,Magdalena,Sierra indígena de bajo manejo
+30098,8.5,l,5.056,4.789,5.111,4.342,1.525,Magdalena,Sierra indígena de bajo manejo
+30098,8.5,m,2.292,2.297,2.452,2.066,1.525,Magdalena,Sierra indígena de bajo manejo
+30101,4.5,c,1.061,1.051,1.146,0.942,1.344,Mariano Escobedo,Zona alta central
+30101,4.5,l,2.298,2.303,2.433,2.098,1.344,Mariano Escobedo,Zona alta central
+30101,4.5,m,1.577,1.577,1.738,1.496,1.344,Mariano Escobedo,Zona alta central
+30101,8.5,c,1.335,1.333,1.424,1.17,1.344,Mariano Escobedo,Zona alta central
+30101,8.5,l,5.056,4.789,5.111,4.342,1.344,Mariano Escobedo,Zona alta central
+30101,8.5,m,2.292,2.297,2.452,2.066,1.344,Mariano Escobedo,Zona alta central
+30102,4.5,c,0.794,0.843,0.954,0.748,1.64,Martínez de la Torre,Tierra baja tecnificada
+30102,4.5,l,1.978,2.055,2.189,1.882,1.64,Martínez de la Torre,Tierra baja tecnificada
+30102,4.5,m,1.335,1.396,1.566,1.281,1.64,Martínez de la Torre,Tierra baja tecnificada
+30102,8.5,c,1.118,1.122,1.234,1.006,1.64,Martínez de la Torre,Tierra baja tecnificada
+30102,8.5,l,4.075,4.166,4.494,3.807,1.64,Martínez de la Torre,Tierra baja tecnificada
+30102,8.5,m,1.864,2.033,2.21,1.819,1.64,Martínez de la Torre,Tierra baja tecnificada
+30103,4.5,c,0.772,0.821,0.974,0.724,1.915,Mecatlán,Sierra indígena de bajo manejo
+30103,4.5,l,1.945,2.205,2.34,2.007,1.915,Mecatlán,Sierra indígena de bajo manejo
+30103,4.5,m,1.396,1.42,1.619,1.326,1.915,Mecatlán,Sierra indígena de bajo manejo
+30103,8.5,c,1.159,1.157,1.282,1.037,1.915,Mecatlán,Sierra indígena de bajo manejo
+30103,8.5,l,4.303,4.338,4.704,3.933,1.915,Mecatlán,Sierra indígena de bajo manejo
+30103,8.5,m,1.976,2.12,2.326,1.872,1.915,Mecatlán,Sierra indígena de bajo manejo
+30104,4.5,c,0.865,0.887,0.936,0.775,1.62,Mecayapan,Tierra baja tecnificada
+30104,4.5,l,1.445,1.987,2.127,1.808,1.62,Mecayapan,Tierra baja tecnificada
+30104,4.5,m,1.4,1.317,1.426,1.209,1.62,Mecayapan,Tierra baja tecnificada
+30104,8.5,c,1.126,1.135,1.217,0.973,1.62,Mecayapan,Tierra baja tecnificada
+30104,8.5,l,4.096,4.136,4.578,3.645,1.62,Mecayapan,Tierra baja tecnificada
+30104,8.5,m,1.854,2.023,2.231,1.742,1.62,Mecayapan,Tierra baja tecnificada
+30106,4.5,c,0.853,0.88,0.947,0.783,1.931,Miahuatlán,Zona alta central
+30106,4.5,l,1.593,2.039,2.161,1.896,1.931,Miahuatlán,Zona alta central
+30106,4.5,m,1.359,1.388,1.525,1.305,1.931,Miahuatlán,Zona alta central
+30106,8.5,c,1.121,1.119,1.223,1.003,1.931,Miahuatlán,Zona alta central
+30106,8.5,l,4.217,4.265,4.649,3.889,1.931,Miahuatlán,Zona alta central
+30106,8.5,m,1.897,2.063,2.253,1.849,1.931,Miahuatlán,Zona alta central
+30107,4.5,c,0.93,0.978,1.083,0.872,1.686,Las Minas,Zona alta central
+30107,4.5,l,1.702,2.113,2.236,1.954,1.686,Las Minas,Zona alta central
+30107,4.5,m,1.354,1.445,1.671,1.361,1.686,Las Minas,Zona alta central
+30107,8.5,c,1.221,1.222,1.333,1.084,1.686,Las Minas,Zona alta central
+30107,8.5,l,4.407,4.522,4.859,4.08,1.686,Las Minas,Zona alta central
+30107,8.5,m,2.022,2.196,2.369,1.949,1.686,Las Minas,Zona alta central
+30109,4.5,c,0.793,0.831,0.908,0.738,1.756,Misantla,Tierra baja tecnificada
+30109,4.5,l,1.695,2.007,2.136,1.855,1.756,Misantla,Tierra baja tecnificada
+30109,4.5,m,1.334,1.373,1.494,1.269,1.756,Misantla,Tierra baja tecnificada
+30109,8.5,c,1.077,1.083,1.188,0.976,1.756,Misantla,Tierra baja tecnificada
+30109,8.5,l,4.015,4.081,4.428,3.747,1.756,Misantla,Tierra baja tecnificada
+30109,8.5,m,1.814,1.981,2.154,1.785,1.756,Misantla,Tierra baja tecnificada
+30110,4.5,c,1.043,1.051,1.146,0.942,1.626,Mixtla de Altamirano,Sierra indígena de bajo manejo
+30110,4.5,l,2.259,2.303,2.433,2.098,1.626,Mixtla de Altamirano,Sierra indígena de bajo manejo
+30110,4.5,m,1.539,1.577,1.738,1.496,1.626,Mixtla de Altamirano,Sierra indígena de bajo manejo
+30110,8.5,c,1.301,1.333,1.424,1.17,1.626,Mixtla de Altamirano,Sierra indígena de bajo manejo
+30110,8.5,l,5.018,4.789,5.111,4.342,1.626,Mixtla de Altamirano,Sierra indígena de bajo manejo
+30110,8.5,m,2.253,2.297,2.452,2.066,1.626,Mixtla de Altamirano,Sierra indígena de bajo manejo
+30112,4.5,c,0.853,0.88,0.947,0.783,1.948,Naolinco,Zona alta central
+30112,4.5,l,1.593,2.039,2.161,1.896,1.948,Naolinco,Zona alta central
+30112,4.5,m,1.359,1.388,1.525,1.305,1.948,Naolinco,Zona alta central
+30112,8.5,c,1.121,1.119,1.223,1.003,1.948,Naolinco,Zona alta central
+30112,8.5,l,4.217,4.265,4.649,3.889,1.948,Naolinco,Zona alta central
+30112,8.5,m,1.897,2.063,2.253,1.849,1.948,Naolinco,Zona alta central
+30113,4.5,c,0.879,0.866,1.026,0.822,1.638,Naranjal,Zona alta central
+30113,4.5,l,1.862,2.247,2.314,2.018,1.638,Naranjal,Zona alta central
+30113,4.5,m,1.443,1.479,1.599,1.39,1.638,Naranjal,Zona alta central
+30113,8.5,c,1.198,1.208,1.307,1.044,1.638,Naranjal,Zona alta central
+30113,8.5,l,4.336,4.394,4.734,3.933,1.638,Naranjal,Zona alta central
+30113,8.5,m,1.972,2.141,2.29,1.886,1.638,Naranjal,Zona alta central
+30114,4.5,c,0.732,0.78,0.868,0.693,1.402,Nautla,Tierra baja tecnificada
+30114,4.5,l,2.234,1.974,2.11,1.814,1.402,Nautla,Tierra baja tecnificada
+30114,4.5,m,1.351,1.356,1.462,1.232,1.402,Nautla,Tierra baja tecnificada
+30114,8.5,c,1.033,1.046,1.151,0.949,1.402,Nautla,Tierra baja tecnificada
+30114,8.5,l,3.808,3.892,4.201,3.602,1.402,Nautla,Tierra baja tecnificada
+30114,8.5,m,1.752,1.898,2.053,1.719,1.402,Nautla,Tierra baja tecnificada
+30116,4.5,c,0.828,0.85,0.949,0.763,1.418,Oluta,Tierra baja tecnificada
+30116,4.5,l,1.576,2.177,2.308,2.002,1.418,Oluta,Tierra baja tecnificada
+30116,4.5,m,1.404,1.378,1.487,1.314,1.418,Oluta,Tierra baja tecnificada
+30116,8.5,c,1.172,1.171,1.262,0.999,1.418,Oluta,Tierra baja tecnificada
+30116,8.5,l,4.386,4.423,4.705,3.903,1.418,Oluta,Tierra baja tecnificada
+30116,8.5,m,2.009,2.133,2.305,1.834,1.418,Oluta,Tierra baja tecnificada
+30117,4.5,c,0.879,0.866,1.026,0.822,1.783,Omealca,Tierra baja tecnificada
+30117,4.5,l,1.726,2.247,2.314,2.018,1.783,Omealca,Tierra baja tecnificada
+30117,4.5,m,1.443,1.479,1.599,1.39,1.783,Omealca,Tierra baja tecnificada
+30117,8.5,c,1.198,1.208,1.307,1.044,1.783,Omealca,Tierra baja tecnificada
+30117,8.5,l,4.323,4.394,4.734,3.933,1.783,Omealca,Tierra baja tecnificada
+30117,8.5,m,1.972,2.141,2.29,1.886,1.783,Omealca,Tierra baja tecnificada
+30124,4.5,c,0.723,0.759,0.875,0.654,1.861,Papantla,Tierra baja tecnificada
+30124,4.5,l,2.292,2.041,2.173,1.865,1.861,Papantla,Tierra baja tecnificada
+30124,4.5,m,1.29,1.347,1.472,1.235,1.861,Papantla,Tierra baja tecnificada
+30124,8.5,c,1.061,1.06,1.169,0.965,1.861,Papantla,Tierra baja tecnificada
+30124,8.5,l,3.861,3.937,4.249,3.648,1.861,Papantla,Tierra baja tecnificada
+30124,8.5,m,1.762,1.923,2.095,1.744,1.861,Papantla,Tierra baja tecnificada
+30125,4.5,c,0.877,0.873,1.019,0.823,1.733,Paso del Macho,Tierra baja tecnificada
+30125,4.5,l,1.717,2.228,2.304,2.017,1.733,Paso del Macho,Tierra baja tecnificada
+30125,4.5,m,1.445,1.477,1.605,1.394,1.733,Paso del Macho,Tierra baja tecnificada
+30125,8.5,c,1.191,1.198,1.299,1.043,1.733,Paso del Macho,Tierra baja tecnificada
+30125,8.5,l,4.32,4.39,4.743,3.944,1.733,Paso del Macho,Tierra baja tecnificada
+30125,8.5,m,1.972,2.14,2.301,1.892,1.733,Paso del Macho,Tierra baja tecnificada
+30135,4.5,c,1.061,1.051,1.146,0.942,1.491,Rafael Delgado,Zona alta central
+30135,4.5,l,2.298,2.303,2.433,2.098,1.491,Rafael Delgado,Zona alta central
+30135,4.5,m,1.577,1.577,1.738,1.496,1.491,Rafael Delgado,Zona alta central
+30135,8.5,c,1.335,1.333,1.424,1.17,1.491,Rafael Delgado,Zona alta central
+30135,8.5,l,5.056,4.789,5.111,4.342,1.491,Rafael Delgado,Zona alta central
+30135,8.5,m,2.292,2.297,2.452,2.066,1.491,Rafael Delgado,Zona alta central
+30137,4.5,c,1.061,1.051,1.146,0.942,1.552,Los Reyes,Sierra indígena de bajo manejo
+30137,4.5,l,2.298,2.303,2.433,2.098,1.552,Los Reyes,Sierra indígena de bajo manejo
+30137,4.5,m,1.577,1.577,1.738,1.496,1.552,Los Reyes,Sierra indígena de bajo manejo
+30137,8.5,c,1.335,1.333,1.424,1.17,1.552,Los Reyes,Sierra indígena de bajo manejo
+30137,8.5,l,5.056,4.789,5.111,4.342,1.552,Los Reyes,Sierra indígena de bajo manejo
+30137,8.5,m,2.292,2.297,2.452,2.066,1.552,Los Reyes,Sierra indígena de bajo manejo
+30138,4.5,c,1.061,1.051,1.146,0.942,1.403,Río Blanco,Zona alta central
+30138,4.5,l,2.298,2.303,2.433,2.098,1.403,Río Blanco,Zona alta central
+30138,4.5,m,1.577,1.577,1.738,1.496,1.403,Río Blanco,Zona alta central
+30138,8.5,c,1.335,1.333,1.424,1.17,1.403,Río Blanco,Zona alta central
+30138,8.5,l,5.056,4.789,5.111,4.342,1.403,Río Blanco,Zona alta central
+30138,8.5,m,2.292,2.297,2.452,2.066,1.403,Río Blanco,Zona alta central
+30140,4.5,c,1.061,1.051,1.146,0.942,1.478,San Andrés Tenejapan,Sierra indígena de bajo manejo
+30140,4.5,l,2.298,2.303,2.433,2.098,1.478,San Andrés Tenejapan,Sierra indígena de bajo manejo
+30140,4.5,m,1.577,1.577,1.738,1.496,1.478,San Andrés Tenejapan,Sierra indígena de bajo manejo
+30140,8.5,c,1.335,1.333,1.424,1.17,1.478,San Andrés Tenejapan,Sierra indígena de bajo manejo
+30140,8.5,l,5.056,4.789,5.111,4.342,1.478,San Andrés Tenejapan,Sierra indígena de bajo manejo
+30140,8.5,m,2.292,2.297,2.452,2.066,1.478,San Andrés Tenejapan,Sierra indígena de bajo manejo
+30142,4.5,c,0.833,0.857,0.99,0.777,1.592,San Juan Evangelista,Tierra baja tecnificada
+30142,4.5,l,1.6,2.217,2.331,2.035,1.592,San Juan Evangelista,Tierra baja tecnificada
+30142,4.5,m,1.343,1.367,1.493,1.327,1.592,San Juan Evangelista,Tierra baja tecnificada
+30142,8.5,c,1.153,1.179,1.296,0.995,1.592,San Juan Evangelista,Tierra baja tecnificada
+30142,8.5,l,4.439,4.444,4.79,3.883,1.592,San Juan Evangelista,Tierra baja tecnificada
+30142,8.5,m,1.99,2.132,2.351,1.833,1.592,San Juan Evangelista,Tierra baja tecnificada
+30144,4.5,c,0.828,0.85,0.95,0.763,1.466,Sayula de Alemán,Tierra baja tecnificada
+30144,4.5,l,1.577,2.178,2.308,2.003,1.466,Sayula de Alemán,Tierra baja tecnificada
+30144,4.5,m,1.402,1.377,1.487,1.314,1.466,Sayula de Alemán,Tierra baja tecnificada
+30144,8.5,c,1.172,1.171,1.263,0.999,1.466,Sayula de Alemán,Tierra baja tecnificada
+30144,8.5,l,4.387,4.424,4.708,3.903,1.466,Sayula de Alemán,Tierra baja tecnificada
+30144,8.5,m,2.008,2.133,2.306,1.834,1.466,Sayula de Alemán,Tierra baja tecnificada
+30146,4.5,c,0.873,0.889,1.005,0.826,1.58,Sochiapa,Zona alta central
+30146,4.5,l,1.716,2.186,2.284,2.017,1.58,Sochiapa,Zona alta central
+30146,4.5,m,1.45,1.475,1.619,1.404,1.58,Sochiapa,Zona alta central
+30146,8.5,c,1.176,1.178,1.282,1.04,1.58,Sochiapa,Zona alta central
+30146,8.5,l,4.316,4.382,4.767,3.972,1.58,Sochiapa,Zona alta central
+30146,8.5,m,1.973,2.139,2.328,1.906,1.58,Sochiapa,Zona alta central
+30149,4.5,c,0.863,0.884,0.937,0.774,1.536,Soteapan,Tierra baja tecnificada
+30149,4.5,l,1.449,1.997,2.139,1.818,1.536,Soteapan,Tierra baja tecnificada
+30149,4.5,m,1.399,1.319,1.43,1.214,1.536,Soteapan,Tierra baja tecnificada
+30149,8.5,c,1.141,1.146,1.236,0.98,1.536,Soteapan,Tierra baja tecnificada
+30149,8.5,l,4.155,4.199,4.628,3.698,1.536,Soteapan,Tierra baja tecnificada
+30149,8.5,m,1.875,2.046,2.26,1.76,1.536,Soteapan,Tierra baja tecnificada
+30156,4.5,c,0.93,0.978,1.083,0.872,1.739,Tatatila,Zona alta central
+30156,4.5,l,1.702,2.113,2.236,1.954,1.739,Tatatila,Zona alta central
+30156,4.5,m,1.354,1.445,1.671,1.361,1.739,Tatatila,Zona alta central
+30156,8.5,c,1.221,1.222,1.333,1.084,1.739,Tatatila,Zona alta central
+30156,8.5,l,4.407,4.522,4.859,4.08,1.739,Tatatila,Zona alta central
+30156,8.5,m,2.022,2.196,2.369,1.949,1.739,Tatatila,Zona alta central
+30159,4.5,c,1.056,1.044,1.152,0.936,1.554,Tehuipango,Sierra indígena de bajo manejo
+30159,4.5,l,2.333,2.34,2.452,2.128,1.554,Tehuipango,Sierra indígena de bajo manejo
+30159,4.5,m,1.603,1.603,1.757,1.52,1.554,Tehuipango,Sierra indígena de bajo manejo
+30159,8.5,c,1.332,1.33,1.415,1.166,1.554,Tehuipango,Sierra indígena de bajo manejo
+30159,8.5,l,5.062,4.819,5.139,4.375,1.554,Tehuipango,Sierra indígena de bajo manejo
+30159,8.5,m,2.296,2.31,2.463,2.075,1.554,Tehuipango,Sierra indígena de bajo manejo
+30162,4.5,c,0.873,0.889,1.005,0.826,1.663,Tenampa,Zona alta central
+30162,4.5,l,1.699,2.186,2.284,2.017,1.663,Tenampa,Zona alta central
+30162,4.5,m,1.45,1.475,1.619,1.404,1.663,Tenampa,Zona alta central
+30162,8.5,c,1.176,1.178,1.282,1.04,1.663,Tenampa,Zona alta central
+30162,8.5,l,4.316,4.382,4.767,3.972,1.663,Tenampa,Zona alta central
+30162,8.5,m,1.973,2.139,2.328,1.906,1.663,Tenampa,Zona alta central
+30163,4.5,c,0.853,0.88,0.947,0.783,1.87,Tenochtitlán,Zona alta central
+30163,4.5,l,1.593,2.039,2.161,1.896,1.87,Tenochtitlán,Zona alta central
+30163,4.5,m,1.359,1.388,1.525,1.305,1.87,Tenochtitlán,Zona alta central
+30163,8.5,c,1.121,1.119,1.223,1.003,1.87,Tenochtitlán,Zona alta central
+30163,8.5,l,4.217,4.265,4.649,3.889,1.87,Tenochtitlán,Zona alta central
+30163,8.5,m,1.897,2.063,2.253,1.849,1.87,Tenochtitlán,Zona alta central
+30164,4.5,c,0.873,0.889,1.005,0.826,1.652,Teocelo,Zona alta central
+30164,4.5,l,1.74,2.186,2.284,2.017,1.652,Teocelo,Zona alta central
+30164,4.5,m,1.45,1.475,1.619,1.404,1.652,Teocelo,Zona alta central
+30164,8.5,c,1.176,1.178,1.282,1.04,1.652,Teocelo,Zona alta central
+30164,8.5,l,4.316,4.382,4.767,3.972,1.652,Teocelo,Zona alta central
+30164,8.5,m,1.973,2.139,2.328,1.906,1.652,Teocelo,Zona alta central
+30165,4.5,c,0.873,0.889,1.005,0.826,1.649,Tepatlaxco,Zona alta central
+30165,4.5,l,1.699,2.186,2.284,2.017,1.649,Tepatlaxco,Zona alta central
+30165,4.5,m,1.45,1.475,1.619,1.404,1.649,Tepatlaxco,Zona alta central
+30165,8.5,c,1.176,1.178,1.282,1.04,1.649,Tepatlaxco,Zona alta central
+30165,8.5,l,4.316,4.382,4.767,3.972,1.649,Tepatlaxco,Zona alta central
+30165,8.5,m,1.973,2.139,2.328,1.906,1.649,Tepatlaxco,Zona alta central
+30166,4.5,c,0.853,0.88,0.947,0.783,2.005,Tepetlán,Zona alta central
+30166,4.5,l,1.593,2.039,2.161,1.896,2.005,Tepetlán,Zona alta central
+30166,4.5,m,1.359,1.388,1.525,1.305,2.005,Tepetlán,Zona alta central
+30166,8.5,c,1.121,1.119,1.223,1.003,2.005,Tepetlán,Zona alta central
+30166,8.5,l,4.217,4.265,4.649,3.889,2.005,Tepetlán,Zona alta central
+30166,8.5,m,1.897,2.063,2.253,1.849,2.005,Tepetlán,Zona alta central
+30168,4.5,c,0.901,0.898,1.047,0.843,1.545,Tequila,Sierra indígena de bajo manejo
+30168,4.5,l,2.191,2.257,2.335,2.032,1.545,Tequila,Sierra indígena de bajo manejo
+30168,4.5,m,1.454,1.496,1.623,1.408,1.545,Tequila,Sierra indígena de bajo manejo
+30168,8.5,c,1.237,1.229,1.327,1.066,1.545,Tequila,Sierra indígena de bajo manejo
+30168,8.5,l,4.714,4.463,4.799,4.004,1.545,Tequila,Sierra indígena de bajo manejo
+30168,8.5,m,2.157,2.168,2.318,1.917,1.545,Tequila,Sierra indígena de bajo manejo
+30170,4.5,c,0.79,0.856,1.007,0.736,2.12,Texcatepec,Sierra indígena de bajo manejo
+30170,4.5,l,1.856,2.253,2.396,2.047,2.12,Texcatepec,Sierra indígena de bajo manejo
+30170,4.5,m,1.339,1.369,1.539,1.331,2.12,Texcatepec,Sierra indígena de bajo manejo
+30170,8.5,c,1.174,1.162,1.298,1.063,2.12,Texcatepec,Sierra indígena de bajo manejo
+30170,8.5,l,4.44,4.469,4.85,4.082,2.12,Texcatepec,Sierra indígena de bajo manejo
+30170,8.5,m,2.007,2.159,2.384,1.924,2.12,Texcatepec,Sierra indígena de bajo manejo
+30171,4.5,c,1.038,1.031,1.133,0.929,1.565,Texhuacán,Sierra indígena de bajo manejo
+30171,4.5,l,2.283,2.297,2.42,2.089,1.565,Texhuacán,Sierra indígena de bajo manejo
+30171,4.5,m,1.561,1.566,1.722,1.485,1.565,Texhuacán,Sierra indígena de bajo manejo
+30171,8.5,c,1.322,1.319,1.411,1.156,1.565,Texhuacán,Sierra indígena de bajo manejo
+30171,8.5,l,5.01,4.745,5.069,4.297,1.565,Texhuacán,Sierra indígena de bajo manejo
+30171,8.5,m,2.274,2.28,2.434,2.046,1.565,Texhuacán,Sierra indígena de bajo manejo
+30173,4.5,c,0.888,0.875,1.043,0.826,1.782,Tezonapa,Sierra indígena de bajo manejo
+30173,4.5,l,1.787,2.29,2.353,2.064,1.782,Tezonapa,Sierra indígena de bajo manejo
+30173,4.5,m,1.474,1.5,1.628,1.421,1.782,Tezonapa,Sierra indígena de bajo manejo
+30173,8.5,c,1.203,1.22,1.318,1.055,1.782,Tezonapa,Sierra indígena de bajo manejo
+30173,8.5,l,4.394,4.453,4.795,3.985,1.782,Tezonapa,Sierra indígena de bajo manejo
+30173,8.5,m,1.992,2.155,2.301,1.903,1.782,Tezonapa,Sierra indígena de bajo manejo
+30179,4.5,c,0.873,0.889,1.005,0.826,1.723,Tlacotepec de Mejía,Zona alta central
+30179,4.5,l,1.699,2.186,2.284,2.017,1.723,Tlacotepec de Mejía,Zona alta central
+30179,4.5,m,1.45,1.475,1.619,1.404,1.723,Tlacotepec de Mejía,Zona alta central
+30179,8.5,c,1.176,1.178,1.282,1.04,1.723,Tlacotepec de Mejía,Zona alta central
+30179,8.5,l,4.316,4.382,4.767,3.972,1.723,Tlacotepec de Mejía,Zona alta central
+30179,8.5,m,1.973,2.139,2.328,1.906,1.723,Tlacotepec de Mejía,Zona alta central
+30180,4.5,c,0.794,0.861,1.013,0.741,2.223,Tlachichilco,Sierra indígena de bajo manejo
+30180,4.5,l,1.969,2.253,2.396,2.047,2.223,Tlachichilco,Sierra indígena de bajo manejo
+30180,4.5,m,1.341,1.372,1.544,1.333,2.223,Tlachichilco,Sierra indígena de bajo manejo
+30180,8.5,c,1.178,1.166,1.302,1.065,2.223,Tlachichilco,Sierra indígena de bajo manejo
+30180,8.5,l,4.448,4.479,4.858,4.089,2.223,Tlachichilco,Sierra indígena de bajo manejo
+30180,8.5,m,2.012,2.163,2.387,1.928,2.223,Tlachichilco,Sierra indígena de bajo manejo
+30183,4.5,c,0.759,0.811,0.947,0.716,1.703,Tlapacoyan,Zona alta central
+30183,4.5,l,1.939,2.085,2.225,1.892,1.703,Tlapacoyan,Zona alta central
+30183,4.5,m,1.344,1.4,1.591,1.272,1.703,Tlapacoyan,Zona alta central
+30183,8.5,c,1.124,1.125,1.243,1.006,1.703,Tlapacoyan,Zona alta central
+30183,8.5,l,4.08,4.167,4.499,3.802,1.703,Tlapacoyan,Zona alta central
+30183,8.5,m,1.876,2.042,2.236,1.819,1.703,Tlapacoyan,Zona alta central
+30185,4.5,c,1.061,1.051,1.146,0.942,1.499,Tlilapan,Zona alta central
+30185,4.5,l,2.298,2.303,2.433,2.098,1.499,Tlilapan,Zona alta central
+30185,4.5,m,1.577,1.577,1.738,1.496,1.499,Tlilapan,Zona alta central
+30185,8.5,c,1.335,1.333,1.424,1.17,1.499,Tlilapan,Zona alta central
+30185,8.5,l,5.056,4.789,5.111,4.342,1.499,Tlilapan,Zona alta central
+30185,8.5,m,2.292,2.297,2.452,2.066,1.499,Tlilapan,Zona alta central
+30186,4.5,c,0.873,0.89,1.005,0.826,1.487,Tomatlán,Zona alta central
+30186,4.5,l,1.743,2.186,2.284,2.017,1.487,Tomatlán,Zona alta central
+30186,4.5,m,1.45,1.475,1.619,1.404,1.487,Tomatlán,Zona alta central
+30186,8.5,c,1.176,1.178,1.282,1.04,1.487,Tomatlán,Zona alta central
+30186,8.5,l,4.316,4.383,4.767,3.972,1.487,Tomatlán,Zona alta central
+30186,8.5,m,1.973,2.139,2.328,1.906,1.487,Tomatlán,Zona alta central
+30187,4.5,c,0.853,0.88,0.947,0.783,1.896,Tonayán,Zona alta central
+30187,4.5,l,1.593,2.039,2.161,1.896,1.896,Tonayán,Zona alta central
+30187,4.5,m,1.359,1.388,1.525,1.305,1.896,Tonayán,Zona alta central
+30187,8.5,c,1.121,1.119,1.223,1.003,1.896,Tonayán,Zona alta central
+30187,8.5,l,4.217,4.265,4.649,3.889,1.896,Tonayán,Zona alta central
+30187,8.5,m,1.897,2.063,2.253,1.849,1.896,Tonayán,Zona alta central
+30188,4.5,c,0.873,0.889,1.005,0.826,1.607,Totutla,Zona alta central
+30188,4.5,l,1.699,2.186,2.284,2.017,1.607,Totutla,Zona alta central
+30188,4.5,m,1.45,1.475,1.619,1.404,1.607,Totutla,Zona alta central
+30188,8.5,c,1.176,1.178,1.282,1.04,1.607,Totutla,Zona alta central
+30188,8.5,l,4.316,4.382,4.767,3.972,1.607,Totutla,Zona alta central
+30188,8.5,m,1.973,2.139,2.328,1.906,1.607,Totutla,Zona alta central
+30192,4.5,c,0.786,0.824,0.903,0.733,1.379,Vega de Alatorre,Zona alta central
+30192,4.5,l,2.163,2.003,2.133,1.85,1.379,Vega de Alatorre,Zona alta central
+30192,4.5,m,1.33,1.37,1.49,1.264,1.379,Vega de Alatorre,Zona alta central
+30192,8.5,c,1.072,1.078,1.183,0.973,1.379,Vega de Alatorre,Zona alta central
+30192,8.5,l,3.988,4.057,4.399,3.728,1.379,Vega de Alatorre,Zona alta central
+30192,8.5,m,1.803,1.971,2.141,1.776,1.379,Vega de Alatorre,Zona alta central
+30196,4.5,c,0.879,0.866,1.026,0.822,1.752,Yanga,Tierra baja tecnificada
+30196,4.5,l,1.726,2.247,2.314,2.018,1.752,Yanga,Tierra baja tecnificada
+30196,4.5,m,1.443,1.479,1.599,1.39,1.752,Yanga,Tierra baja tecnificada
+30196,8.5,c,1.198,1.208,1.307,1.044,1.752,Yanga,Tierra baja tecnificada
+30196,8.5,l,4.323,4.394,4.734,3.933,1.752,Yanga,Tierra baja tecnificada
+30196,8.5,m,1.972,2.141,2.29,1.886,1.752,Yanga,Tierra baja tecnificada
+30197,4.5,c,0.853,0.88,0.947,0.783,1.915,Yecuatla,Zona alta central
+30197,4.5,l,1.593,2.039,2.161,1.896,1.915,Yecuatla,Zona alta central
+30197,4.5,m,1.359,1.388,1.525,1.305,1.915,Yecuatla,Zona alta central
+30197,8.5,c,1.121,1.119,1.223,1.003,1.915,Yecuatla,Zona alta central
+30197,8.5,l,4.217,4.265,4.649,3.889,1.915,Yecuatla,Zona alta central
+30197,8.5,m,1.897,2.063,2.253,1.849,1.915,Yecuatla,Zona alta central
+30198,4.5,c,0.884,0.961,1.128,0.837,1.966,Zacualpan,Sierra indígena de bajo manejo
+30198,4.5,l,1.855,2.262,2.409,2.047,1.966,Zacualpan,Sierra indígena de bajo manejo
+30198,4.5,m,1.387,1.446,1.642,1.374,1.966,Zacualpan,Sierra indígena de bajo manejo
+30198,8.5,c,1.249,1.248,1.39,1.116,1.966,Zacualpan,Sierra indígena de bajo manejo
+30198,8.5,l,4.611,4.688,5.035,4.235,1.966,Zacualpan,Sierra indígena de bajo manejo
+30198,8.5,m,2.111,2.255,2.463,2.002,1.966,Zacualpan,Sierra indígena de bajo manejo
+30200,4.5,c,0.873,0.889,1.005,0.826,1.72,Zentla,Tierra baja tecnificada
+30200,4.5,l,1.699,2.186,2.284,2.017,1.72,Zentla,Tierra baja tecnificada
+30200,4.5,m,1.45,1.475,1.619,1.404,1.72,Zentla,Tierra baja tecnificada
+30200,8.5,c,1.176,1.178,1.282,1.04,1.72,Zentla,Tierra baja tecnificada
+30200,8.5,l,4.316,4.382,4.767,3.972,1.72,Zentla,Tierra baja tecnificada
+30200,8.5,m,1.973,2.139,2.328,1.906,1.72,Zentla,Tierra baja tecnificada
+30201,4.5,c,0.879,0.866,1.026,0.822,1.695,Zongolica,Sierra indígena de bajo manejo
+30201,4.5,l,1.875,2.247,2.314,2.018,1.695,Zongolica,Sierra indígena de bajo manejo
+30201,4.5,m,1.443,1.479,1.599,1.39,1.695,Zongolica,Sierra indígena de bajo manejo
+30201,8.5,c,1.198,1.208,1.307,1.044,1.695,Zongolica,Sierra indígena de bajo manejo
+30201,8.5,l,4.349,4.394,4.734,3.933,1.695,Zongolica,Sierra indígena de bajo manejo
+30201,8.5,m,1.972,2.141,2.29,1.886,1.695,Zongolica,Sierra indígena de bajo manejo
+30202,4.5,c,0.79,0.856,1.007,0.736,2.224,Zontecomatlán de López y Fuentes,Sierra indígena de bajo manejo
+30202,4.5,l,2.033,2.253,2.396,2.047,2.224,Zontecomatlán de López y Fuentes,Sierra indígena de bajo manejo
+30202,4.5,m,1.339,1.369,1.539,1.331,2.224,Zontecomatlán de López y Fuentes,Sierra indígena de bajo manejo
+30202,8.5,c,1.174,1.162,1.298,1.063,2.224,Zontecomatlán de López y Fuentes,Sierra indígena de bajo manejo
+30202,8.5,l,4.44,4.469,4.85,4.082,2.224,Zontecomatlán de López y Fuentes,Sierra indígena de bajo manejo
+30202,8.5,m,2.007,2.159,2.384,1.924,2.224,Zontecomatlán de López y Fuentes,Sierra indígena de bajo manejo
+30203,4.5,c,0.771,0.82,0.973,0.723,1.844,Zozocolco de Hidalgo,Sierra indígena de bajo manejo
+30203,4.5,l,1.991,2.202,2.338,2.004,1.844,Zozocolco de Hidalgo,Sierra indígena de bajo manejo
+30203,4.5,m,1.395,1.42,1.619,1.325,1.844,Zozocolco de Hidalgo,Sierra indígena de bajo manejo
+30203,8.5,c,1.158,1.156,1.281,1.036,1.844,Zozocolco de Hidalgo,Sierra indígena de bajo manejo
+30203,8.5,l,4.297,4.334,4.699,3.929,1.844,Zozocolco de Hidalgo,Sierra indígena de bajo manejo
+30203,8.5,m,1.973,2.118,2.324,1.87,1.844,Zozocolco de Hidalgo,Sierra indígena de bajo manejo

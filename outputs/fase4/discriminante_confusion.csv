@@ -1,0 +1,37 @@
+"modelo","observada","predicha","Freq"
+"A factores, LDA LOO","1","1",49
+"A factores, LDA LOO","2","1",3
+"A factores, LDA LOO","3","1",1
+"A factores, LDA LOO","1","2",0
+"A factores, LDA LOO","2","2",24
+"A factores, LDA LOO","3","2",1
+"A factores, LDA LOO","1","3",0
+"A factores, LDA LOO","2","3",1
+"A factores, LDA LOO","3","3",20
+"A factores, QDA LOO","1","1",43
+"A factores, QDA LOO","2","1",3
+"A factores, QDA LOO","3","1",0
+"A factores, QDA LOO","1","2",4
+"A factores, QDA LOO","2","2",24
+"A factores, QDA LOO","3","2",2
+"A factores, QDA LOO","1","3",2
+"A factores, QDA LOO","2","3",1
+"A factores, QDA LOO","3","3",20
+"B originales, LDA LOO anidada","1","1",46
+"B originales, LDA LOO anidada","2","1",1
+"B originales, LDA LOO anidada","3","1",0
+"B originales, LDA LOO anidada","1","2",3
+"B originales, LDA LOO anidada","2","2",26
+"B originales, LDA LOO anidada","3","2",1
+"B originales, LDA LOO anidada","1","3",0
+"B originales, LDA LOO anidada","2","3",1
+"B originales, LDA LOO anidada","3","3",21
+"B originales, QDA LOO","1","1",45
+"B originales, QDA LOO","2","1",1
+"B originales, QDA LOO","3","1",0
+"B originales, QDA LOO","1","2",3
+"B originales, QDA LOO","2","2",25
+"B originales, QDA LOO","3","2",3
+"B originales, QDA LOO","1","3",1
+"B originales, QDA LOO","2","3",2
+"B originales, QDA LOO","3","3",19

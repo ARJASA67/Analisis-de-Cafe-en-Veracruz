@@ -1,0 +1,213 @@
+{
+  "estructural": {
+    "variables": ["ca22_cafe_sup_media_up_ha", "ca22_pct_asistencia_tecnica", "ca22_pct_obtuvo_credito", "ca22_pct_apoyo_sembrando_vida", "ca22_pct_semilla_mejorada", "ca22_pct_fertilizantes", "ca22_pct_abonos", "ca22_pct_herbicida_quim", "ca22_pct_insecticida_quim", "ca22_pct_fungicida_quim", "ca22_pct_podas", "ca22_pct_control_biologico", "ca22_pct_monitorea_plagas", "ca22_pct_protege_ambiente", "ca22_pct_prob_costos", "ca22_pct_prob_intermediarios"],
+    "n": 99,
+    "kmo": 0.788,
+    "bartlett_p": 3.22e-142,
+    "criterios": {
+      "kaiser": 4,
+      "paralelo_componentes": 3,
+      "paralelo_factores": 3,
+      "map_velicer": 3
+    },
+    "k": 3,
+    "autovalores": [5.828, 2.423, 1.62, 1.106, 0.947, 0.799, 0.735, 0.589, 0.47, 0.393, 0.284, 0.274, 0.214, 0.18, 0.106, 0.031],
+    "var_acum_pca_k": 0.617,
+    "rotacion": "promax",
+    "phi_max_promax": 0.458,
+    "var_explicada_fa": 0.535,
+    "comunalidad": {
+      "min": 0.153,
+      "media": 0.535,
+      "baja_0_3": {
+        "ca22_cafe_sup_media_up_ha": 0.153,
+        "ca22_pct_abonos": 0.23,
+        "ca22_pct_monitorea_plagas": 0.219,
+        "ca22_pct_prob_intermediarios": 0.223
+      }
+    },
+    "heywood": false,
+    "casi_heywood": {},
+    "avisos_paralelo": {
+      "n": 37,
+      "tipos": "An ultra-Heywood case was detected.  Examine the results carefully"
+    },
+    "ajuste": {
+      "rmsr": 0.038,
+      "tli": 0.816,
+      "rmsea": 0.116
+    },
+    "cargas_salientes": {
+      "F1": {
+        "ca22_pct_asistencia_tecnica": 0.866,
+        "ca22_pct_fungicida_quim": 0.762,
+        "ca22_pct_insecticida_quim": 0.723,
+        "ca22_pct_control_biologico": 0.72,
+        "ca22_pct_apoyo_sembrando_vida": 0.562,
+        "ca22_pct_protege_ambiente": 0.55,
+        "ca22_pct_herbicida_quim": 0.545,
+        "ca22_pct_monitorea_plagas": 0.469
+      },
+      "F2": {
+        "ca22_pct_herbicida_quim": 0.703,
+        "ca22_pct_obtuvo_credito": 0.625,
+        "ca22_pct_abonos": -0.532,
+        "ca22_pct_fertilizantes": 0.527,
+        "ca22_pct_insecticida_quim": 0.516
+      },
+      "F3": {
+        "ca22_pct_podas": 0.886,
+        "ca22_pct_prob_intermediarios": 0.528,
+        "ca22_pct_prob_costos": 0.496,
+        "ca22_pct_semilla_mejorada": 0.42
+      }
+    },
+    "sin_carga_saliente": "ca22_cafe_sup_media_up_ha",
+    "carga_cruzada": ["ca22_pct_herbicida_quim", "ca22_pct_insecticida_quim"],
+    "congruencia_min": {
+      "componentes": 0.69,
+      "otra_rotacion": 0.96,
+      "sin_atipicos": 0.86,
+      "spearman": 0.73
+    },
+    "atipicos_excluidos": 21,
+    "cor_puntajes": [0.326, 0.096, 0.458]
+  },
+  "social": {
+    "variables": ["ca22_pct_prod_65_mas", "ca22_pct_prod_sin_estudios", "ca22_pct_prod_indigena", "ca22_pct_productoras_mujeres", "imm2020_im", "iter_pct_hli", "iter_pct_pob_rural", "iter_graproes", "iter_pct_sinder", "iter_pct_internet", "iter_pct_piso_tierra"],
+    "n": 99,
+    "kmo": 0.845,
+    "bartlett_p": 3.14e-153,
+    "criterios": {
+      "kaiser": 2,
+      "paralelo_componentes": 1,
+      "paralelo_factores": 2,
+      "map_velicer": 2
+    },
+    "k": 2,
+    "autovalores": [6.013, 1.427, 0.931, 0.722, 0.639, 0.44, 0.34, 0.234, 0.122, 0.08, 0.052],
+    "var_acum_pca_k": 0.676,
+    "rotacion": "promax",
+    "phi_max_promax": 0.663,
+    "var_explicada_fa": 0.626,
+    "comunalidad": {
+      "min": 0.133,
+      "media": 0.626,
+      "baja_0_3": {
+        "ca22_pct_productoras_mujeres": 0.133
+      }
+    },
+    "heywood": false,
+    "casi_heywood": {
+      "iter_graproes": 0.999
+    },
+    "avisos_paralelo": {
+      "n": 126,
+      "tipos": "An ultra-Heywood case was detected.  Examine the results carefully"
+    },
+    "ajuste": {
+      "rmsr": 0.034,
+      "tli": 0.824,
+      "rmsea": 0.164
+    },
+    "cargas_salientes": {
+      "F1": {
+        "iter_pct_hli": 1.026,
+        "ca22_pct_prod_indigena": 1.001,
+        "iter_pct_piso_tierra": 0.761,
+        "ca22_pct_prod_sin_estudios": 0.643,
+        "imm2020_im": -0.446
+      },
+      "F2": {
+        "iter_graproes": 1.097,
+        "iter_pct_internet": 0.858,
+        "iter_pct_pob_rural": -0.762,
+        "imm2020_im": 0.617
+      }
+    },
+    "sin_carga_saliente": ["ca22_pct_prod_65_mas", "ca22_pct_productoras_mujeres", "iter_pct_sinder"],
+    "carga_cruzada": "imm2020_im",
+    "congruencia_min": {
+      "componentes": 0.7,
+      "otra_rotacion": 0.93,
+      "sin_atipicos": 0.93,
+      "spearman": 0.96
+    },
+    "atipicos_excluidos": 23,
+    "cor_puntajes": -0.663
+  },
+  "clima": {
+    "variables": ["ppt_anual", "tmax_media_anual", "def_anual", "pdsi_media_anual", "vpd_media_anual", "soil_media_anual", "ppt_fmam", "cv_ppt_anual", "sd_tmax_media_anual", "tend_tmax_decada", "tend_ppt_decada", "tend_def_decada", "frec_decl_ciclon", "geo_alt_cafe_media_m"],
+    "n": 99,
+    "kmo": 0.691,
+    "bartlett_p": 3.4e-241,
+    "criterios": {
+      "kaiser": 3,
+      "paralelo_componentes": 3,
+      "paralelo_factores": 3,
+      "map_velicer": 3
+    },
+    "k": 3,
+    "autovalores": [5.084, 3.194, 2.412, 0.89, 0.693, 0.534, 0.444, 0.221, 0.184, 0.125, 0.091, 0.056, 0.046, 0.026],
+    "var_acum_pca_k": 0.764,
+    "rotacion": "varimax",
+    "phi_max_promax": 0.158,
+    "var_explicada_fa": 0.706,
+    "comunalidad": {
+      "min": 0.171,
+      "media": 0.706,
+      "baja_0_3": {
+        "frec_decl_ciclon": 0.171
+      }
+    },
+    "heywood": false,
+    "casi_heywood": {},
+    "avisos_paralelo": {
+      "n": 54,
+      "tipos": "An ultra-Heywood case was detected.  Examine the results carefully"
+    },
+    "ajuste": {
+      "rmsr": 0.037,
+      "tli": 0.601,
+      "rmsea": 0.241
+    },
+    "cargas_salientes": {
+      "F1": {
+        "ppt_fmam": 0.957,
+        "def_anual": -0.939,
+        "soil_media_anual": 0.874,
+        "tend_def_decada": -0.715,
+        "vpd_media_anual": -0.52,
+        "ppt_anual": 0.517,
+        "pdsi_media_anual": -0.477,
+        "tmax_media_anual": -0.402
+      },
+      "F2": {
+        "geo_alt_cafe_media_m": 0.863,
+        "tmax_media_anual": -0.838,
+        "tend_ppt_decada": 0.731,
+        "vpd_media_anual": -0.66,
+        "tend_tmax_decada": -0.587,
+        "pdsi_media_anual": 0.546,
+        "cv_ppt_anual": 0.523
+      },
+      "F3": {
+        "sd_tmax_media_anual": 0.766,
+        "tend_tmax_decada": 0.681,
+        "ppt_anual": -0.662,
+        "cv_ppt_anual": 0.51,
+        "frec_decl_ciclon": 0.411
+      }
+    },
+    "sin_carga_saliente": [],
+    "carga_cruzada": ["ppt_anual", "tmax_media_anual", "pdsi_media_anual", "vpd_media_anual", "cv_ppt_anual", "tend_tmax_decada"],
+    "congruencia_min": {
+      "componentes": 0.73,
+      "otra_rotacion": 1,
+      "sin_atipicos": 0.7,
+      "spearman": 0.94
+    },
+    "atipicos_excluidos": 22,
+    "cor_puntajes": [-0, -0, -0]
+  }
+}

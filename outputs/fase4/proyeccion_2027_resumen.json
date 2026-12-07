@@ -1,0 +1,113 @@
+{
+  "supuestos": {
+    "anio": 2027,
+    "centro_base": 2022,
+    "horizonte_anios": 5,
+    "superficie_y_precio": "fijos 2019-2025",
+    "simulaciones": 10000,
+    "periodos": ["2006-2025 (principal)", "2006-2018 (años de roya)", "2019-2025 (después de la roya)"]
+  },
+  "base": {
+    "produccion_t": 243116,
+    "valor_mill": 1918.504
+  },
+  "tendencia": {
+    "ppt_anual": {
+      "pendiente_anual": 1.48,
+      "p": 0.874,
+      "delta_2027": 7.408,
+      "ic95": [-82.973, 97.79]
+    },
+    "ppt_prim": {
+      "pendiente_anual": 1.52,
+      "p": 0.437,
+      "delta_2027": 7.603,
+      "ic95": [-11.238, 26.443]
+    },
+    "tmax_max_prim": {
+      "pendiente_anual": 0.104,
+      "p": 0.00572,
+      "delta_2027": 0.519,
+      "ic95": [0.187, 0.852]
+    },
+    "tmax_media_anual": {
+      "pendiente_anual": 0.0602,
+      "p": 2.07e-06,
+      "delta_2027": 0.301,
+      "ic95": [0.208, 0.393]
+    },
+    "tmin_media_anual": {
+      "pendiente_anual": 0.0411,
+      "p": 1.38e-05,
+      "delta_2027": 0.206,
+      "ic95": [0.133, 0.278]
+    },
+    "tmin_min_prim": {
+      "pendiente_anual": 0.0457,
+      "p": 0.122,
+      "delta_2027": 0.228,
+      "ic95": [-0.05, 0.507]
+    }
+  },
+  "linea1": {
+    "A": {
+      "cambio_pct": [-6.263, -12.459, -1.35],
+      "prod_2027_t": 227890,
+      "cambio_mill_mxn": -120.155,
+      "desde_2025": {
+        "cambio_pct": -2.554,
+        "prod_2027_t": 260506
+      }
+    },
+    "B": {
+      "cambio_pct": [-2.374, -6.412, 1.837],
+      "prod_2027_t": 237345,
+      "cambio_mill_mxn": -45.536,
+      "desde_2025": {
+        "cambio_pct": -0.956,
+        "prod_2027_t": 264777
+      }
+    }
+  },
+  "banda_80": {
+    "2006-2018 (años de roya) A": {
+      "prod_t": [155585, 223776, 270557],
+      "valor_mill": [1227.774, 1765.887, 2135.049]
+    },
+    "2006-2018 (años de roya) B": {
+      "prod_t": [162041, 233061, 281783],
+      "valor_mill": [1278.718, 1839.158, 2223.638]
+    },
+    "2006-2025 (principal) A": {
+      "prod_t": [172781, 235881, 264132],
+      "valor_mill": [1363.467, 1861.41, 2084.347]
+    },
+    "2006-2025 (principal) B": {
+      "prod_t": [179950, 245668, 275091],
+      "valor_mill": [1420.041, 1938.644, 2170.832]
+    },
+    "2019-2025 (después de la roya) A": {
+      "prod_t": [220331, 241388, 252196],
+      "valor_mill": [1738.699, 1904.874, 1990.162]
+    },
+    "2019-2025 (después de la roya) B": {
+      "prod_t": [229473, 251404, 262661],
+      "valor_mill": [1810.842, 1983.912, 2072.739]
+    }
+  },
+  "linea2": {
+    "2006-2018 (años de roya)": {
+      "n_malas": [35.841, 41.046, 36.817, 46.013],
+      "perdida_mill": [263.258, 302.627, 270.642, 340.067]
+    },
+    "2006-2025 (principal)": {
+      "n_malas": [24.538, 29.121, 25.376, 33.751],
+      "perdida_mill": [181.444, 214.868, 187.573, 248.422]
+    },
+    "2019-2025 (después de la roya)": {
+      "n_malas": [4.571, 5.553, 4.748, 6.591],
+      "perdida_mill": [30.796, 37.736, 32.035, 45.177]
+    }
+  },
+  "top10_riesgo": ["Xalapa", "Jalcomulco", "Texcatepec", "Zacualpan", "Apazapan", "Actopan", "Alto Lucero de Gutiérrez Barrios", "Coatepec", "Coscomatepec", "Ilamatlán"]
+}

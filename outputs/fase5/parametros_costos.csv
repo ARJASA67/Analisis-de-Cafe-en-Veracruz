@@ -1,0 +1,33 @@
+clave,valor_original,anio_precios,valor_usado,unidad,fuente,nota
+cosecha_kg,2.5,2020.0,3.2705521424803745,$/kg de cereza,"Rodríguez-Padrón et al., 2026","19,936/7,974 y 8,111/3,244"
+mantenimiento_kg,2.0906976744186045,2020.0,2.7350943033394017,$/kg de cereza adicional,"Rodríguez-Padrón et al., 2026",pendiente del costo sin cosecha entre los dos sistemas
+costo_marginal_oic_kg,5.7325570228091225,2022.0,6.576462539238905,$/kg de cereza adicional,"OIC, Mexico's Coffee Value Chain, 2024",solo contraste de cosecha + mantenimiento
+renovacion_costo_bajo,74749.0,2025.0,74749.0,$/ha,"FIRA 2025 en Robles Berlanga, 2025",Córdoba
+renovacion_costo_medio,45660.0,2019.0,61762.40765218061,$/ha,"Ayala Montejo et al., 2021","Huatusco, ciclo 2018-2019"
+renovacion_costo_alto,33950.0,2020.0,44414.098094883484,$/ha,"Rodríguez-Padrón et al., 2026","Ixhuatlán del Café, convencional"
+variedad_ganancia,0.2885338345864661,,0.2885338345864661,proporción,"López-García et al., 2016, cuadro 2",kg por planta en 5 cosechas: Colombia Brote Verde y Café contra tres Typica
+variedad_oro_azteca,-0.0357142857142857,,-0.0357142857142857,proporción,"López-García et al., 2016, cuadro 2",Oro Azteca contra tres Typica; no se usa en el escenario medio
+rend_renovado_sombra,3.244,,3.244,t/ha,"Rodríguez-Padrón et al., 2026",orgánico bajo sombra; tres productores
+partida_relativa,0.46296296296296297,,0.46296296296296297,proporción,"OIC, Mexico's Coffee Value Chain, 2024",percentil 25 entre mediana del rendimiento; es el cafetal que conviene renovar
+sombra_costo_bajo,25900.0,2026.0,25900.0,$/ha,"CONAFOR, reglas de operación 2026 (DOF 16/01/2026)",PFC.2 (550 árboles/ha) + constancia en 5 ha + cultivo PFC.3
+sombra_costo_medio,18300.0,2026.0,18300.0,$/ha,"CONAFOR, reglas de operación 2026 (DOF 16/01/2026)",PFC.2 + constancia en 10 ha
+sombra_costo_alto,6542.545454545454,2026.0,6542.545454545454,$/ha,"CONAFOR, reglas de operación 2026 (DOF 16/01/2026)","costo por árbol de PFC.2 por 208 árboles/ha (Inga a 8 x 6 m, López-García et al., 2016)"
+sombra_fraccion_bajo,0.2,,0.2,proporción,"Metaanálisis Frontiers in Climate, 2025",OR 0.80
+sombra_fraccion_medio,0.33,,0.33,proporción,"Metaanálisis Frontiers in Climate, 2025",OR 0.67
+sombra_fraccion_alto,1.0,,1.0,proporción,Cota superior,"la sombra baja de 2 a 4 °C el dosel, más que el +1 °C del escenario"
+sin_sombra_suficiente,0.34,,0.34,proporción,"OIC, Mexico's Coffee Value Chain, 2024",66% ya tiene más de 40% de sombra
+asistencia_anual,3155.7539914444,2026.0,3155.7539914444,$/productor y año,"SADER, avance y resultados PSADER, jun. 2026, y reglas de Producción para el Bienestar 2026","540 millones entre 171,116 productores"
+asistencia_efecto_bajo,0.0,,0.0,proporción,"Duflo et al. (NBER 31368), Ruanda",sin efecto
+asistencia_efecto_medio,0.041,,0.041,proporción,"Hoffmann et al., 2024 (IFPRI), experimento en Uganda",HRNS
+asistencia_efecto_alto,0.105,,0.105,proporción,"Hoffmann et al., 2024 (IFPRI), experimento en Uganda",TechnoServe
+asistencia_decaimiento,0.073,,0.073,por año,"Hoffmann et al., 2024 (IFPRI), experimento en Uganda","lineal, de Triple Line 2017"
+seguro_tarifa,0.05349304471405269,,0.05349304471405269,prima/suma asegurada,"Programa de Aseguramiento Agropecuario, 2.º trimestre de 2020","agrícola, 2.º trimestre de 2019"
+seguro_prima_perennes,873.3082756965961,2020.0,1142.4801008501377,$/ha,"Programa de Aseguramiento Agropecuario, 2.º trimestre de 2020",perennes y otros; sobre todo teca
+seguro_subsidio_max,450.0,2020.0,588.6993856464675,$/ha,Reglas PAA 2020 (DOF),"20% de la prima, región 1"
+tecnico_anio,444078.94736842107,2026.0,444078.94736842107,$/técnico y año,"SADER, avance y resultados PSADER, jun. 2026, y reglas de Producción para el Bienestar 2026","540 millones entre 1,216 técnicos"
+comercio_apoyo_grupo,1500000.0,2026.0,1500000.0,$ por grupo,Reglas de Comercio Justo 2026 (DOF),tope para café; mínimo 50 productores
+comercio_premio_bajo,0.1,,0.1,proporción,"OIC, Mexico's Coffee Value Chain, 2024",cooperativa o exportador contra intermediario
+comercio_premio_medio,0.11,,0.11,proporción,"OIC, Mexico's Coffee Value Chain, 2024",punto medio
+comercio_premio_alto,0.12,,0.12,proporción,"OIC, Mexico's Coffee Value Chain, 2024",
+ppb_apoyo,7300.0,2026.0,7300.0,$/productor y año,"Reglas de Producción para el Bienestar 2026, art. 10","café, hasta 20 ha"
+precio_encuesta_oic,13.0,2022.0,14.913765823861125,$/kg de cereza,"OIC, Mexico's Coffee Value Chain, 2024","promedio de la encuesta, ciclo 2021/22"

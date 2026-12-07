@@ -1,0 +1,45 @@
+medida,caso,horizonte,bc
+1. Renovación,central (medio),10,0.21981264143567195
+1. Renovación,central (medio),15,0.3291841458176843
+1. Renovación,tasa de 5%,10,0.3075161487765977
+1. Renovación,tasa de 5%,15,0.4739183535110142
+1. Renovación,precio de la encuesta OIC,10,0.5538745147987894
+1. Renovación,precio de la encuesta OIC,15,0.8294641648150232
+1. Renovación,parte del rendimiento medio,10,-0.17679152116021765
+1. Renovación,parte del rendimiento medio,15,-0.11760912804854597
+1. Renovación,con Oro Azteca (sin ganancia),10,0.09124764506175213
+1. Renovación,con Oro Azteca (sin ganancia),15,0.17182804172270255
+1. Renovación,evita toda la pérdida por mala cosecha,10,0.28523716648751013
+1. Renovación,evita toda la pérdida por mala cosecha,15,0.4041430859937249
+1. Renovación,mejor caso con precio OIC,10,1.1847803055611172
+1. Renovación,mejor caso con precio OIC,15,1.5674896986597402
+2. Sombra,central (medio),10,0.05852152111998889
+2. Sombra,central (medio),15,0.08066450893943367
+2. Sombra,tasa de 5%,10,0.079158503535106
+2. Sombra,tasa de 5%,15,0.11942799355325738
+2. Sombra,precio de la encuesta OIC,10,0.14746003188859708
+2. Sombra,precio de la encuesta OIC,15,0.20325498778643455
+2. Sombra,208 árboles por ha,10,0.1636891702069498
+2. Sombra,208 árboles por ha,15,0.22562480059898843
+2. Sombra,208 árboles y evita toda la pérdida,10,0.4960277885059084
+2. Sombra,208 árboles y evita toda la pérdida,15,0.6837115169666313
+3. Asistencia técnica,central (medio),10,0.2755261492030663
+3. Asistencia técnica,central (medio),15,0.2933057704443723
+3. Asistencia técnica,tasa de 5%,10,0.32603544040813087
+3. Asistencia técnica,tasa de 5%,15,0.3542595466241391
+3. Asistencia técnica,precio de la encuesta OIC,10,0.6942590344554297
+3. Asistencia técnica,precio de la encuesta OIC,15,0.7390593654282801
+3. Asistencia técnica,efecto conjunto de Uganda (7.3%),10,0.43517805123348235
+3. Asistencia técnica,efecto conjunto de Uganda (7.3%),15,0.45990889080053055
+3. Asistencia técnica,un solo año de programa,10,0.5011057246892411
+3. Asistencia técnica,un solo año de programa,15,0.5171756513215372
+5. Venta organizada,central (medio),10,0.9432657207481333
+5. Venta organizada,central (medio),15,1.1676256348351424
+5. Venta organizada,tasa de 5%,10,1.1853801477147725
+5. Venta organizada,tasa de 5%,15,1.5934036445649218
+5. Venta organizada,precio de la encuesta OIC,10,1.7826731233885615
+5. Venta organizada,precio de la encuesta OIC,15,2.2066897922986297
+5. Venta organizada,grupos de 50,10,0.47163286037406665
+5. Venta organizada,grupos de 50,15,0.5838128174175712
+5. Venta organizada,grupos de 200,10,1.8865314414962666
+5. Venta organizada,grupos de 200,15,2.3352512696702847

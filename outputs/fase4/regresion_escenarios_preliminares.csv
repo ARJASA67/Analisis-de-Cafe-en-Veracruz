@@ -1,0 +1,7 @@
+"escenario","modelo","efecto_pct","ic_inf","ic_sup"
+"+1 °C (todas las temperaturas)","final (efectos de año)",33.306,1.546,74.999
+"+1 °C (todas las temperaturas)","M6 sin efectos de año",-9.864,-26.854,11.072
+"+1 °C (solo extremos de primavera)","final (efectos de año)",-14.446,-24.975,-2.441
+"+1 °C (solo extremos de primavera)","M6 sin efectos de año",-1.339,-9.18,7.179
+"-10 % de lluvia","final (efectos de año)",2.594,-1.308,6.65
+"-10 % de lluvia","M6 sin efectos de año",0.062,-3.023,3.245

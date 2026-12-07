@@ -1,0 +1,50 @@
+medida,variable,unidad_geo,horizonte,valor
+1. Renovación,"rendimiento pleno necesario (t/ha), costo medio",Veracruz,10,10.78320828680339
+1. Renovación,"precio necesario ($/kg de cereza), escenario medio",Veracruz,10,24.291944841168586
+2. Sombra,costo máximo por ha si evita toda la pérdida de +1 °C (modelo B),Veracruz,10,3245.2843530175646
+2. Sombra,costo máximo por ha si evita 33% (modelo B),Veracruz,10,1070.9438364957966
+3. Asistencia técnica,"aumento de rendimiento necesario (%), programa de 2 años",Veracruz,10,30.517480126602702
+5. Venta organizada,"socios mínimos por grupo, sobreprecio de 11%",Veracruz,10,106.01466564552659
+1. Renovación,"rendimiento pleno necesario (t/ha), costo medio",Zona alta central,10,10.340965621099958
+1. Renovación,"precio necesario ($/kg de cereza), escenario medio",Zona alta central,10,23.986039461608534
+2. Sombra,costo máximo por ha si evita toda la pérdida de +1 °C (modelo B),Zona alta central,10,3376.5897056546532
+2. Sombra,costo máximo por ha si evita 33% (modelo B),Zona alta central,10,1114.2746028660356
+3. Asistencia técnica,"aumento de rendimiento necesario (%), programa de 2 años",Zona alta central,10,29.46128254333371
+5. Venta organizada,"socios mínimos por grupo, sobreprecio de 11%",Zona alta central,10,106.47502539060588
+1. Renovación,"rendimiento pleno necesario (t/ha), costo medio",Tierra baja tecnificada,10,11.67761624360168
+1. Renovación,"precio necesario ($/kg de cereza), escenario medio",Tierra baja tecnificada,10,22.534320035685226
+2. Sombra,costo máximo por ha si evita toda la pérdida de +1 °C (modelo B),Tierra baja tecnificada,10,3518.1166956088505
+2. Sombra,costo máximo por ha si evita 33% (modelo B),Tierra baja tecnificada,10,1160.9785095509208
+3. Asistencia técnica,"aumento de rendimiento necesario (%), programa de 2 años",Tierra baja tecnificada,10,26.342714095350683
+5. Venta organizada,"socios mínimos por grupo, sobreprecio de 11%",Tierra baja tecnificada,10,86.83685055799126
+1. Renovación,"rendimiento pleno necesario (t/ha), costo medio",Sierra indígena de bajo manejo,10,11.56363778054181
+1. Renovación,"precio necesario ($/kg de cereza), escenario medio",Sierra indígena de bajo manejo,10,26.721105420621647
+2. Sombra,costo máximo por ha si evita toda la pérdida de +1 °C (modelo B),Sierra indígena de bajo manejo,10,2727.5658152018973
+2. Sombra,costo máximo por ha si evita 33% (modelo B),Sierra indígena de bajo manejo,10,900.0967190166263
+3. Asistencia técnica,"aumento de rendimiento necesario (%), programa de 2 años",Sierra indígena de bajo manejo,10,37.90961471186041
+5. Venta organizada,"socios mínimos por grupo, sobreprecio de 11%",Sierra indígena de bajo manejo,10,121.49092512617413
+1. Renovación,"rendimiento pleno necesario (t/ha), costo medio",Veracruz,15,7.983980791869918
+1. Renovación,"precio necesario ($/kg de cereza), escenario medio",Veracruz,15,17.30758252338571
+2. Sombra,costo máximo por ha si evita toda la pérdida de +1 °C (modelo B),Veracruz,15,4473.213677550411
+2. Sombra,costo máximo por ha si evita 33% (modelo B),Veracruz,15,1476.1605135916361
+3. Asistencia técnica,"aumento de rendimiento necesario (%), programa de 2 años",Veracruz,15,28.30708165088318
+5. Venta organizada,"socios mínimos por grupo, sobreprecio de 11%",Veracruz,15,85.64388877443501
+1. Renovación,"rendimiento pleno necesario (t/ha), costo medio",Zona alta central,15,7.670773235334545
+1. Renovación,"precio necesario ($/kg de cereza), escenario medio",Zona alta central,15,17.118516208770025
+2. Sombra,costo máximo por ha si evita toda la pérdida de +1 °C (modelo B),Zona alta central,15,4654.201484922564
+2. Sombra,costo máximo por ha si evita 33% (modelo B),Zona alta central,15,1535.8864900244464
+3. Asistencia técnica,"aumento de rendimiento necesario (%), programa de 2 años",Zona alta central,15,27.32738506043639
+5. Venta organizada,"socios mínimos por grupo, sobreprecio de 11%",Zona alta central,15,86.01579013887101
+1. Renovación,"rendimiento pleno necesario (t/ha), costo medio",Tierra baja tecnificada,15,8.653705418337452
+1. Renovación,"precio necesario ($/kg de cereza), escenario medio",Tierra baja tecnificada,15,16.22127392388424
+2. Sombra,costo máximo por ha si evita toda la pérdida de +1 °C (modelo B),Tierra baja tecnificada,15,4849.2785254342825
+2. Sombra,costo máximo por ha si evita 33% (modelo B),Tierra baja tecnificada,15,1600.2619133933133
+3. Asistencia técnica,"aumento de rendimiento necesario (%), programa de 2 años",Tierra baja tecnificada,15,24.434696302232865
+5. Venta organizada,"socios mínimos por grupo, sobreprecio de 11%",Tierra baja tecnificada,15,70.15110150493271
+1. Renovación,"rendimiento pleno necesario (t/ha), costo medio",Sierra indígena de bajo manejo,15,8.514574762838723
+1. Renovación,"precio necesario ($/kg de cereza), escenario medio",Sierra indígena de bajo manejo,15,18.80893708938713
+2. Sombra,costo máximo por ha si evita toda la pérdida de +1 °C (modelo B),Sierra indígena de bajo manejo,15,3759.6042083755206
+2. Sombra,costo máximo por ha si evita 33% (modelo B),Sierra indígena de bajo manejo,15,1240.669388763922
+3. Asistencia técnica,"aumento de rendimiento necesario (%), programa de 2 años",Sierra indígena de bajo manejo,15,35.16379971578007
+5. Venta organizada,"socios mínimos por grupo, sobreprecio de 11%",Sierra indígena de bajo manejo,15,98.14637640229465
+4a. Alerta temprana,% de la pérdida por mala cosecha que debe evitar (2 técnicos),Veracruz,10,0.8359560697065215

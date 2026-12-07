@@ -1,0 +1,638 @@
+{
+  "periodo_base": [2019, 2025],
+  "produccion_estado_t": 243116,
+  "concentracion": {
+    "top5": 29.84,
+    "top10": 49.072,
+    "municipios_80pct": 28,
+    "municipios_menos_100ha": 29
+  },
+  "descomposicion_produccion": {
+    "var_ln_prod": 3.9,
+    "parte_superficie": 0.989,
+    "parte_rendimiento": 0.011,
+    "cor_superficie_rendimiento": -0.005
+  },
+  "brecha_p75": {
+    "Sierra indígena de bajo manejo": {
+      "rend_p75": 1.908,
+      "brecha_t": 10149.225,
+      "brecha_mill_mxn": 77.047,
+      "pct_de_su_produccion": 20.03
+    },
+    "Tierra baja tecnificada": {
+      "rend_p75": 2.157,
+      "brecha_t": 5622.166,
+      "brecha_mill_mxn": 46.885,
+      "pct_de_su_produccion": 12.71
+    },
+    "Veracruz": {
+      "rend_p75": null,
+      "brecha_t": 36595.538,
+      "brecha_mill_mxn": 292.679,
+      "pct_de_su_produccion": 15.053
+    },
+    "Zona alta central": {
+      "rend_p75": 2.069,
+      "brecha_t": 20824.146,
+      "brecha_mill_mxn": 168.748,
+      "pct_de_su_produccion": 14.05
+    }
+  },
+  "brecha_top10": [
+    {
+      "municipio": "Tezonapa",
+      "rend": 1.415,
+      "meta": 1.908,
+      "brecha_t": 7414,
+      "brecha_mill_mxn": 57.948
+    },
+    {
+      "municipio": "Coatepec",
+      "rend": 1.601,
+      "meta": 2.069,
+      "brecha_t": 3417,
+      "brecha_mill_mxn": 28.086
+    },
+    {
+      "municipio": "Emiliano Zapata",
+      "rend": 1.561,
+      "meta": 2.157,
+      "brecha_t": 2161,
+      "brecha_mill_mxn": 17.479
+    },
+    {
+      "municipio": "Atzalan",
+      "rend": 1.823,
+      "meta": 2.069,
+      "brecha_t": 2018,
+      "brecha_mill_mxn": 15.994
+    },
+    {
+      "municipio": "Cosautlán de Carvajal",
+      "rend": 1.567,
+      "meta": 2.069,
+      "brecha_t": 1833,
+      "brecha_mill_mxn": 14.812
+    },
+    {
+      "municipio": "Alto Lucero de Gutiérrez Barrios",
+      "rend": 1.301,
+      "meta": 2.157,
+      "brecha_t": 1484,
+      "brecha_mill_mxn": 13.454
+    },
+    {
+      "municipio": "Huatusco",
+      "rend": 1.872,
+      "meta": 2.069,
+      "brecha_t": 1284,
+      "brecha_mill_mxn": 10.337
+    },
+    {
+      "municipio": "Xico",
+      "rend": 1.603,
+      "meta": 2.069,
+      "brecha_t": 1240,
+      "brecha_mill_mxn": 10.081
+    },
+    {
+      "municipio": "Totutla",
+      "rend": 1.822,
+      "meta": 2.069,
+      "brecha_t": 1217,
+      "brecha_mill_mxn": 9.781
+    },
+    {
+      "municipio": "Ixhuatlán del Café",
+      "rend": 1.88,
+      "meta": 2.069,
+      "brecha_t": 996,
+      "brecha_mill_mxn": 7.962
+    }
+  ],
+  "rankings": {
+    "mejor rendimiento (2003-2025)": [
+      {
+        "municipio": "Catemaco",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 2267,
+        "pct_estado": 0.933,
+        "ha": 742,
+        "rend_2019_2025": 3.055,
+        "rend_2003_2025": 3.583
+      },
+      {
+        "municipio": "Ixhuatlancillo",
+        "tipologia": "Zona alta central",
+        "prod_t": 40,
+        "pct_estado": 0.016,
+        "ha": 13,
+        "rend_2019_2025": 3.057,
+        "rend_2003_2025": 3.384
+      },
+      {
+        "municipio": "Mariano Escobedo",
+        "tipologia": "Zona alta central",
+        "prod_t": 121,
+        "pct_estado": 0.05,
+        "ha": 44,
+        "rend_2019_2025": 2.721,
+        "rend_2003_2025": 3.38
+      },
+      {
+        "municipio": "Huiloapan de Cuauhtémoc",
+        "tipologia": "Zona alta central",
+        "prod_t": 208,
+        "pct_estado": 0.085,
+        "ha": 67,
+        "rend_2019_2025": 3.091,
+        "rend_2003_2025": 3.194
+      },
+      {
+        "municipio": "Atzacan",
+        "tipologia": "Zona alta central",
+        "prod_t": 2015,
+        "pct_estado": 0.829,
+        "ha": 743,
+        "rend_2019_2025": 2.713,
+        "rend_2003_2025": 3.164
+      }
+    ],
+    "mejor rendimiento (2019-2025)": [
+      {
+        "municipio": "Huiloapan de Cuauhtémoc",
+        "tipologia": "Zona alta central",
+        "prod_t": 208,
+        "pct_estado": 0.085,
+        "ha": 67,
+        "rend_2019_2025": 3.091,
+        "rend_2003_2025": 3.194
+      },
+      {
+        "municipio": "Ixhuatlancillo",
+        "tipologia": "Zona alta central",
+        "prod_t": 40,
+        "pct_estado": 0.016,
+        "ha": 13,
+        "rend_2019_2025": 3.057,
+        "rend_2003_2025": 3.384
+      },
+      {
+        "municipio": "Catemaco",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 2267,
+        "pct_estado": 0.933,
+        "ha": 742,
+        "rend_2019_2025": 3.055,
+        "rend_2003_2025": 3.583
+      },
+      {
+        "municipio": "Tenochtitlán",
+        "tipologia": "Zona alta central",
+        "prod_t": 3035,
+        "pct_estado": 1.248,
+        "ha": 1046,
+        "rend_2019_2025": 2.903,
+        "rend_2003_2025": 2.828
+      },
+      {
+        "municipio": "Yecuatla",
+        "tipologia": "Zona alta central",
+        "prod_t": 5121,
+        "pct_estado": 2.106,
+        "ha": 1818,
+        "rend_2019_2025": 2.817,
+        "rend_2003_2025": 2.532
+      }
+    ],
+    "mejor rendimiento, 100 ha o más": [
+      {
+        "municipio": "Catemaco",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 2267,
+        "pct_estado": 0.933,
+        "ha": 742,
+        "rend_2019_2025": 3.055,
+        "rend_2003_2025": 3.583
+      },
+      {
+        "municipio": "Tenochtitlán",
+        "tipologia": "Zona alta central",
+        "prod_t": 3035,
+        "pct_estado": 1.248,
+        "ha": 1046,
+        "rend_2019_2025": 2.903,
+        "rend_2003_2025": 2.828
+      },
+      {
+        "municipio": "Yecuatla",
+        "tipologia": "Zona alta central",
+        "prod_t": 5121,
+        "pct_estado": 2.106,
+        "ha": 1818,
+        "rend_2019_2025": 2.817,
+        "rend_2003_2025": 2.532
+      },
+      {
+        "municipio": "Atzacan",
+        "tipologia": "Zona alta central",
+        "prod_t": 2015,
+        "pct_estado": 0.829,
+        "ha": 743,
+        "rend_2019_2025": 2.713,
+        "rend_2003_2025": 3.164
+      },
+      {
+        "municipio": "Juchique de Ferrer",
+        "tipologia": "Zona alta central",
+        "prod_t": 11520,
+        "pct_estado": 4.739,
+        "ha": 4340,
+        "rend_2019_2025": 2.655,
+        "rend_2003_2025": 2.524
+      }
+    ],
+    "peor rendimiento (2003-2025)": [
+      {
+        "municipio": "Acayucan",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 16,
+        "pct_estado": 0.007,
+        "ha": 9,
+        "rend_2019_2025": 1.755,
+        "rend_2003_2025": 1.226
+      },
+      {
+        "municipio": "Oluta",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 7,
+        "pct_estado": 0.003,
+        "ha": 4,
+        "rend_2019_2025": 1.591,
+        "rend_2003_2025": 1.327
+      },
+      {
+        "municipio": "San Juan Evangelista",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 24,
+        "pct_estado": 0.01,
+        "ha": 15,
+        "rend_2019_2025": 1.615,
+        "rend_2003_2025": 1.33
+      },
+      {
+        "municipio": "Sayula de Alemán",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 18,
+        "pct_estado": 0.007,
+        "ha": 10,
+        "rend_2019_2025": 1.801,
+        "rend_2003_2025": 1.398
+      },
+      {
+        "municipio": "Apazapan",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 13,
+        "pct_estado": 0.005,
+        "ha": 9,
+        "rend_2019_2025": 1.463,
+        "rend_2003_2025": 1.507
+      }
+    ],
+    "peor rendimiento (2019-2025)": [
+      {
+        "municipio": "Texcatepec",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 965,
+        "pct_estado": 0.397,
+        "ha": 767,
+        "rend_2019_2025": 1.259,
+        "rend_2003_2025": 1.763
+      },
+      {
+        "municipio": "Ilamatlán",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 237,
+        "pct_estado": 0.098,
+        "ha": 188,
+        "rend_2019_2025": 1.263,
+        "rend_2003_2025": 1.655
+      },
+      {
+        "municipio": "Zacualpan",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 267,
+        "pct_estado": 0.11,
+        "ha": 210,
+        "rend_2019_2025": 1.273,
+        "rend_2003_2025": 1.763
+      },
+      {
+        "municipio": "Huayacocotla",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 32,
+        "pct_estado": 0.013,
+        "ha": 24,
+        "rend_2019_2025": 1.291,
+        "rend_2003_2025": 1.538
+      },
+      {
+        "municipio": "Alto Lucero de Gutiérrez Barrios",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 2252,
+        "pct_estado": 0.926,
+        "ha": 1732,
+        "rend_2019_2025": 1.301,
+        "rend_2003_2025": 1.813
+      }
+    ],
+    "peor rendimiento, 100 ha o más": [
+      {
+        "municipio": "Texcatepec",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 965,
+        "pct_estado": 0.397,
+        "ha": 767,
+        "rend_2019_2025": 1.259,
+        "rend_2003_2025": 1.763
+      },
+      {
+        "municipio": "Ilamatlán",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 237,
+        "pct_estado": 0.098,
+        "ha": 188,
+        "rend_2019_2025": 1.263,
+        "rend_2003_2025": 1.655
+      },
+      {
+        "municipio": "Zacualpan",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 267,
+        "pct_estado": 0.11,
+        "ha": 210,
+        "rend_2019_2025": 1.273,
+        "rend_2003_2025": 1.763
+      },
+      {
+        "municipio": "Alto Lucero de Gutiérrez Barrios",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 2252,
+        "pct_estado": 0.926,
+        "ha": 1732,
+        "rend_2019_2025": 1.301,
+        "rend_2003_2025": 1.813
+      },
+      {
+        "municipio": "Zontecomatlán de López y Fuentes",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 143,
+        "pct_estado": 0.059,
+        "ha": 110,
+        "rend_2019_2025": 1.303,
+        "rend_2003_2025": 1.716
+      }
+    ],
+    "produce más (2003-2025)": [
+      {
+        "municipio": "Tezonapa",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 21283,
+        "pct_estado": 8.754,
+        "ha": 15043,
+        "rend_2019_2025": 1.415,
+        "rend_2003_2025": 1.549
+      },
+      {
+        "municipio": "Atzalan",
+        "tipologia": "Zona alta central",
+        "prod_t": 14926,
+        "pct_estado": 6.14,
+        "ha": 8188,
+        "rend_2019_2025": 1.823,
+        "rend_2003_2025": 2.349
+      },
+      {
+        "municipio": "Coatepec",
+        "tipologia": "Zona alta central",
+        "prod_t": 11669,
+        "pct_estado": 4.8,
+        "ha": 7290,
+        "rend_2019_2025": 1.601,
+        "rend_2003_2025": 1.954
+      },
+      {
+        "municipio": "Huatusco",
+        "tipologia": "Zona alta central",
+        "prod_t": 12173,
+        "pct_estado": 5.007,
+        "ha": 6503,
+        "rend_2019_2025": 1.872,
+        "rend_2003_2025": 2.314
+      },
+      {
+        "municipio": "Ixhuatlán del Café",
+        "tipologia": "Zona alta central",
+        "prod_t": 9905,
+        "pct_estado": 4.074,
+        "ha": 5268,
+        "rend_2019_2025": 1.88,
+        "rend_2003_2025": 2.268
+      }
+    ],
+    "produce más (2019-2025)": [
+      {
+        "municipio": "Tezonapa",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 21283,
+        "pct_estado": 8.754,
+        "ha": 15043,
+        "rend_2019_2025": 1.415,
+        "rend_2003_2025": 1.549
+      },
+      {
+        "municipio": "Atzalan",
+        "tipologia": "Zona alta central",
+        "prod_t": 14926,
+        "pct_estado": 6.14,
+        "ha": 8188,
+        "rend_2019_2025": 1.823,
+        "rend_2003_2025": 2.349
+      },
+      {
+        "municipio": "Zongolica",
+        "tipologia": "Sierra indígena de bajo manejo",
+        "prod_t": 12495,
+        "pct_estado": 5.14,
+        "ha": 6142,
+        "rend_2019_2025": 2.034,
+        "rend_2003_2025": 1.967
+      },
+      {
+        "municipio": "Huatusco",
+        "tipologia": "Zona alta central",
+        "prod_t": 12173,
+        "pct_estado": 5.007,
+        "ha": 6503,
+        "rend_2019_2025": 1.872,
+        "rend_2003_2025": 2.314
+      },
+      {
+        "municipio": "Coatepec",
+        "tipologia": "Zona alta central",
+        "prod_t": 11669,
+        "pct_estado": 4.8,
+        "ha": 7290,
+        "rend_2019_2025": 1.601,
+        "rend_2003_2025": 1.954
+      }
+    ],
+    "produce menos (2019-2025)": [
+      {
+        "municipio": "Oluta",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 7,
+        "pct_estado": 0.003,
+        "ha": 4,
+        "rend_2019_2025": 1.591,
+        "rend_2003_2025": 1.327
+      },
+      {
+        "municipio": "Apazapan",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 13,
+        "pct_estado": 0.005,
+        "ha": 9,
+        "rend_2019_2025": 1.463,
+        "rend_2003_2025": 1.507
+      },
+      {
+        "municipio": "Acayucan",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 16,
+        "pct_estado": 0.007,
+        "ha": 9,
+        "rend_2019_2025": 1.755,
+        "rend_2003_2025": 1.226
+      },
+      {
+        "municipio": "Papantla",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 17,
+        "pct_estado": 0.007,
+        "ha": 12,
+        "rend_2019_2025": 1.423,
+        "rend_2003_2025": 1.741
+      },
+      {
+        "municipio": "Sayula de Alemán",
+        "tipologia": "Tierra baja tecnificada",
+        "prod_t": 18,
+        "pct_estado": 0.007,
+        "ha": 10,
+        "rend_2019_2025": 1.801,
+        "rend_2003_2025": 1.398
+      }
+    ]
+  },
+  "factores": {
+    "n": 99,
+    "r2": 0.335,
+    "r2_ajustada": 0.276,
+    "tabla": {
+      "cli_F1": {
+        "nombre": "Disponibilidad de agua",
+        "efecto_pct": 9.892,
+        "ic95": [4.641, 15.407],
+        "p": 0.000285,
+        "p_holm": 0.00228,
+        "efecto_pct_mm": 8.294,
+        "p_mm": 5.34e-05,
+        "consistente": true
+      },
+      "cli_F2": {
+        "nombre": "Altitud y frescura",
+        "efecto_pct": 5.362,
+        "ic95": [-0.073, 11.092],
+        "p": 0.0564,
+        "p_holm": 0.395,
+        "efecto_pct_mm": 3.895,
+        "p_mm": 0.118,
+        "consistente": false
+      },
+      "cli_F3": {
+        "nombre": "Variabilidad climática",
+        "efecto_pct": -2.993,
+        "ic95": [-7.258, 1.467],
+        "p": 0.189,
+        "p_holm": 0.943,
+        "efecto_pct_mm": -1.856,
+        "p_mm": 0.284,
+        "consistente": false
+      },
+      "est_F1": {
+        "nombre": "Tecnificación y asistencia técnica",
+        "efecto_pct": 0.831,
+        "ic95": [-4.349, 6.292],
+        "p": 0.759,
+        "p_holm": 1,
+        "efecto_pct_mm": 0.661,
+        "p_mm": 0.783,
+        "consistente": false
+      },
+      "est_F2": {
+        "nombre": "Insumos químicos y crédito",
+        "efecto_pct": 4.089,
+        "ic95": [-0.895, 9.324],
+        "p": 0.113,
+        "p_holm": 0.678,
+        "efecto_pct_mm": 3.028,
+        "p_mm": 0.164,
+        "consistente": false
+      },
+      "est_F3": {
+        "nombre": "Manejo del cafetal y presión de mercado",
+        "efecto_pct": 1.812,
+        "ic95": [-3.157, 7.036],
+        "p": 0.484,
+        "p_holm": 1,
+        "efecto_pct_mm": 4.623,
+        "p_mm": 0.0402,
+        "consistente": false
+      },
+      "soc_F1": {
+        "nombre": "Población indígena y rezago",
+        "efecto_pct": -1.901,
+        "ic95": [-6.871, 3.335],
+        "p": 0.471,
+        "p_holm": 1,
+        "efecto_pct_mm": -0.892,
+        "p_mm": 0.719,
+        "consistente": false
+      },
+      "soc_F2": {
+        "nombre": "Urbanización y escolaridad",
+        "efecto_pct": 2.166,
+        "ic95": [-3.853, 8.562],
+        "p": 0.491,
+        "p_holm": 1,
+        "efecto_pct_mm": 0.659,
+        "p_mm": 0.767,
+        "consistente": false
+      }
+    }
+  },
+  "mejores_10": ["Catemaco", "Tenochtitlán", "Yecuatla", "Atzacan", "Juchique de Ferrer", "Misantla", "Soteapan", "Hueyapan de Ocampo", "Vega de Alatorre", "Mecayapan"],
+  "peores_10": ["Texcatepec", "Ilamatlán", "Zacualpan", "Alto Lucero de Gutiérrez Barrios", "Zontecomatlán de López y Fuentes", "Naranjal", "Fortín", "Amatlán de los Reyes", "Córdoba", "Coetzala"],
+  "tipologias_mejores": {
+    "Zona alta central": 5,
+    "Tierra baja tecnificada": 5,
+    "Sierra indígena de bajo manejo": 0
+  },
+  "tipologias_peores": {
+    "Zona alta central": 4,
+    "Tierra baja tecnificada": 1,
+    "Sierra indígena de bajo manejo": 5
+  }
+}

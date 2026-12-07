@@ -1,0 +1,294 @@
+{
+ "precio_kg": 7.891319998235581,
+ "cosecha_kg": 3.2705521424803745,
+ "mantenimiento_kg": 2.7350943033394017,
+ "margen_kg": 1.8856735524158044,
+ "costo_marginal_oic_kg": 6.576462539238905,
+ "precio_oic_2025": 14.913765823861125,
+ "precio_siap_2022_nominal": 7.559853180718005,
+ "brecha_bruta_mill": 292.67939308282865,
+ "brecha_neta_mill": 69.00723735490365,
+ "unidades": {
+  "Zona alta central": {
+   "municipios": 49.0,
+   "ha": 78969.5757142857,
+   "prod_t": 148209.71571428567,
+   "valor": 1184577403.9692442,
+   "precio": 7992.575913530782,
+   "rend": 1.8767951375414866,
+   "up": 56787.0,
+   "t_up": 2.607790867628154,
+   "brecha_t": 20824.146013316942,
+   "brecha_mxn": 168747851.68397596,
+   "p75": 2.0693482491837
+  },
+  "Tierra baja tecnificada": {
+   "municipios": 28.0,
+   "ha": 21539.52857142856,
+   "prod_t": 44235.30285714286,
+   "valor": 343563971.4395378,
+   "precio": 7766.7371815916285,
+   "rend": 2.053680177374887,
+   "up": 13436.0,
+   "t_up": 3.2905205630927576,
+   "brecha_t": 5622.166083906527,
+   "brecha_mxn": 46884812.4554357,
+   "p75": 2.1574673006121
+  },
+  "Sierra indígena de bajo manejo": {
+   "municipios": 22.0,
+   "ha": 31379.61428571429,
+   "prod_t": 50670.67857142858,
+   "valor": 390362387.33963144,
+   "precio": 7703.910789143114,
+   "rend": 1.614764225910088,
+   "up": 21370.0,
+   "t_up": 2.3711127080687215,
+   "brecha_t": 10149.22548482301,
+   "brecha_mxn": 77046728.94341692,
+   "p75": 1.90766429011376
+  },
+  "Veracruz": {
+   "municipios": 99.0,
+   "ha": 131888.71857142856,
+   "prod_t": 243115.69714285716,
+   "valor": 1918503762.7484136,
+   "precio": 7891.319998235581,
+   "rend": 1.843339595502932,
+   "up": 91593.0,
+   "t_up": 2.6527216365567545,
+   "brecha_t": 36595.537582046476,
+   "brecha_mxn": 292679393.08282864,
+   "p75": 2.0452708490825464
+  }
+ },
+ "bc_10": {
+  "1. Renovación": {
+   "bajo": 0.12844757569014464,
+   "medio": 0.21981264143567195,
+   "alto": 0.47019619341207664
+  },
+  "2. Sombra": {
+   "bajo": 0.019030581109308525,
+   "medio": 0.05852152111998889,
+   "alto": 0.72646884883649
+  },
+  "3. Asistencia técnica": {
+   "bajo": 0.0,
+   "medio": 0.2755261492030663,
+   "alto": 0.8771818628296391
+  },
+  "4a. Alerta temprana": {
+   "bajo": 0.29905877720077717,
+   "medio": 1.1962351088031087,
+   "alto": 11.962351088031085
+  },
+  "4b. Seguro": {
+   "bajo": 0.10509708134028088,
+   "medio": 1.0126291024597576,
+   "alto": 1.5051895018010528
+  },
+  "5. Venta organizada": {
+   "bajo": 0.428757145794606,
+   "medio": 0.9432657207481333,
+   "alto": 2.058034299814109
+  }
+ },
+ "asistencia_prioritaria": {
+  "municipios": 11,
+  "productores": 15950.0,
+  "ha": 36930.23428571429,
+  "prod_t": 54696.680000000044,
+  "brecha_pct": 34.867457030430415,
+  "brecha_mill": 151.82205977905386,
+  "t_up": 3.429258934169282,
+  "bc": {
+   "bajo": {
+    "5": 0.0,
+    "10": 0.0
+   },
+   "medio": {
+    "5": 0.24123832284050103,
+    "10": 0.3420390253282665
+   },
+   "alto": {
+    "5": 0.861095785509238,
+    "10": 0.9903923202205094
+   }
+  },
+  "bc_mitad_brecha": {
+   "5": 0.7018439154811874,
+   "10": 0.8791065661579472
+  },
+  "bc_toda_brecha": {
+   "5": 0.9934828791858134,
+   "10": 1.158869378665992
+  },
+  "costo_mill": {
+   "bajo": 137.69128438124906,
+   "medio": 96.09270903948199,
+   "alto": 50.33427616353818
+  },
+  "lista": [
+   "Tezonapa",
+   "Coatepec",
+   "Emiliano Zapata",
+   "Alto Lucero de Gutiérrez Barrios",
+   "Xico",
+   "Tlachichilco",
+   "Xalapa",
+   "Ixhuatlán de Madero",
+   "Texcatepec",
+   "Actopan",
+   "Cuichapa"
+  ]
+ },
+ "asistencia_firme": {
+  "municipios": 6,
+  "productores": 12181.0,
+  "ha": 22457.791428571425,
+  "prod_t": 32292.595714285722,
+  "brecha_pct": 37.9597145467606,
+  "brecha_mill": 98.82181489244675,
+  "t_up": 2.4558821004677642,
+  "bc": {
+   "bajo": {
+    "5": 0.0,
+    "10": 0.0
+   },
+   "medio": {
+    "5": 0.18282595352789707,
+    "10": 0.2638467956596608
+   },
+   "alto": {
+    "5": 0.7314864212130383,
+    "10": 0.8630858150482484
+   }
+  },
+  "bc_mitad_brecha": {
+   "5": 0.611366203469076,
+   "10": 0.7856353166802367
+  },
+  "bc_toda_brecha": {
+   "5": 0.9029591061094072,
+   "10": 1.079847096216104
+  },
+  "costo_mill": {
+   "bajo": 105.15470439172381,
+   "medio": 73.38591152413353,
+   "alto": 38.44023936978424
+  },
+  "lista": [
+   "Tezonapa",
+   "Emiliano Zapata",
+   "Alto Lucero de Gutiérrez Barrios",
+   "Xalapa",
+   "Actopan",
+   "Cuichapa"
+  ]
+ },
+ "sombra": {
+  "municipios": 69,
+  "ha": 113642.09714285712,
+  "costo_arbol": 31.454545454545453
+ },
+ "seguro": {
+  "tarifa": 0.05349304471405269,
+  "prima_ha": 778.1302955733738,
+  "pago_ha": {
+   "bajo": 81.77922296721168,
+   "medio": 787.9573828032114,
+   "alto": 1171.2335519303927
+  },
+  "prima_justa_pct": {
+   "bajo": 0.5621962871452079,
+   "medio": 5.416861385663085,
+   "alto": 8.051716932296642
+  },
+  "prima_perennes_2020": 1142.4801008501377,
+  "subsidio_max": 588.6993856464675
+ },
+ "focalizacion": {
+  "up_cafe": 91593,
+  "apoyo_si_todos_mill": 668.6289,
+  "apoyo_por_ha": 5071.86161405729,
+  "apoyo_pct_valor": 34.87121499416796,
+  "asistencia_prioritaria_pct": 7.185802845156856,
+  "venta_pct": 10.273972602739727,
+  "diez_pct_mill": 66.86289,
+  "diez_pct_productores": 8915.052,
+  "diez_pct_bc10": {
+   "Zona alta central": 1.8783747575198577,
+   "Tierra baja tecnificada": 2.303169664892859,
+   "Sierra indígena de bajo manejo": 1.646213491191136,
+   "Veracruz": 1.8865314414962666
+  },
+  "apoyo_entre_ingreso_tipologia": {
+   "Zona alta central": 35.02380531274217,
+   "Tierra baja tecnificada": 28.564040597853722,
+   "Sierra indígena de bajo manejo": 39.9631227442701,
+   "Veracruz": 34.872374965331296
+  },
+  "venta_firme": {
+   "municipios": 50,
+   "productores": 73154.0,
+   "por_tipologia": {
+    "Zona alta central": 29,
+    "Tierra baja tecnificada": 11,
+    "Sierra indígena de bajo manejo": 10
+   }
+  },
+  "seguro_pago_mayor_prima": {
+   "municipios": 34,
+   "pct_prod": 48.450318668969054,
+   "por_tipologia": {
+    "Zona alta central": 27,
+    "Tierra baja tecnificada": 6,
+    "Sierra indígena de bajo manejo": 1
+   }
+  }
+ },
+ "venta_grupos_200": {
+  "Zona alta central": {
+   "5": 1.158831542776433,
+   "10": 1.8783747575198577
+  },
+  "Tierra baja tecnificada": {
+   "5": 1.4209015774720644,
+   "10": 2.303169664892859
+  },
+  "Sierra indígena de bajo manejo": {
+   "5": 1.0156035754309451,
+   "10": 1.646213491191136
+  },
+  "Veracruz": {
+   "5": 1.1638636710237282,
+   "10": 1.8865314414962666
+  }
+ },
+ "venta_por_productor": {
+  "ingreso_bruto": 20933.475300312537,
+  "sobreprecio_11": 2302.682283034379,
+  "diez_pct_apoyo_mill_anio": 20.528532292730205
+ },
+ "precios": {
+  "parte_por_periodo": {
+   "2003-2012": 41.817538564822755,
+   "2013-2019": 41.90004775041809,
+   "2020-2025": 31.380151669713086
+  },
+  "parte_2003_2007": 40.36895595704478,
+  "parte_2021_2025": 30.68801475548678,
+  "parte_2003": 38.68658343884946,
+  "parte_2025": 21.6368673107804,
+  "transmision": 0.30010280022193525,
+  "ic": [
+   0.08900529742176938,
+   0.5112003030221011
+  ],
+  "p": 0.0053305941901132595,
+  "n": 22,
+  "contrafactual_mxn_t": 2176.032221624254,
+  "contrafactual_mill": 529.0275905655008
+ }
+}

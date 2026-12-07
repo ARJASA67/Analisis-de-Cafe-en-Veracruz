@@ -1,0 +1,7 @@
+"modelo","tipologia","n","mardia_asimetria_p","mardia_curtosis_p","henze_zirkler_p"
+"A factores","1",49,"<0.001","0.245","<0.001"
+"A factores","2",28,"0.132","0.154","<0.001"
+"A factores","3",22,"0.309","0.355","<0.001"
+"B originales","1",49,"<0.001","<0.001","<0.001"
+"B originales","2",28,"0.016","0.767","0.004"
+"B originales","3",22,"0.658","0.251","0.134"

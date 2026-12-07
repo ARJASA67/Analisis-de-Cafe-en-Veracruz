@@ -268,13 +268,16 @@ Con el rendimiento medio de cada municipio (99 casos, correlaciones simples, no 
 - En el método DP2 de CONAPO un valor más alto del índice indica **menor** marginación, así que el signo es coherente con el de población rural. Se confirma con el grado de marginación en la Fase 3.
 - **96 pares de predictores con |Spearman| > 0.9** entre 128 revisados (población total con PEA, unidades que piden crédito con las que lo obtienen, etc.; [tab_08b](../../outputs/fase2/eda/tab_08b_pares_muy_correlacionados.csv)). Se diagnostican en la Fase 3 (VIF, KMO y Bartlett) y se reducen con PCA o análisis de factores (etapa 1 del PRD) antes de cualquier regresión.
 
-### 7.8 Precios: el productor gana una fracción cada vez menor
+### 7.8 Precios: desde 2020 el productor recibe una parte menor del precio internacional
 
 ![Precios](../../outputs/fase2/eda/fig_09_precios.png)
 
 - El precio medio rural sigue al arábica internacional: r = 0.65 en niveles y 0.35 en cambios anuales.
 - En índice 2003 = 100, en 2025 el arábica está en 402, el robusta en 439 y el precio rural de Veracruz en **225**.
-- La razón precio rural (cereza) entre arábica (verde) bajó de 0.091 a 0.051. No son el mismo producto (se necesitan varios kilos de cereza para un kilo de café verde), así que lo que importa es la tendencia, no el nivel.
+- La razón precio rural (cereza) entre arábica (verde) fue de 0.091 en 2003 y de 0.051 en 2025. No son el mismo producto (se necesitan varios kilos de cereza para un kilo de café verde), así que lo que importa es la tendencia, no el nivel.
+- **La razón no bajó de forma continua:** subió y bajó sin tendencia hasta 2019 y cayó después. En equivalente de café verde, el productor recibió 41.8% del precio internacional en 2003-2012, 41.9% en 2013-2019 y 31.4% en 2020-2025 ([Fase 5](FASE_5_Resultados_Interpretacion.md), P6).
+
+> Corregido el 6 de diciembre de 2026 (H7, Fase 5). El título decía "el productor gana una fracción cada vez menor", que solo comparaba 2003 con 2025.
 
 Tabla: [tab_09](../../outputs/fase2/eda/tab_09_precios_reales.csv).
 
