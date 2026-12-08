@@ -1,25 +1,33 @@
 # Fase 6. Construcción del reporte
 
-**Proyecto:** Café de Veracruz: productividad, clima y mercado ([PRD](../referencias/PRD_01_cafe_veracruz.md))
-**Fecha de trabajo:** 6 de diciembre de 2026 (sesiones 12 a 17)
-**Estado:** en revisión; I1 a I7 decididas (sesión 17), falta la aprobación de Arturo para pasar a la Fase 7
+**Proyecto:** Se enfría la taza: la caída de la producción de café en Veracruz ([PRD](../referencias/PRD_01_cafe_veracruz.md))
+**Fecha de trabajo:** 6 y 7 de diciembre de 2026 (sesiones 12 a 21)
+**Estado:** aprobada por Arturo el 7 de diciembre de 2026 (sesión 21)
 **Entrega:** 9 de diciembre de 2026
 
 ---
 
 ## 1. Resumen de la fase
 
-Quedaron dos documentos de Word editables:
+Quedaron tres documentos públicos en Word y PDF:
 
 | Documento | Extensión | Para quién |
 |---|---|---|
 | [Reporte técnico](../../outputs/fase6/reporte/Reporte_Cafe_Veracruz.docx) | 47 páginas, 19 figuras, 71 referencias | El profesor y quien quiera revisar el método |
 | [Resumen ejecutivo](../../outputs/fase6/resumen/Resumen_Ejecutivo_Cafe_Veracruz.docx) | 2 páginas, 1 figura, 2 tablas | SADER y SEDARPA |
+| [Documento completo](../../outputs/fase6/completo/Proyecto_Completo_Cafe_Veracruz.docx) | 79 páginas, 22 figuras, 54 tablas, 71 referencias | Quien quiera ver todo, también las decisiones y los errores |
 
 1. **Las cifras cuadran.** Un script compara 264 frases con números (233 del reporte y 31 del resumen) contra los CSV, los JSON y los datos. Las 264 cuadran.
 2. **El cotejo encontró errores de redacción, ya corregidos.** El más importante es el del calor: el reporte decía que el signo era negativo en todas las versiones, y no es así (sección 5).
 3. **Hay texto escrito en tu nombre que debes revisar.** Son las hipótesis y la reflexión personal de las Conclusiones (sección 6).
-4. **El proyecto se volvió a correr completo desde los datos crudos** (regla 10 del PRD) y da lo mismo: los 33 pasos terminaron en 10 minutos y las cifras, las figuras y el texto de los dos documentos coinciden (sección 5).
+4. **El proyecto se volvió a correr completo desde los datos crudos** (regla 10 del PRD) y da lo mismo: los 33 pasos terminaron en 10 minutos y las cifras, las figuras y el texto de los dos documentos coinciden (sección 5). Esa corrida es de la sesión 17, anterior al documento completo.
+
+**Cambios de las sesiones 19 a 21:**
+
+- **Título.** Antes era "Café de Veracruz: productividad, clima y mercado". Los documentos de las Fases 1 a 5 y el PRD lo conservan porque son el registro del trabajo.
+- **Objetivo general.** "Cuánto cuesta el clima" ahora dice "cuánto dinero se pierde por el clima".
+- **Documento completo.** Reutiliza las secciones del reporte sin reescribirlas. El dato nuevo es un conteo del café en todo el país: 486 municipios cumplen la regla de municipio cafetalero, 99 de ellos en Veracruz.
+- **Documentos derivados.** Hay otros tres que no se publican. Sus scripts tampoco están en el repositorio y `00_ejecutar_todo.py` se salta sus pasos si no los encuentra.
 
 ---
 
@@ -31,9 +39,11 @@ Quedaron dos documentos de Word editables:
 | Texto y tablas del reporte | `02_contenido_reporte.py`, con `sec_*.py` y `comun_reporte.py` | `outputs/fase6/reporte/spec.json` |
 | Texto y tablas del resumen | `04_resumen_ejecutivo.py` | `outputs/fase6/resumen/spec.json` |
 | Cotejo de cifras | `03_cotejo_cifras.py` | `outputs/fase6/cotejo/` |
-| Conversión a Word y vista previa | `generar_docx.py` | Los dos `.docx`, su PDF y las páginas como imagen |
+| Café por estado | `08_cafe_por_estado.py` | Dos CSV en `outputs/fase6/completo/` |
+| Texto y tablas del documento completo | `06_completo.py`, con `sec_complementos.py` y `sec_proceso.py` | `outputs/fase6/completo/spec.json` y 3 figuras `rep_com_*` |
+| Conversión a Word y vista previa | `generar_docx.py` | Los tres `.docx`, su PDF y las páginas como imagen |
 
-**Todo el proyecto, con un solo comando** (regla 9 del PRD). Verifica las huellas de los datos crudos, corre las Fases 2 a 6 en orden y termina con los dos Word:
+**Todo el proyecto, con un solo comando** (regla 9 del PRD). Verifica las huellas de los datos crudos, corre las Fases 2 a 6 en orden y termina con los Word:
 
 ```powershell
 python scripts/00_ejecutar_todo.py
@@ -65,6 +75,18 @@ python scripts/06_reporte/generar_docx.py outputs/fase6/reporte/spec.json -o out
 
 ```powershell
 python scripts/06_reporte/generar_docx.py outputs/fase6/resumen/spec.json -o outputs/fase6/resumen/Resumen_Ejecutivo_Cafe_Veracruz.docx --preview outputs/fase6/resumen/preview
+```
+
+```powershell
+python -X utf8 scripts/06_reporte/08_cafe_por_estado.py
+```
+
+```powershell
+python -X utf8 scripts/06_reporte/06_completo.py
+```
+
+```powershell
+python scripts/06_reporte/generar_docx.py outputs/fase6/completo/spec.json -o outputs/fase6/completo/Proyecto_Completo_Cafe_Veracruz.docx --preview outputs/fase6/completo/preview
 ```
 
 - `generar_docx.py` necesita Word instalado y la carpeta `.herramientas/` (pandoc, docx y PyMuPDF), que no se sube a git.
@@ -99,11 +121,11 @@ La portada y el índice van antes de la página 1. La portada no lleva grupo, co
 | # | Entregable | Estado |
 |---|---|---|
 | 1 | Base municipal limpia con diccionario | Hecho: `data/processed/panel_completo_municipio_anio.csv` y sus diccionarios. No se sube a git (D6) |
-| 2 | Repositorio con scripts reproducibles | Parcial: corre con un solo comando, pero de la Fase 4 en adelante falta subirlo (I7) |
-| 3 | Reporte técnico con las seis etapas | Hecho, en revisión |
+| 2 | Repositorio con scripts reproducibles | Hecho: corre con un solo comando y está en GitHub |
+| 3 | Reporte técnico con las seis etapas | Hecho |
 | 4 | Plan de acción con presupuesto | Hecho, dentro del reporte |
 | 5 | Mapas de tipologías, rendimiento y riesgo | Hecho, dentro del reporte |
-| 6 | Resumen ejecutivo de dos páginas | Hecho, en revisión |
+| 6 | Resumen ejecutivo de dos páginas | Hecho |
 
 ---
 
@@ -141,6 +163,7 @@ La portada y el índice van antes de la página 1. La portada no lleva grupo, co
 
 **Lo que no se verificó:**
 
+- El documento completo no tiene un cotejo por frases propio. Sus secciones del reporte sí pasan por él; de los párrafos nuevos se comprobó que cada número aparece en las fases, el reporte o un CSV.
 - La corrida completa usó la misma computadora, las mismas versiones y los mismos scripts. Comprueba que el resultado se reproduce, no que el método esté libre de errores. Tampoco se volvieron a descargar los datos.
 - Varias cifras de contexto de [COSTOS_FASE_5.md](../referencias/COSTOS_FASE_5.md) siguen marcadas "buscador": no se leyeron en su fuente original.
 - El documento solo se abrió con el Word de esta computadora. En otra versión el resumen podría pasarse de dos páginas. Para entregarlo conviene el PDF.
@@ -190,22 +213,16 @@ Los dos párrafos finales, sobre qué mejorarías y qué decidirías, también e
 
 ---
 
-## 8. Qué sigue (cuando la apruebes)
+## 8. Qué sigue
 
-1. Aplicar las correcciones que salgan de tu lectura.
-2. Generar los PDF finales de los dos documentos.
-3. Fase 7, Construcción de la presentación.
+Fase 7, Construcción de la presentación.
 
 ---
 
 ## 9. Aprobación
 
-- [ ] Leí el reporte técnico
-- [ ] Leí el resumen ejecutivo
 - [x] Revisé las hipótesis y la reflexión personal (sección 6)
 - [x] Decidí I1 a I7 (sección 7)
-- [ ] Apruebo pasar a la Fase 7
+- [x] Apruebo pasar a la Fase 7
 
-Comentarios o correcciones:
-
->
+**Respuesta de Arturo (sesión 21, 2026-12-07):** "Apruebo todo". Pidió el título nuevo, aclarar el objetivo y subir el documento completo a GitHub.

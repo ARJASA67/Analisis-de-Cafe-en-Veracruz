@@ -18,6 +18,10 @@ F2, F3, F4, F5 = (RAIZ / "outputs" / x for x in ("fase2/eda", "fase3", "fase4", 
 FIGURAS = RAIZ / "outputs" / "fase6" / "figuras"
 TIPOS = ["Zona alta central", "Tierra baja tecnificada", "Sierra indígena de bajo manejo"]
 
+PORTADA = {"titulo": "Se enfría la taza: la caída de la producción de café en Veracruz", "carrera": "Licenciatura en Ciencia de Datos",
+           "materia": "Análisis Multivariado y Modelos Lineales", "profesor": "Act. Mahil Herrera Maldonado",
+           "autores": ["Arturo Jaramillo Salmerón"], "fecha": "9 de diciembre de 2026"}
+
 
 def lee(ruta):
     return pd.read_csv(ruta, encoding="utf-8")

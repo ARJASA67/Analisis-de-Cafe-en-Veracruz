@@ -14,7 +14,7 @@ Uso (desde la raíz):
 """
 import json
 
-from comun_reporte import (F4, RAIZ, TIPOS, cod, ec, fig, ic, lee, lista, n, numera, p, pval, sec, sg, tabla)
+from comun_reporte import (F4, PORTADA, RAIZ, TIPOS, cod, ec, fig, ic, lee, lista, n, numera, p, pval, sec, sg, tabla)
 from sec_conclusiones import conclusiones
 from sec_plan import limitaciones, plan
 from sec_resultados import resultados
@@ -56,7 +56,7 @@ def objetivo():
         "Objetivo",
         p("""Diagnosticar la producción de café de los municipios de Veracruz de 2003 a 2025 mediante métodos multivariados y
         modelos lineales aplicados a datos públicos, con el fin de identificar dónde y por qué se produce bien o mal, cuánto
-        cuesta el clima y qué medidas de producción y venta conviene financiar."""),
+        dinero se pierde por el clima y qué medidas de producción y venta conviene financiar."""),
         p("Los objetivos específicos son:"),
         lista(
             "Construir una base municipal y anual con la producción, el clima, la estructura productiva, el contexto social y los precios, verificada contra sus fuentes.",
@@ -387,9 +387,7 @@ def main():
     referencias = numera(secciones)
     spec = {
         "config": {"estilo_referencias": "IEEE", "secciones_en_pagina_nueva": True, "numerar_secciones": True},
-        "portada": {"titulo": "Café de Veracruz: productividad, clima y mercado", "subtitulo": "Reporte técnico del proyecto",
-                    "carrera": "Licenciatura en Ciencia de Datos", "materia": "Análisis Multivariado y Modelos Lineales",
-                    "profesor": "Act. Mahil Herrera Maldonado", "autores": ["Arturo Jaramillo Salmerón"], "fecha": "9 de diciembre de 2026"},
+        "portada": {**PORTADA, "subtitulo": "Reporte técnico del proyecto"},
         "secciones": secciones, "referencias": referencias}
     SALIDA.mkdir(parents=True, exist_ok=True)
     (SALIDA / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")

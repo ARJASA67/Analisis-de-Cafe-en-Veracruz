@@ -30,3 +30,15 @@ outputs/fase1/era5land_horaria_trabajos.json
 # Fase 6: intermedios que se regeneran (los spec llevan rutas locales); sí se suben los Word y los PDF
 outputs/fase6/*/spec.json
 outputs/fase6/*/preview/*.jpg
+
+# Apuntes y libros de la materia: tienen derechos de autor
+docs/notas_clase/
+
+# Documentos derivados que no se publican, con sus scripts y figuras
+outputs/fase6/titulo/
+outputs/fase6/materia/
+outputs/fase6/panfleto/
+outputs/fase6/figuras/rep_mat_*.png
+scripts/06_reporte/05_titulo_objetivo.py
+scripts/06_reporte/07_materia.*
+scripts/06_reporte/09_panfleto.py

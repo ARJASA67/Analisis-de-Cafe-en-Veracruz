@@ -1,12 +1,13 @@
-# Café de Veracruz: productividad, clima y mercado
+# Se enfría la taza: la caída de la producción de café en Veracruz
 
 Proyecto principal de **Análisis Multivariado y Modelos Lineales** (7.º semestre, Ciencia de Datos).
 Autor: Arturo Jaramillo Salmerón.
 
-Diagnóstico del café de Veracruz con datos públicos: dónde se produce bien o mal y por qué, cuánto cuesta el clima y qué medidas conviene financiar. Cubre 99 municipios cafetaleros de 2003 a 2025.
+Diagnóstico del café de Veracruz con datos públicos: dónde se produce bien o mal y por qué, cuánto dinero se pierde por el clima y qué medidas conviene financiar. Cubre 99 municipios cafetaleros de 2003 a 2025.
 
 ## Documentos finales
 
+- [Documento completo (PDF, 79 páginas)](outputs/fase6/completo/preview/Proyecto_Completo_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/completo/Proyecto_Completo_Cafe_Veracruz.docx): el reporte técnico más los análisis complementarios, las decisiones y lo que se descartó, los errores, cómo escalarlo y los anexos con los 99 municipios
 - [Reporte técnico (PDF)](outputs/fase6/reporte/preview/Reporte_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/reporte/Reporte_Cafe_Veracruz.docx)
 - [Resumen ejecutivo de dos páginas (PDF)](outputs/fase6/resumen/preview/Resumen_Ejecutivo_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/resumen/Resumen_Ejecutivo_Cafe_Veracruz.docx)
 - [PRD del proyecto](docs/referencias/PRD_01_cafe_veracruz.md)
@@ -31,7 +32,7 @@ Cada fase tiene un documento de avance en `docs/fases/` que se revisa y se aprue
 | 3 | Verificación de supuestos y calidad de los datos | [FASE_3_Supuestos_Calidad.md](docs/fases/FASE_3_Supuestos_Calidad.md) | Aprobada |
 | 4 | Construcción de los algoritmos y modelos | [FASE_4_Algoritmos_Modelos.md](docs/fases/FASE_4_Algoritmos_Modelos.md) | Aprobada |
 | 5 | Resultados e interpretación | [FASE_5_Resultados_Interpretacion.md](docs/fases/FASE_5_Resultados_Interpretacion.md) | Aprobada |
-| 6 | Construcción del reporte | [FASE_6_Reporte.md](docs/fases/FASE_6_Reporte.md) | En revisión |
+| 6 | Construcción del reporte | [FASE_6_Reporte.md](docs/fases/FASE_6_Reporte.md) | Aprobada |
 | 7 | Construcción de la presentación | | Pendiente |
 
 ## Estructura
@@ -45,7 +46,7 @@ scripts/02_limpieza/      Panel municipal, clima, uniones y análisis explorator
 scripts/03_supuestos/     Imputación, supuestos y calidad (Python y R).
 scripts/04_modelos/       Factores, clustering, discriminante, regresión, logística y escenarios (R y Python).
 scripts/05_resultados/    Beneficio y costo, respuestas a las preguntas e insumos para dashboards.
-scripts/06_reporte/       Figuras, texto y cotejo de cifras del reporte y del resumen.
+scripts/06_reporte/       Figuras y texto de los documentos, y cotejo de cifras del reporte y del resumen.
 outputs/                  Tablas, figuras y documentos, en una carpeta por fase, más dashboards.
 docs/                     Documentos por fase, PRD, costos y guía de los dashboards.
 ```
@@ -65,7 +66,7 @@ Con los datos crudos ya en `data/raw/`, todo corre con un comando y tarda unos 1
 python scripts/00_ejecutar_todo.py
 ```
 
-Primero verifica cada archivo crudo contra su huella SHA-256 y al final genera los dos documentos.
+Primero verifica cada archivo crudo contra su huella SHA-256 y al final genera los tres documentos.
 
 - **Sin los datos crudos** hay que agregar `--descargar`. INEGI y Banxico piden un token gratuito, que va en un archivo `.env` en la raíz como `INEGI_TOKEN` y `BANXICO_TOKEN`, y ERA5-Land una cuenta de Copernicus; esa descarga tarda horas. Algunos archivos se bajaron o capturaron a mano, como indica [FASE_1_Recoleccion.md](docs/fases/FASE_1_Recoleccion.md).
-- **Los dos Word** necesitan además Microsoft Word y la carpeta `.herramientas/`, que no está en el repositorio. Sin ella corren todos los pasos menos los dos últimos.
+- **Los tres Word** necesitan además Microsoft Word y la carpeta `.herramientas/`, que no está en el repositorio. Sin ella corren todos los pasos menos los tres últimos.

@@ -6,6 +6,8 @@ solo esas piezas: el PDF lo hace Word y las páginas se leen con PyMuPDF.
 
 El generador siempre pone portada. Con "sin_portada": true en la config del spec se
 quita esa sección en una copia temporal de build_docx.js, sin tocar la de la skill.
+Con "solo_portada": true pasa lo contrario: queda una página con el marco y, debajo del
+título, el texto de la primera sección.
 
 Uso (desde la raíz del proyecto):
     python scripts/06_reporte/generar_docx.py spec.json -o salida.docx [--preview carpeta]
@@ -80,18 +82,44 @@ def sin_portada(js, spec):
     return str(copia)
 
 
+# Portada compacta con el texto de la primera sección entre el título y el autor
+CAMBIOS_PORTADA = [
+    ("spacing: { before: 500, after: 700 }", "spacing: { before: 300, after: 600 }"),
+    ("before: 900, after: 900, color: ACC", "before: 600, after: 600, color: ACC"),
+    ("spacing: { after: 1100 }, children: [] }));", """spacing: { after: 440 }, children: [] }));
+  const s0 = spec.secciones[0];
+  out.push(c(s0.titulo, 14, { bold: true, after: 140, color: ACC }));
+  s0.bloques.forEach(b => out.push(new Paragraph({ alignment: AlignmentType.JUSTIFIED, indent: { left: 500, right: 500 },
+    spacing: { after: 800, line: LINE }, children: runs(b.texto, { size: 24 }) })));"""),
+    ("autores.length - 1 ? 700 : 60", "autores.length - 1 ? 360 : 60"),
+    ("const doc = new Document(", "sections.splice(1); const doc = new Document("),
+]
+
+
+def solo_portada(js, spec):
+    """Copia build_docx.js con la portada como única página."""
+    fuente = Path(js).read_text(encoding="utf-8")
+    for viejo, nuevo in CAMBIOS_PORTADA:
+        if fuente.count(viejo) != 1:
+            sys.exit(f"ERROR: cambió build_docx.js y no se encuentra: {viejo}")
+        fuente = fuente.replace(viejo, nuevo)
+    copia = Path(spec).with_name("build_solo_portada.js")
+    copia.write_text(fuente, encoding="utf-8")
+    return str(copia)
+
+
 def localiza(paginas, entradas, con_indice):
     """Sin portada el cuerpo empieza en la página 1; el original supone que empieza en la 2."""
-    if not SIN_PORTADA:
+    if not (SIN_PORTADA or SOLO_PORTADA):
         return _localiza(paginas, entradas, con_indice)
     pag, cuerpo = _localiza(["", *paginas], entradas, con_indice)
     return [x and x - 1 for x in pag], cuerpo - 1
 
 
 def run_adaptado(args, *a, **k):
-    """Intercepta pdftoppm (la vista previa) y node cuando no hay portada; lo demás pasa igual."""
-    if SIN_PORTADA and isinstance(args, list) and args and args[0] == "node":
-        args = ["node", sin_portada(args[1], args[2]), *args[2:]]
+    """Intercepta pdftoppm (la vista previa) y node cuando cambia la portada; lo demás pasa igual."""
+    if (SIN_PORTADA or SOLO_PORTADA) and isinstance(args, list) and args and args[0] == "node":
+        args = ["node", (sin_portada if SIN_PORTADA else solo_portada)(args[1], args[2]), *args[2:]]
     if isinstance(args, list) and args and args[0] == "pdftoppm":
         pdf, prefijo = args[-2], Path(args[-1])
         with pymupdf.open(pdf) as d:
@@ -105,9 +133,10 @@ gp.to_pdf = word_a_pdf
 gp.pdf_pages_text = texto_por_pagina
 gp.subprocess.run = run_adaptado
 _localiza, gp.locate_pages = gp.locate_pages, localiza
-SIN_PORTADA = False
+SIN_PORTADA = SOLO_PORTADA = False
 
 if __name__ == "__main__":
     ruta = next((x for x in sys.argv[1:] if x.endswith(".json")), None)
-    SIN_PORTADA = bool(ruta and json.loads(Path(ruta).read_text(encoding="utf-8")).get("config", {}).get("sin_portada"))
+    config = json.loads(Path(ruta).read_text(encoding="utf-8")).get("config", {}) if ruta else {}
+    SIN_PORTADA, SOLO_PORTADA = bool(config.get("sin_portada")), bool(config.get("solo_portada"))
     gp.main()
