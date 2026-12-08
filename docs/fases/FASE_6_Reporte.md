@@ -19,8 +19,7 @@ Quedaron tres documentos públicos en Word y PDF:
 
 1. **Las cifras cuadran.** Un script compara 264 frases con números (233 del reporte y 31 del resumen) contra los CSV, los JSON y los datos. Las 264 cuadran.
 2. **El cotejo encontró errores de redacción, ya corregidos.** El más importante es el del calor: el reporte decía que el signo era negativo en todas las versiones, y no es así (sección 5).
-3. **Hay texto escrito en tu nombre que debes revisar.** Son las hipótesis y la reflexión personal de las Conclusiones (sección 6).
-4. **El proyecto se volvió a correr completo desde los datos crudos** (regla 10 del PRD) y da lo mismo: los 33 pasos terminaron en 10 minutos y las cifras, las figuras y el texto de los dos documentos coinciden (sección 5). Esa corrida es de la sesión 17, anterior al documento completo.
+3. **El proyecto se volvió a correr completo desde los datos crudos** (regla 10 del PRD) y da lo mismo: los 33 pasos terminaron en 10 minutos y las cifras, las figuras y el texto de los dos documentos coinciden (sección 5). Esa corrida es de la sesión 17, anterior al documento completo.
 
 **Cambios de las sesiones 19 a 21:**
 
@@ -170,34 +169,7 @@ La portada y el índice van antes de la página 1. La portada no lleva grupo, co
 
 ---
 
-## 6. Lo que se escribió en tu nombre
-
-### Hipótesis
-
-Las redacté yo cuando ya se conocían los resultados, a partir de las preguntas y los umbrales del PRD. La limitación 12 del reporte lo dice.
-
-| | Hipótesis alternativa | ¿Se cumplió? |
-|---|---|---|
-| H1 | Todos los grupos de municipios son estables (Jaccard medio de 0.75 o más) | Sí |
-| H2 | El rendimiento cambia con la temperatura máxima de primavera; esperamos que baje | A medias |
-| H3 | El rendimiento cambia con la lluvia; esperamos que baje cuando llueve menos | No |
-| H4 | Al menos un factor no ambiental se asocia con el rendimiento, en especial la asistencia técnica | No |
-| H5 | El modelo logístico distingue las malas cosechas en años que no vio (AUC mayor que 0.5) | Sí |
-| H6 | Al menos una medida para producir más recupera su costo en 10 años | No |
-
-### Reflexión personal
-
-Estos dos párrafos de las Conclusiones (página 38) están en primera persona y los inventé con tu voz. **Confirma que es lo que piensas o cámbialos:**
-
-> Honestamente, cuando empecé pensaba que el reporte iba a terminar recomendando renovar cafetales y dar asistencia técnica, porque es lo que uno escucha siempre. Los números me llevaron a otro lado. También me costó aceptar el resultado del calor. Con la primera fuente de temperatura tenía un efecto claro y significativo, y habría sido muy fácil quedarme ahí. Al repetirlo con otra fuente bajó a menos de la mitad, y aprendí que un valor p pequeño no sirve de mucho si el resultado depende de qué archivo se descargó.
-
-> Algo parecido pasó con los modelos. El mejor para anticipar malas cosechas fue el más sencillo, con tres variables y sin clima, y buena parte de su mérito ya lo tenía la regla de que un año malo suele repetirse. Comparar contra algo tan simple fue lo que me permitió saber cuánto aportaba el modelo en realidad.
-
-Los dos párrafos finales, sobre qué mejorarías y qué decidirías, también están en primera persona. Se basan en las limitaciones y en el plan que aprobaste (H6 de la Fase 5).
-
----
-
-## 7. Decisiones que necesitan tu aprobación
+## 6. Decisiones que necesitan tu aprobación
 
 | # | Tema | Opciones | Recomendación |
 |---|---|---|---|
@@ -213,16 +185,16 @@ Los dos párrafos finales, sobre qué mejorarías y qué decidirías, también e
 
 ---
 
-## 8. Qué sigue
+## 7. Qué sigue
 
 Fase 7, Construcción de la presentación.
 
 ---
 
-## 9. Aprobación
+## 8. Aprobación
 
-- [x] Revisé las hipótesis y la reflexión personal (sección 6)
-- [x] Decidí I1 a I7 (sección 7)
+- [x] Revisé las hipótesis y la reflexión personal
+- [x] Decidí I1 a I7 (sección 6)
 - [x] Apruebo pasar a la Fase 7
 
 **Respuesta de Arturo (sesión 21, 2026-12-07):** "Apruebo todo". Pidió el título nuevo, aclarar el objetivo y subir el documento completo a GitHub.
