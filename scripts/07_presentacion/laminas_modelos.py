@@ -3,7 +3,7 @@ import numpy as np
 
 from piezas_cafe import (APAGADO, CAFE, CARAMELO, CEREZA, CREMA, EJE, ESPRESSO, GRIS, HOJA, LECHE, RAYA, TIPO_COLOR, TIPO_FORMA, TIPO_TEXTO,
                          Grafica, barras, grano, mapa, marca, svg)
-from armado_cafe import cifra, de_codigo, lamina, lee_json, leyenda, portadilla, simple, tecnica
+from armado_cafe import cifra, de_codigo, lamina, lee_json, leyenda, portadilla, simple, tabla, tecnica
 from comun_reporte import F4, RAIZ, ic, lee, n
 from laminas_datos import BLOQUES, DIVERGE, criterios, muni, serie
 
@@ -139,6 +139,17 @@ def tipologias():
     lamina("tipologias", f"""<h2>Veracruz tiene tres zonas cafetaleras</h2>
 <p class="tec">k-medias con k = 3 sobre los ocho factores · el rendimiento no se usó para formar los grupos · R, paquete fpc</p>
 <div class="cuerpo">{svg(w, 700, trazos, "Mapa de Veracruz con los municipios de cada zona cafetalera")}<div class="tipos">{filas}</div></div>""", 4, "04_modelos/02_clustering.R")
+
+
+def nombres_zonas():
+    p = perfiles.set_index(["variable", "tipologia"]).media
+    alt, fer, asi, hli, pod = ({t: p[v, t] for t in (1, 2, 3)} for v in ("geo_alt_cafe_media_m", "ca22_pct_fertilizantes", "ca22_pct_asistencia_tecnica", "iter_pct_hli", "ca22_pct_podas"))
+    assert max(alt, key=alt.get) == 1 and alt[2] < alt[1] / 2 and max(fer, key=fer.get) == max(asi, key=asi.get) == 2 and min(pod, key=pod.get) == min(fer, key=fer.get) == 3
+    tabla("nombres-zonas", "Por qué se llaman así las tres zonas", "El algoritmo solo numera los grupos; el nombre sale de lo que más distingue a cada uno", (("Zona", 24), ("La primera parte del nombre", 38), ("La segunda", 38)), [
+        (NOMBRE_TIPO[1], f"<b>Alta:</b> sus cafetales están a unos 1,100 metros ({n(alt[1])} en promedio)", "<b>Central:</b> casi todos sus municipios están en las montañas del centro del estado"),
+        (NOMBRE_TIPO[2], f"<b>Baja:</b> está a {n(alt[2])} metros, menos de la mitad, y es la más cálida", f"<b>Tecnificada:</b> es donde más se usa fertilizante ({fer[2]:.0f}%) y asistencia técnica ({asi[2]:.0f}%)"),
+        (NOMBRE_TIPO[3], f"<b>Sierra indígena:</b> en promedio, {hli[3]:.0f}% de la población habla una lengua indígena", f"<b>De bajo manejo:</b> es donde menos se poda ({pod[3]:.0f}%) y se fertiliza ({fer[3]:.0f}%)")], 4, "04_modelos/02_clustering.R",
+          "El manejo son las labores del campo, como podar y fertilizar. Sus porcentajes son de las unidades agrícolas que usan alguna tecnología, según el censo de 2022.")
 
 
 def perfil():
@@ -431,5 +442,5 @@ def rangos():
             cifra(f"{a[0]:.0f} a {a[1]:.0f}", "millones de pesos al año con un grado más", "media mala"), rotulo="Producción estatal que se perdería")
 
 
-ORDEN = [lambda: portadilla(4), reduccion, sedimentacion, cod_votos, cargas, factores, cuantos_grupos, tipologias, perfil, discriminante, confusion, lda_qda, cod_anidada,
+ORDEN = [lambda: portadilla(4), reduccion, sedimentacion, cod_votos, cargas, factores, cuantos_grupos, tipologias, nombres_zonas, perfil, discriminante, confusion, lda_qda, cod_anidada,
          lambda: portadilla(5), ecuacion, cod_fe, coeficientes, sensibilidad, optimo, mala_cosecha, tiempo, cod_ventana, roc, momios, cod_agrega, rangos]

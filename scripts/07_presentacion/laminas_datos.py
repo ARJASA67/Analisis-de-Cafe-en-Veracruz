@@ -40,10 +40,19 @@ def portada():
 
 def treinta_segundos():
     renglones("treinta-segundos", "El proyecto en 30 segundos", [
-        ("La pregunta", "Los cafetales de Veracruz rinden menos que antes. ¿Dónde y por qué, cuánto dinero se pierde por el clima y qué conviene financiar?"),
+        ("La pregunta", "Los cafetales de Veracruz rinden menos que antes. ¿En qué municipios y por qué, cómo afecta el clima y en qué conviene invertir?"),
         ("Los datos", f"{len(mun)} municipios cafetaleros, {len(serie)} años y {n(len(manifiesto))} archivos de fuentes públicas."),
         ("Los métodos", "Análisis de factores, clustering, discriminante, regresión con efectos fijos, regresión logística y beneficio entre costo."),
         ("La respuesta", "Lo que falta por producir se concentra en 35 municipios, pero el precio que recibe el productor pesa más que el rendimiento. Conviene empezar por vender en grupo.")])
+
+
+def rendimiento():
+    r = serie.rendimiento_t_ha
+    renglones("rendimiento", "Qué es el rendimiento", [
+        ("En una frase", "Cuántas toneladas de café cereza da cada hectárea que se cosecha."),
+        ("Café cereza", "El fruto recién cortado, antes de quitarle la pulpa, secarlo y tostarlo."),
+        ("Cómo se calcula", "Toneladas producidas entre hectáreas cosechadas. Una hectárea mide 100 por 100 metros. No cuenta lo sembrado que no se cosechó."),
+        ("Un ejemplo", f"En 2025 Veracruz produjo {n(serie.produccion_t[2025])} toneladas en {n(serie.cosechada_ha[2025])} hectáreas: {r[2025]:.2f} toneladas por hectárea.")])
 
 
 def caida():
@@ -72,9 +81,9 @@ def superficie():
 
 def preguntas():
     numerados("preguntas", "Tres preguntas guían el proyecto", [
-        ("¿Dónde se produce bien o mal, y por qué?", "Comparar a cada municipio con los que se le parecen."),
-        ("¿Cuánto dinero se pierde por el clima?", "Pasar el calor y las malas cosechas a pesos."),
-        ("¿Qué conviene financiar?", "Saber cuánto regresa cada peso que se gasta.")])
+        ("¿En qué municipios rinde mejor y peor el café, y por qué?", "Comparar a cada municipio con los que se le parecen."),
+        ("¿Cómo afecta el clima al rendimiento del café?", "Medir cuánto baja con el calor y pasarlo a pesos."),
+        ("¿En qué conviene invertir para producir y vender mejor el café?", "Saber cuánto regresa cada peso que se gasta.")])
 
 
 def recorrido():
@@ -399,7 +408,7 @@ def mahalanobis():
             3, "03_supuestos/02_supuestos.R", rotulo="Distancia robusta al centro, bloque de clima (escala logarítmica)")
 
 
-ORDEN = [portada, treinta_segundos, caida, superficie, preguntas, recorrido, habilidades,
+ORDEN = [portada, treinta_segundos, rendimiento, caida, superficie, preguntas, recorrido, habilidades,
          lambda: portadilla(1), fuentes, formas, cod_descarga, huellas, era5,
          lambda: portadilla(2), panel, malla, estaciones, altitud, cod_uniones, cuadre, imputacion, calienta, correlaciones,
          lambda: portadilla(3), boxcox, seis_pruebas, kmo, mahalanobis]

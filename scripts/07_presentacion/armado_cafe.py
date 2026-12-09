@@ -11,7 +11,7 @@ CAPITULOS = [("Cosecha", "Recolección de datos", "Se cortan las cerezas maduras
              ("Catación", "Supuestos y calidad", "Se prueba el grano antes de tostarlo. Aquí los datos se examinan antes de modelarlos.", "catacion"),
              ("Tueste", "Análisis multivariado", "El calor saca el sabor que el grano ya traía. Aquí aparecen los factores y las zonas cafetaleras.", "tueste"),
              ("Extracción", "Modelos lineales", "El agua separa lo que importa. Aquí se mide el efecto del clima y el riesgo de una mala cosecha.", "extraccion"),
-             ("La taza", "Resultados", "Lo que se sirve: dónde está el problema, cuánto dinero vale y qué conviene financiar.", "taza"),
+             ("La taza", "Resultados", "Lo que se sirve: dónde está el problema, cuánto dinero vale y en qué conviene invertir.", "taza"),
              ("La receta", "Reproducibilidad", "Para que cualquiera pueda preparar la misma taza, y que sepa igual.", "receta")]
 HECHAS, CSS_CAP = [], []
 

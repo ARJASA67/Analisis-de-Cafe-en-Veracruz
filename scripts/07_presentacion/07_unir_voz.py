@@ -35,6 +35,8 @@ def dura(p):
 def main():
     reloj = json.loads((guion.SALIDA / "animacion/src/reloj.json").read_text(encoding="utf-8"))
     total, cortes = reloj["total"], reloj["cortes"]
+    if reloj.get("prueba"):
+        sys.exit("El video está ajustado a la voz de prueba: faltan audios. Hay que correr 08 sin --prueba y volver a generarlo.")
     if abs(dura(VIDEO) - total) > 0.5:
         sys.exit(f"El video dura {dura(VIDEO):.1f} s y debería durar {total:.1f} s: hay que volver a generarlo.")
     for n, d in reloj["duran"].items():

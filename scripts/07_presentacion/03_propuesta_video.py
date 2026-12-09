@@ -1,8 +1,8 @@
-"""Guion del video (máximo 8 minutos): animación continua con temática de café, centrada en las gráficas.
+"""Escenas del video (máximo 8 minutos): animación continua con temática de café, centrada en las gráficas.
 
-Cada escena dice qué se ve, cómo se convierte en la siguiente y qué dice Arturo. El script comprueba que cada cifra
-de la voz y de la pantalla aparezca en la presentación aprobada, calcula los tiempos y escribe
-GUION_VIDEO.md, los subtítulos de ensayo (.srt) y los tiempos de la animación (src/tiempos.json).
+Cada escena dice qué se ve, cómo se convierte en la siguiente y el texto con que se calculó su animación. El script comprueba
+que cada cifra aparezca en la presentación aprobada y escribe los tiempos de la animación (src/tiempos.json).
+Lo que dice la voz, los subtítulos y GUION_VIDEO.md salen de 08_ajustar_a_voz.py.
 
 Uso, desde la raíz: python -X utf8 scripts/07_presentacion/03_propuesta_video.py
 """
@@ -23,6 +23,29 @@ APERTURA = 8.0                             # segundos de la taza y el humo antes
 # Segundos callados después de una frase, para ver la animación: {escena: (número de frase, segundos)}
 PAUSAS = {"Las tres zonas": (1, 3.0)}
 
+# Explicaciones agregadas después del feedback: {escena: (después de cuántas frases van, segundos callados al terminar, frases)}.
+# Tienen su propio audio (02a, 06a y 15a) y sus tiempos van aparte, para no mover el número de las demás frases.
+RITMO_NUEVAS = 150
+NUEVAS = {
+    "La caída": (0, 1.6, [
+        "Antes de empezar, una palabra clave: rendimiento.",
+        "Es cuántas toneladas de café cereza, el fruto recién cortado, da cada hectárea que se cosecha.",
+        "Si el rendimiento baja, la misma tierra da menos café."]),
+    "Las tres zonas": (1, 1.2, [
+        "A cada zona le pusimos un nombre según lo que más la distingue.",
+        "La zona alta central está en las montañas del centro del estado, con cafetales a unos 1,100 metros de altura.",
+        "La tierra baja tecnificada está a menos de la mitad de esa altura, es más cálida y es donde más se usan fertilizantes y asistencia técnica.",
+        "Y en la sierra indígena de bajo manejo, la mayoría de la gente habla una lengua indígena, y es donde menos se poda y se fertiliza."]),
+    "Cuánto regresa cada peso": (0, 2.0, [
+        "¿En qué se puede invertir? Revisamos seis medidas.",
+        "Vender en grupo es que 200 productores o más junten su cosecha y la vendan directo a cooperativas o exportadores, a mejor precio.",
+        "La alerta temprana es un aviso: cada año, el modelo señala qué municipios tienen más riesgo de una mala cosecha, para que se preparen a tiempo.",
+        "El seguro agrícola cobra una cuota y, si la cosecha cae más de 15%, cubre parte de la pérdida.",
+        "La asistencia técnica son dos años de acompañamiento para podar, fertilizar y controlar plagas.",
+        "La renovación es cambiar los cafetos viejos por variedades que resisten la roya y producen más.",
+        "Y la sombra es sembrar árboles que protejan al cafeto del calor."]),
+}
+
 # (nombre, qué se ve, cómo pasa a la siguiente, voz, láminas aprobadas de las que salen las cifras)
 ESCENAS = [
     ("La taza y el humo",
@@ -31,7 +54,7 @@ ESCENAS = [
      "El contorno de Veracruz se deshace en un solo hilo de humo, que se estira hacia la derecha.",
      """Veracruz tiene 99 municipios cafetaleros. Esto es "Se enfría la taza", un proyecto sobre la caída de su producción de café.""", ["treinta-segundos"]),
     ("La caída",
-     """El hilo de humo **se vuelve la línea del rendimiento** y avanza año por año, de 2003 a 2025, con un contador que cambia de 2.41 a 1.87 toneladas por hectárea.
+     """Una hectárea de cafetos da su cosecha: así se ve qué es el **rendimiento**. Después, el hilo de humo **se vuelve la línea del rendimiento** y avanza año por año, de 2003 a 2025, con un contador que cambia de 2.41 a 1.87 toneladas por hectárea.
      Al llegar a la roya aparecen manchas naranjas en una hoja de cafeto y la línea se desploma. Al lado, el café de una taza baja 23%. Al final se dibuja la línea de la superficie, casi plana.""",
      "La línea se enrolla y forma tres granos de café.",
      """En 2003, cada hectárea de café daba 2.41 toneladas. En 2025 dio 1.87, que es 23% menos.
@@ -40,7 +63,8 @@ ESCENAS = [
     ("Tres preguntas",
      """Los tres granos giran y se abren uno por uno. Cada uno trae una pregunta y un dibujo: un mapa, un termómetro y una moneda. **Los granos regresan al final, ya con su respuesta.**""",
      "Los granos caen y, al tocar el suelo, crece una rama con cerezas.",
-     """Me hice tres preguntas: dónde se produce bien o mal, y por qué; cuánto dinero se pierde por el clima; y qué conviene financiar.""", ["preguntas"]),
+     """Nos hicimos tres preguntas. ¿En qué municipios rinde mejor y peor el café, y por qué? ¿Cómo afecta el clima al rendimiento del café?
+     ¿Y en qué conviene invertir para producir y vender mejor el café?""", ["preguntas"]),
     ("La cosecha de datos",
      """De la rama cuelgan siete cerezas, una por tema: producción, clima, terreno, productores, población, mercado y eventos. Se cortan, caen y al romperse sueltan puntos,
      que se acomodan en una cuadrícula: cada renglón es un municipio y cada columna un año. La cuadrícula **se colorea como una ola**, de 2003 a 2025, con el rendimiento real.""",
@@ -181,64 +205,35 @@ def main():
             assert {"3", "2", "8"} <= cifras(texto("reduccion"))
         if falta:
             mal[nombre] = falta
+    for nombre, lamina in (("La caída", "rendimiento"), ("Las tres zonas", "nombres-zonas"), ("Cuánto regresa cada peso", "que-es-medida")):
+        falta = cifras(" ".join(NUEVAS[nombre][2])) - cifras(texto(lamina))
+        if falta:
+            mal[f"{nombre}, explicación"] = falta
     assert not mal, f"cifras que no están en la presentación: {mal}"
 
-    # Los mismos tiempos que calcula src/base.ts: el video manda y la voz se acomoda a cada escena.
-    partes, srt, tiempos, t, palabras = [], [], [], 0.0, 0
-    for i, (nombre, ve, _, voz, _) in enumerate(ESCENAS, 1):
-        ve, voz = " ".join(ve.split()), " ".join(voz.split())
-        f = re.split(r"(?<=[.?!])\s+(?=[A-ZÁÉÍÓÚ¿])", voz)
-        w = [habladas(x) for x in f]
-        palabras += sum(w)
+    # Los mismos tiempos que calcula src/base.ts
+    tiempos, t = [], 0.0
+    for i, (nombre, _, _, voz, _) in enumerate(ESCENAS, 1):
+        f = re.split(r"(?<=[.?!])\s+(?=[A-ZÁÉÍÓÚ¿])", " ".join(voz.split()))
         tras, pausa = PAUSAS.get(nombre, (0, 0.0))
-        s = [sum(w[:k]) / RITMO * 60 + (pausa if tras and k >= tras else 0) for k in range(len(w) + 1)]   # cuándo empieza cada frase
-        dura = round(s[-1], 2)
-        empieza = APERTURA if i == 1 else t + ENTRADA
-        fin = (empieza if i == 1 else t) + dura + AIRE
-        tiempos.append({"nombre": nombre, "voz": dura, "frases": [round(x / s[-1], 4) for x in s[:-1]]})
-        ini = [empieza + x for x in s]
-        aviso = f" Después de la frase {tras} calla {pausa:.0f} segundos: se ven los grupos antes de volar al mapa." if tras else ""
-        filas = "\n".join(f"| {reloj(a)} | {x} |" for a, x in zip(ini, f))
-        partes.append(f"### {i}. {nombre} · {reloj(t)} a {reloj(fin)}\n\n**Tienes {dura:.0f} segundos para hablar** (de {reloj(empieza)} a {reloj(empieza + dura)}).{aviso}\n\n"
-                      f"**Se ve:** {ve}\n\n| Empieza en | Dices |\n|---|---|\n{filas}\n")
-        for k, x in enumerate(f):
-            trozos = corta(x)
-            q = [habladas(y) for y in trozos]
-            for m, y in enumerate(trozos):
-                a, b = (ini[k] + w[k] / RITMO * 60 * sum(q[:z]) / sum(q) for z in (m, m + 1))
-                srt.append(f"{len(srt) + 1}\n{sello(a)} --> {sello(b - .05)}\n{y}\n")
-        t = fin
-    total = t + COLA
-    cabeza = f"""# Guion del video: "Se enfría la taza"
-
-Duración: **{reloj(total)}** (el máximo son 8:00). Son {len(ESCENAS)} escenas de corrido, sin voz, con música suave y efectos de sonido. Tú grabas encima.
-
-## Cómo grabar
-
-1. Abre `Se_enfria_la_taza.mp4` en VLC, en la misma carpeta que `Se_enfria_la_taza.srt`: el guion sale como subtítulo en el momento en que toca decirlo. **Los subtítulos son para ensayar; no están dentro del video.**
-2. Los tiempos están calculados a {RITMO} palabras por minuto, un ritmo tranquilo. Si terminas antes, espera a la siguiente escena; la música sigue.
-3. Los primeros {APERTURA:.0f} segundos van sin voz: se sirve el café y el humo forma Veracruz.
-4. Tu nombre se dice y se ve hasta la última escena.
-5. Cambia las palabras que no dirías tú, pero deja las cifras.
-
-## Cómo meter tu voz
-
-1. Graba una escena por archivo y ponle su número: `01.m4a`, `02.m4a`, ... `17.m4a`. Sirve cualquier formato (m4a, mp3, wav, ogg, opus).
-2. Si prefieres grabar frase por frase, agrega el número de la frase: `06-1.m4a`, `06-2.m4a`, ... En esa escena no pongas también `06.m4a`.
-3. Guárdalos en la carpeta `voz`, que está junto al video.
-4. Da doble clic en `UNIR_VOZ.bat`. Sale `Se_enfria_la_taza_con_voz.mp4`, y en la ventana se ve si algún audio quedó largo.
-
-No tienen que estar todos: puedes probar con uno. Para corregir una escena, reemplaza su archivo y vuelve a dar doble clic.
-
-## Escenas
-
-"""
-    SALIDA.mkdir(parents=True, exist_ok=True)
-    (SALIDA / "GUION_VIDEO.md").write_text(cabeza + "\n".join(partes), encoding="utf-8", newline="\n")
-    (SALIDA / "Se_enfria_la_taza.srt").write_text("\n".join(srt), encoding="utf-8", newline="\n")
+        donde, calla, nuevas = NUEVAS.get(nombre, (-1, 0.0, []))
+        s, empiezan, agregadas = 0.0, [], []                         # cuándo empieza cada frase, en segundos desde que entra la voz
+        for k in range(len(f) + 1):
+            if tras and k == tras:
+                s += pausa
+            if k == donde:
+                for x in nuevas:
+                    agregadas.append(s)
+                    s += habladas(x) / RITMO_NUEVAS * 60
+                s += calla
+            if k < len(f):
+                empiezan.append(s)
+                s += habladas(f[k]) / RITMO * 60
+        dura = round(s, 2)
+        tiempos.append({"nombre": nombre, "voz": dura, "frases": [round(x / s, 4) for x in empiezan], "nuevas": [round(x / s, 4) for x in agregadas]})
+        t = (APERTURA if i == 1 else t) + dura + AIRE
     (SALIDA / "animacion/src/tiempos.json").write_text(json.dumps(tiempos, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(ESCENAS)} escenas, {palabras} palabras habladas, video de {reloj(total)}")
-    assert total < 480, "pasa de 8 minutos"
+    print(f"{len(ESCENAS)} escenas, animación original de {reloj(t + COLA)}")
 
 
 if __name__ == "__main__":

@@ -180,7 +180,7 @@ Universo: 99 municipios cafetaleros × 23 años = 2,277 municipio-año, 2,217 co
 
 - Producción: 343,912 t en 2003, máximo de 396,692 t en 2004, mínimo de **192,341 t en 2016** y 267,792 t en 2025 (−22% en el periodo). La caída de 2014 a 2016 fue de 46%, la época de la roya.
 - La superficie cosechada casi no cambió (142,844 ha en 2003 y 143,513 ha en 2025): **la caída es de rendimiento, no de superficie**.
-- Rendimiento estatal: de 2.41 a 1.87 t/ha, con mínimo de 1.51 en 2016. Tendencia lineal de **−0.029 t/ha por año** (IC 95% −0.049 a −0.010; p = 0.005).
+- Rendimiento estatal (toneladas de café cereza entre hectáreas cosechadas): de 2.41 a 1.87 t/ha, con mínimo de 1.51 en 2016. Tendencia lineal de **−0.029 t/ha por año** (IC 95% −0.049 a −0.010; p = 0.005).
 - Precio medio rural real: de 3,549 a 7,972 pesos de 2025 por tonelada de cereza.
 
 Tabla: [tab_02](../../outputs/fase2/eda/tab_02_series_estatales.csv).

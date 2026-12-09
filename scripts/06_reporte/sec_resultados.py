@@ -194,7 +194,16 @@ def r_venta():
 def r_bc():
     return sec(
         "¿Qué medidas recuperan su costo?",
-        p("""Con todo lo anterior evaluamos seis medidas. Los resultados para Veracruz quedaron de la siguiente manera:"""),
+        p("""Con todo lo anterior evaluamos seis medidas. Antes de comparar sus costos conviene decir en qué consiste cada una:"""),
+        tabla("que_es_medida", ["Medida", "En qué consiste"], [
+            ["Venta en grupos de 200", "200 productores o más juntan su cosecha y la venden directo a cooperativas, exportadores o procesadores, sin pasar por el intermediario local, para recibir mejor precio"],
+            ["Alerta temprana", "Un aviso anual: con la historia de cada municipio, el modelo señala cuáles tienen más riesgo de una mala cosecha, y dos técnicos les avisan para que se preparen a tiempo"],
+            ["Seguro agrícola", "El productor paga una cuota (prima) y, si su cosecha cae más de 15%, el seguro cubre la parte de la pérdida que pasa de ese límite"],
+            ["Asistencia técnica", "Dos años de acompañamiento en el campo para podar, fertilizar y controlar plagas"],
+            ["Renovación del cafetal", "Cambiar cafetos viejos o que casi no producen por variedades que resisten la roya y producen más"],
+            ["Sombra", "Sembrar árboles entre los cafetos hasta cubrir de 30% a 60% del terreno, para protegerlos del calor"]],
+            "Las seis medidas en las que se puede invertir.", anchos=[2.4, 7.4], alineacion="izquierda"),
+        p("""Los resultados para Veracruz quedaron de la siguiente manera:"""),
         tabla_bc(),
         p("""Ninguna de las tres medidas para producir más recupera su costo en 10 años. Por cada peso, la renovación regresa 22
         centavos, la asistencia 28 y la sombra 6. El seguro sale casi en 1, que es lo esperado de una prima justa, porque reparte el riesgo
@@ -216,6 +225,7 @@ def r_bc():
 def resultados():
     return sec(
         "Resultados",
-        p("""En esta sección respondemos las preguntas con las que empezó el proyecto. Salvo que se indique otra cosa, la producción, la
-        superficie y el rendimiento son promedios anuales de 2019 a 2025, los pesos son de 2025 y las toneladas son de café cereza."""),
+        p("""En esta sección respondemos las tres preguntas del proyecto: los municipios que rinden mejor y peor, el clima y las inversiones. Salvo que se indique otra cosa, la producción, la
+        superficie y el rendimiento son promedios anuales de 2019 a 2025, los pesos son de 2025 y las toneladas son de café cereza. El rendimiento son las
+        toneladas que da cada hectárea cosechada."""),
         subs=[r_donde(), r_factores(), r_brecha(), r_clima(), r_adaptacion(), r_venta(), r_bc()])

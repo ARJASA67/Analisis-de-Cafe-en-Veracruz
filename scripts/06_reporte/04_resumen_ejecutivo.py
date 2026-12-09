@@ -24,8 +24,8 @@ def problema():
     return sec(
         "El problema",
         p("""Veracruz es el segundo productor de café de México, con 25% del total nacional. En 2003 cosechó 343,912 toneladas de café cereza y en
-        2025 fueron 267,792, con prácticamente la misma superficie. Es decir, cada hectárea pasó de dar 2.41 a dar 1.87 toneladas. Para saber por
-        qué y qué conviene hacer analizamos 99 municipios cafetaleros durante 23 años, con datos públicos de producción, clima, censos y
+        2025 fueron 267,792, con prácticamente la misma superficie. Es decir, el rendimiento, que son las toneladas que da cada hectárea cosechada,
+        pasó de 2.41 a 1.87. Para saber en qué municipios rinde mejor y peor, cómo afecta el clima y en qué conviene invertir analizamos 99 municipios cafetaleros durante 23 años, con datos públicos de producción, clima, censos y
         precios."""))
 
 
@@ -61,8 +61,11 @@ def propuesta():
             ["5. Renovación del cafetal", "Piloto", "Solo cafetales de muy bajo rendimiento", "6.2 millones por 100 ha"],
             ["6. Seguro agrícola", "No masivo", "Antes, cotizar una póliza de café", "778 pesos por ha y año"],
         ], "Medidas en orden de prioridad, en pesos de 2025.", anchos=[2.8, 2.05, 4.2, 2.85], alineacion="izquierda"),
+        p("""En la **venta en grupos** los productores juntan su cosecha y la venden sin intermediario. La **alerta temprana** es un aviso anual a los municipios con más riesgo de
+        mala cosecha. La **asistencia** son dos años de acompañamiento en poda, fertilización y plagas. La **sombra** son árboles que protegen del calor, la **renovación** cambia cafetos
+        viejos por variedades que resisten la roya y el **seguro** cubre parte de la pérdida si la cosecha cae más de 15%."""),
         p("""En la {f:beneficio_costo} está lo que regresa cada una. Arriba de 1 se recupera el gasto:"""),
-        fig("beneficio_costo", "Pesos que regresan por cada peso a 10 años. La línea va del escenario bajo al alto y el punto es el medio.", ancho=12.5),
+        fig("beneficio_costo", "Pesos que regresan por cada peso a 10 años. La línea va del escenario bajo al alto y el punto es el medio.", ancho=10.2),
         p("""**El tamaño del grupo decide.** El apoyo de Comercio Justo es por grupo, hasta 1.5 millones de pesos, y no por persona. Con 50 socios, el mínimo
         que piden las reglas, regresan 0.47 pesos por cada peso; con 200 regresan 1.89. El equilibrio está en 107 socios."""),
         p("""**El dinero ya existe.** Producción para el Bienestar entrega 7,300 pesos al año por productor de café. Si los recibieran todos los del censo, 10% de

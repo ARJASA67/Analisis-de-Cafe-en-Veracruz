@@ -22,7 +22,7 @@ rep = importlib.import_module("02_contenido_reporte")
 def resumen():
     return sec(
         "Resumen",
-        p("""Cada hectárea de café en Veracruz daba 2.41 toneladas de cereza en 2003 y 1.87 en 2025. En este proyecto buscamos por qué, cuánto cuesta y qué conviene hacer, con datos públicos de 99
+        p("""El rendimiento del café, es decir, las toneladas de cereza que da cada hectárea cosechada, era de 2.41 en Veracruz en 2003 y de 1.87 en 2025. En este proyecto buscamos en qué municipios rinde mejor y peor y por qué, cómo afecta el clima y en qué conviene invertir para producir y vender mejor, con datos públicos de 99
         municipios durante 23 años y los métodos de Análisis Multivariado y Modelos Lineales."""),
         p("""Lo que encontramos cabe en cinco puntos:"""),
         lista("""Veracruz no perdió cafetales, perdió rendimiento, y el golpe más fuerte fue la roya. El 89% de lo que falta por producir está en 35 municipios grandes que rinden poco.""",

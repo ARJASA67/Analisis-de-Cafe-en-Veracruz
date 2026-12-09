@@ -33,7 +33,8 @@ def introduccion():
         p("""Veracruz es el segundo productor de café de México. En 2025 cosechó 267,792 toneladas de café cereza, 25% del
         total nacional, solo debajo de Chiapas {c:siap}. Sin embargo, ese mismo estado producía 343,912 toneladas en 2003
         con prácticamente la misma superficie. Es decir, en poco más de veinte años cada hectárea pasó de dar 2.41 a dar
-        1.87 toneladas. ¿Qué pasó en medio y qué se puede hacer?"""),
+        1.87 toneladas. A esa medida, las toneladas de café cereza que da cada hectárea cosechada, le llamamos rendimiento, y es
+        la que seguimos en todo el proyecto. ¿Qué pasó en medio y qué se puede hacer?"""),
         p("""En este proyecto construimos un diagnóstico del café de Veracruz únicamente con datos públicos. Trabajamos con
         99 municipios cafetaleros durante 23 años (2003 a 2025), lo que da 2,277 observaciones municipio-año, y unimos la
         producción del SIAP con el clima, el Censo Agropecuario 2022, la marginación, los precios internacionales y las
@@ -43,7 +44,7 @@ def introduccion():
         variables en ocho factores, después el *clustering* agrupa a los municipios en tipologías y el análisis
         discriminante las valida. Luego la regresión lineal mide cuánto cambia el rendimiento con el clima y la regresión
         logística estima la probabilidad de una mala cosecha. Al final, todo eso se convierte en pesos: cuánto se pierde,
-        cuánto cuesta evitarlo y qué conviene financiar."""),
+        cuánto cuesta evitarlo y en qué conviene invertir."""),
         p("""El reporte está pensado para quien tiene que decidir dónde poner el dinero, como la Secretaría de Agricultura y
         Desarrollo Rural (SADER), la secretaría estatal del ramo (SEDARPA), el INIFAP y los ayuntamientos cafetaleros. Por
         eso cada recomendación lleva su costo, su beneficio esperado y qué tan fuerte es la evidencia que la respalda,
@@ -55,8 +56,12 @@ def objetivo():
     return sec(
         "Objetivo",
         p("""Diagnosticar la producción de café de los municipios de Veracruz de 2003 a 2025 mediante métodos multivariados y
-        modelos lineales aplicados a datos públicos, con el fin de identificar dónde y por qué se produce bien o mal, cuánto
-        dinero se pierde por el clima y qué medidas de producción y venta conviene financiar."""),
+        modelos lineales aplicados a datos públicos, con el fin de identificar en qué municipios rinde mejor y peor
+        el café y por qué, cómo afecta el clima al rendimiento (las toneladas de café cereza que da cada hectárea cosechada) y en qué
+        conviene invertir para producir y vender mejor."""),
+        p("Dicho de otra forma, buscamos responder tres preguntas:"),
+        lista("¿En qué municipios rinde mejor y peor el café, y por qué?", "¿Cómo afecta el clima al rendimiento del café?",
+              "¿En qué conviene invertir para producir y vender mejor el café?", numerada=True),
         p("Los objetivos específicos son:"),
         lista(
             "Construir una base municipal y anual con la producción, el clima, la estructura productiva, el contexto social y los precios, verificada contra sus fuentes.",
@@ -231,10 +236,15 @@ for (k in KS) {
         del estado. Los tres grupos conservan casi la misma división y además parten ese resto en zona alta y tierra baja, que
         tienen climas muy distintos. Los perfiles se comparan en la {f:perfiles}:"""),
         fig("perfiles", "Puntaje medio de cada tipología en los ocho factores."),
-        p("""La zona alta central (49 municipios) es fresca, con más agua y con un manejo del cafetal arriba del promedio. La
-        tierra baja tecnificada (28) es cálida, seca y con más asistencia e insumos. La sierra indígena de bajo manejo (22)
-        tiene la mayor proporción de población indígena y rezago y la menor de podas e insumos. Su ubicación aparece en la
-        {f:mapa_tipologias}:"""),
+        p("""El algoritmo solo entrega grupos numerados. El nombre se lo pusimos nosotros, con lo que más distingue a cada uno:"""),
+        tabla("nombres_zonas", ["Zona", "Por qué se llama así"], [
+            ["Zona alta central (49 municipios)", "*Alta* porque sus cafetales están a 1,126 m en promedio, la mayor altitud de las tres, y *central* porque casi todos sus municipios están en las montañas del centro del estado. Es fresca, con más agua y con un manejo arriba del promedio"],
+            ["Tierra baja tecnificada (28 municipios)", "*Baja* porque sus cafetales están a 481 m, menos de la mitad, y es la más cálida y seca. *Tecnificada* porque es donde más unidades usan fertilizante químico (66%) y reciben asistencia técnica (8.2%)"],
+            ["Sierra indígena de bajo manejo (22 municipios)", "*Sierra indígena* porque está en zonas serranas donde 66% de la población de cada municipio, en promedio, habla una lengua indígena. *De bajo manejo* porque es donde menos se poda (24% de las unidades) y se fertiliza (25%)"]],
+            "Origen del nombre de cada tipología. Los porcentajes de manejo son promedios municipales de las unidades agrícolas que usan alguna tecnología (Censo Agropecuario 2022), no solo de las de café.",
+            anchos=[2.6, 7], alineacion="izquierda"),
+        p("""El *bajo manejo* describe las labores que registra el censo, no la capacidad de quienes producen, que son también los de
+        mayor rezago. La ubicación de las tres aparece en la {f:mapa_tipologias}:"""),
         fig("mapa_tipologias", "Tipologías de los municipios cafetaleros de Veracruz."),
         p("""Aunque no le dimos coordenadas al algoritmo, los grupos salieron casi contiguos en el mapa. Sus rendimientos medios de
         2003 a 2025 son de 2.23, 2.01 y 1.83 toneladas por hectárea, respectivamente."""))

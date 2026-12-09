@@ -3,15 +3,21 @@
 Proyecto principal de **Análisis Multivariado y Modelos Lineales** (7.º semestre, Ciencia de Datos).
 Autor: Arturo Jaramillo Salmerón.
 
-Diagnóstico del café de Veracruz con datos públicos: dónde se produce bien o mal y por qué, cuánto dinero se pierde por el clima y qué medidas conviene financiar. Cubre 99 municipios cafetaleros de 2003 a 2025.
+Diagnóstico del café de Veracruz con datos públicos, para 99 municipios cafetaleros de 2003 a 2025. Responde tres preguntas:
+
+1. ¿En qué municipios rinde mejor y peor el café, y por qué?
+2. ¿Cómo afecta el clima al rendimiento del café?
+3. ¿En qué conviene invertir para producir y vender mejor el café?
+
+**Rendimiento** son las toneladas de café cereza (el fruto recién cortado) que da cada hectárea cosechada.
 
 [![Portada de la presentación: una taza de café con el mapa de Veracruz](outputs/fase7/portada.png)](outputs/fase7/Presentacion_Cafe_Veracruz.pdf)
 
 ## Documentos finales
 
-- [Presentación (PDF, 68 láminas)](outputs/fase7/Presentacion_Cafe_Veracruz.pdf): el proyecto completo, del dato a la decisión, con el código y la estadística de cada etapa explicados en sencillo. Es la forma más rápida de conocerlo.
-- [Video "Se enfría la taza" (6:04)](outputs/fase7/video/Se_enfria_la_taza_con_voz.mp4): el proyecto en una animación. GitHub no lo reproduce en la página; hay que descargarlo. La voz se generó con [ElevenLabs](https://elevenlabs.io).
-- [Documento completo (PDF, 79 páginas)](outputs/fase6/completo/preview/Proyecto_Completo_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/completo/Proyecto_Completo_Cafe_Veracruz.docx): el reporte técnico más los análisis complementarios, las decisiones y lo que se descartó, los errores, cómo escalarlo y los anexos con los 99 municipios
+- [Presentación (PDF, 71 láminas)](outputs/fase7/Presentacion_Cafe_Veracruz.pdf): el proyecto completo, del dato a la decisión, con el código y la estadística de cada etapa explicados en sencillo. Es la forma más rápida de conocerlo.
+- [Video "Se enfría la taza" (7:40)](outputs/fase7/video/Se_enfria_la_taza_con_voz.mp4): el proyecto en una animación. GitHub no lo reproduce en la página; hay que descargarlo. La voz se generó con [ElevenLabs](https://elevenlabs.io).
+- [Documento completo (PDF, 80 páginas)](outputs/fase6/completo/preview/Proyecto_Completo_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/completo/Proyecto_Completo_Cafe_Veracruz.docx): el reporte técnico más los análisis complementarios, las decisiones y lo que se descartó, los errores, cómo escalarlo y los anexos con los 99 municipios
 - [Reporte técnico (PDF)](outputs/fase6/reporte/preview/Reporte_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/reporte/Reporte_Cafe_Veracruz.docx)
 - [Resumen ejecutivo de dos páginas (PDF)](outputs/fase6/resumen/preview/Resumen_Ejecutivo_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/resumen/Resumen_Ejecutivo_Cafe_Veracruz.docx)
 - [PRD del proyecto](docs/referencias/PRD_01_cafe_veracruz.md)

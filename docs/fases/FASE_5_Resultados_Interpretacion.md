@@ -44,6 +44,10 @@ Tardan unos 5 y 3 segundos. Necesitan las salidas de la Fase 4 y de `01_insumos_
 
 ## 3. Respuestas a las preguntas del PRD
 
+Las siete preguntas del PRD se resumen en las tres que guían el reporte, la presentación y el video: ¿en qué municipios rinde mejor y peor el café, y por qué? (P1, P2 y P7); ¿cómo afecta el clima al rendimiento del café? (P4 y P5), y ¿en qué conviene invertir para producir y vender mejor el café? (P3 y P6).
+
+**Rendimiento:** toneladas de café cereza que da cada hectárea cosechada.
+
 ### P1. ¿Qué zonas producen más café?
 
 **Los municipios con más superficie, encabezados por Tezonapa.** Promedio anual 2019-2025:

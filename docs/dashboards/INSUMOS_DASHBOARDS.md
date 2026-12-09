@@ -68,7 +68,7 @@ Café de Veracruz, 2003-2025. Cifras generales sacadas de lo ya procesado en las
 - Mapa de producción (`mapas/mapa_01_produccion.png` o `municipios_dashboard.geojson`).
 - Barras de los 10 que más producen (`rankings.csv`, "Más producción").
 
-### Dashboard 2. ¿Dónde se produce bien?
+### Dashboard 2. ¿En qué municipios rinde mejor y peor el café?
 - Mapa de rendimiento y mapa de tipologías (`mapa_02`, `mapa_03`).
 - Curva de Pareto: cuántos municipios hacen el 50% y el 80% (`concentracion_pareto.csv`).
 - Barras por DDR, tipología y franja de altitud (`resumen_ddr.csv`, `resumen_tipologias.csv`, `resumen_franjas_altitud.csv`).

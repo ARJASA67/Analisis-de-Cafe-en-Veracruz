@@ -119,6 +119,12 @@ Figura: fig_01 (sedimentación y análisis paralelo). Nombres en `pca_factores_n
 | 2. Tierra baja tecnificada | 28 | 2.01 t/ha |
 | 3. Sierra indígena de bajo manejo | 22 | 1.83 t/ha |
 
+**Por qué se llaman así (G2).** El algoritmo solo numera los grupos; el nombre sale de lo que más distingue a cada uno (promedios municipales de `clustering_perfiles.csv`):
+
+- **Zona alta central:** cafetales a 1,126 m, la mayor altitud, y casi todos sus municipios en las montañas del centro del estado.
+- **Tierra baja tecnificada:** cafetales a 481 m, la más cálida, y donde más se usan fertilizante químico (66%) y asistencia técnica (8.2%).
+- **Sierra indígena de bajo manejo:** 66% de la población habla una lengua indígena, y es donde menos se poda (24%) y se fertiliza (25%).
+
 - Los 23 atípicos multivariados (MCD) caen todos en las tipologías 2 y 3. Sin ellos el ARI contra la solución completa es 0.33: las tipologías 2 y 3 dependen de esos municipios, lo que confirma conservarlos (F5).
 - La tasa de mala cosecha no difiere entre tipologías (p = 0.12).
 

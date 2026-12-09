@@ -13,9 +13,9 @@ Quedaron tres documentos públicos en Word y PDF:
 
 | Documento | Extensión | Para quién |
 |---|---|---|
-| [Reporte técnico](../../outputs/fase6/reporte/Reporte_Cafe_Veracruz.docx) | 47 páginas, 19 figuras, 71 referencias | El profesor y quien quiera revisar el método |
+| [Reporte técnico](../../outputs/fase6/reporte/Reporte_Cafe_Veracruz.docx) | 48 páginas, 19 figuras, 71 referencias | El profesor y quien quiera revisar el método |
 | [Resumen ejecutivo](../../outputs/fase6/resumen/Resumen_Ejecutivo_Cafe_Veracruz.docx) | 2 páginas, 1 figura, 2 tablas | SADER y SEDARPA |
-| [Documento completo](../../outputs/fase6/completo/Proyecto_Completo_Cafe_Veracruz.docx) | 79 páginas, 22 figuras, 54 tablas, 71 referencias | Quien quiera ver todo, también las decisiones y los errores |
+| [Documento completo](../../outputs/fase6/completo/Proyecto_Completo_Cafe_Veracruz.docx) | 80 páginas, 22 figuras, 56 tablas, 71 referencias | Quien quiera ver todo, también las decisiones y los errores |
 
 1. **Las cifras cuadran.** Un script compara 264 frases con números (233 del reporte y 31 del resumen) contra los CSV, los JSON y los datos. Las 264 cuadran.
 2. **El cotejo encontró errores de redacción, ya corregidos.** El más importante es el del calor: el reporte decía que el signo era negativo en todas las versiones, y no es así (sección 5).

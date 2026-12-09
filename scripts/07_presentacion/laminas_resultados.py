@@ -88,6 +88,16 @@ def raiz(f, a, b):
 ''', f"Un peso dentro de diez años vale menos que uno hoy. La primera función hace esa conversión. La segunda busca el punto donde una medida apenas recupera su costo: así se supo que un grupo de venta necesita {equilibrio} socios.", 6, "grande")
 
 
+def que_es_medida():
+    celdas("que-es-medida", "Seis medidas en las que se puede invertir", [
+        ("Venta en grupos de 200", "200 productores o más juntan su cosecha y la venden directo a cooperativas o exportadores, a mejor precio."),
+        ("Alerta temprana", "Un aviso anual: el modelo señala qué municipios tienen más riesgo de una mala cosecha, para que se preparen a tiempo."),
+        ("Seguro agrícola", "Se paga una cuota y, si la cosecha cae más de 15%, el seguro cubre parte de la pérdida."),
+        ("Asistencia técnica", "Dos años de acompañamiento para podar, fertilizar y controlar plagas."),
+        ("Renovación del cafetal", "Cambiar los cafetos viejos por variedades que resisten la roya y producen más."),
+        ("Sombra", "Sembrar árboles que protejan al cafeto del calor.")], 6, "docs/fases/FASE_5_Resultados_Interpretacion.md", tec="En qué consiste cada una, antes de comparar cuánto regresan")
+
+
 def medidas():
     m = bc["bc_10"]
     d = [("Venta en grupos de 200", VENTA_200), ("Alerta temprana", m["4a. Alerta temprana"]["medio"]), ("Seguro agrícola", m["4b. Seguro"]["medio"]),
@@ -180,5 +190,5 @@ def cierre():
 <div style="margin-top:auto;width:900px"><p style="font-size:36px;font-weight:600">{PORTADA["autores"][0]}</p><p style="font-size:28px;color:#CDBCA5">{REPO.replace("https://", "")}</p></div>""", 7, clase="oscura")
 
 
-ORDEN = [lambda: portadilla(6), brecha, parte_precio, precio_rendimiento, cod_valor, medidas, decisiones, como_leer,
+ORDEN = [lambda: portadilla(6), brecha, parte_precio, precio_rendimiento, cod_valor, que_es_medida, medidas, decisiones, como_leer,
          lambda: portadilla(7), un_comando, cod_cotejo, dos_corridas, herramientas, cierre]

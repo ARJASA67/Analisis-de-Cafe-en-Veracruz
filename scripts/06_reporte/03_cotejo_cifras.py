@@ -189,9 +189,9 @@ gs = fm.nombre_tipologia[w2 == w2.value_counts().idxmin()].value_counts()
 assert set(gs.index) == {TIPOS[2], TIPOS[1]}, gs
 c("Esa solución separa a los {} municipios de la sierra indígena, con {} de la tierra baja, del resto", gs[TIPOS[2]], gs[TIPOS[1]])
 c("La silueta de {} es baja", v(clu["silueta_elegida"], 2))
-c("La zona alta central ({} municipios) es fresca", clu["tamanos"]["1"])
-c("La tierra baja tecnificada ({})", clu["tamanos"]["2"])
-c("La sierra indígena de bajo manejo ({})", clu["tamanos"]["3"])
+c("Zona alta central ({} municipios)", clu["tamanos"]["1"])
+c("Tierra baja tecnificada ({} municipios)", clu["tamanos"]["2"])
+c("Sierra indígena de bajo manejo ({} municipios)", clu["tamanos"]["3"])
 per = lee(F4 / "clustering_perfiles.csv")
 per = per[per.variable == "rend_periodo_t_ha"].set_index("tipologia").media      # media simple de los municipios, solo con datos observados
 rt = [v(per[k], 2) for k in (1, 2, 3)]
@@ -287,6 +287,12 @@ c("Los 99 municipios | {} | 100% | {} | {}", v(tot), v(ha), v(tot / ha, 2))
 co = con["concentracion"]
 c("Diez municipios producen {}% del café y {} producen 80%", v(co["top10"]), co["municipios_80pct"])
 pt = M.groupby("nombre_tipologia").prod_t_2019_2025.sum() / tot * 100
+pz = lee(F4 / "clustering_perfiles.csv").set_index(["variable", "tipologia"]).media
+c("sus cafetales están a {} m en promedio", v(pz["geo_alt_cafe_media_m", 1]))
+c("sus cafetales están a {} m, menos de la mitad", v(pz["geo_alt_cafe_media_m", 2]))
+c("usan fertilizante químico ({}%) y reciben asistencia técnica ({}%)", v(pz["ca22_pct_fertilizantes", 2]), v(pz["ca22_pct_asistencia_tecnica", 2], 1))
+c("donde {}% de la población de cada municipio, en promedio, habla una lengua indígena", v(pz["iter_pct_hli", 3]))
+c("donde menos se poda ({}% de las unidades) y se fertiliza ({}%)", v(pz["ca22_pct_podas", 3]), v(pz["ca22_pct_fertilizantes", 3]))
 c("la zona alta central aporta {}%, la sierra indígena {}% y la tierra baja {}%", *(v(pt[TIPOS[i]]) for i in (0, 2, 1)))
 dp = con["descomposicion_produccion"]
 c("{}% viene de la superficie y solo {}% del rendimiento", v(100 * dp["parte_superficie"]), v(100 * dp["parte_rendimiento"]))
@@ -557,7 +563,7 @@ c("alerta temprana de malas cosechas ({} millones al año)", ct("ale", "medio", 
 assert max(B(m) for m in ("asi", "som", "ren")) < 1
 c("con {}% del total nacional. En 2003 cosechó {} toneladas de café cereza y en 2025 fueron {}", v(100 * nac["Veracruz"] / nac.sum()), v(se["produccion_2003_t"]),
   v(se["produccion_2025_t"]))
-c("pasó de dar {} a dar {} toneladas", v(se["rendimiento_2003_2025"][0], 2), v(se["rendimiento_2003_2025"][1], 2))
+c("pasó de {} a {}", v(se["rendimiento_2003_2025"][0], 2), v(se["rendimiento_2003_2025"][1], 2))
 c("{} municipios cafetaleros durante {} años", panel.cvegeo.nunique(), panel.anio.nunique())
 c("{} municipios grandes que rinden poco ({} t/ha en promedio) tienen {}% de la brecha", gp["municipios"], v(gp["rend_t_ha"], 2), v(gp["pct_brecha"]))
 c("Los de mayor brecha son {}, {}, {}, {} y {}", *(x.replace(" de Carvajal", "") for x in t5[:5]))

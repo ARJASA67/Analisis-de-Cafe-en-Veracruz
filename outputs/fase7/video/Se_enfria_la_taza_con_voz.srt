@@ -1,291 +1,383 @@
 1
-00:00:08,000 --> 00:00:11,410
+00:00:08,000 --> 00:00:11,320
 Veracruz tiene 99 municipios cafetaleros.
 
 2
-00:00:12,170 --> 00:00:15,235
-Esto es "Se enfría la taza", un proyecto sobre
+00:00:11,800 --> 00:00:17,180
+Esto es "Se enfría la taza": la caída de la producción de café en Veracruz.
 
 3
-00:00:15,255 --> 00:00:18,320
-la caída de la producción de café en Veracruz.
+00:00:20,544 --> 00:00:24,284
+Antes de empezar, una palabra clave: rendimiento.
 
 4
-00:00:20,940 --> 00:00:25,780
-En 2003, cada hectárea de café daba 2.41 toneladas.
+00:00:24,464 --> 00:00:27,639
+Es cuántas toneladas de café cereza, el fruto
 
 5
-00:00:26,699 --> 00:00:32,319
-En 2025 dio 1.87, que es 23% menos.
+00:00:27,659 --> 00:00:30,834
+recién cortado, da cada hectárea que se cosecha.
 
 6
-00:00:32,845 --> 00:00:36,686
-El punto más bajo fue en 2016, en plena crisis de
+00:00:30,984 --> 00:00:34,784
+Si el rendimiento baja, la misma tierra da menos café.
 
 7
-00:00:36,706 --> 00:00:39,655
-la roya, un hongo que ataca la hoja del cafeto.
+00:00:35,462 --> 00:00:40,302
+En 2003, cada hectárea de café daba 2.41 toneladas.
 
 8
-00:00:40,805 --> 00:00:43,247
-La superficie cosechada es casi la misma, así
+00:00:41,224 --> 00:00:46,844
+En 2025 dio 1.87, que es 23% menos.
 
 9
-00:00:43,267 --> 00:00:46,325
-que lo que cayó es lo que da cada hectárea.
+00:00:47,368 --> 00:00:51,208
+El punto más bajo fue en 2016, en plena crisis de
 
 10
-00:00:49,717 --> 00:00:51,547
-Nos hicimos tres preguntas.
+00:00:51,228 --> 00:00:54,178
+la roya, un hongo que ataca la hoja del cafeto.
 
 11
-00:00:51,667 --> 00:00:55,207
-¿Dónde se produce bien o mal el café y por qué?
+00:00:55,328 --> 00:00:57,770
+La superficie cosechada es casi la misma, así
 
 12
-00:00:55,427 --> 00:00:59,817
-¿Cuánto dinero se pierde por el clima y qué conviene financiar?
+00:00:57,790 --> 00:01:00,848
+que lo que cayó es lo que da cada hectárea.
 
 13
-00:01:01,851 --> 00:01:04,844
-Para responderlas se juntaron datos públicos de siete
+00:01:04,238 --> 00:01:06,138
+Nos hicimos tres preguntas.
 
 14
-00:01:04,864 --> 00:01:08,611
-temas, desde la producción y el clima hasta los precios.
+00:01:06,308 --> 00:01:10,288
+¿En qué municipios rinde mejor y peor el café, y por qué?
 
 15
-00:01:08,711 --> 00:01:13,062
-Con ellos se armó una base con un renglón por municipio y por
+00:01:10,916 --> 00:01:13,616
+¿Cómo afecta el clima al rendimiento del café?
 
 16
-00:01:13,082 --> 00:01:18,441
-año, para los 99 municipios cafetaleros, de 2003 a 2025.
+00:01:13,989 --> 00:01:18,119
+¿Y en qué conviene invertir para producir y vender mejor el café?
 
 17
-00:01:21,463 --> 00:01:23,383
-Primero la parte multivariada.
+00:01:20,597 --> 00:01:23,590
+Para responderlas se juntaron datos públicos de siete
 
 18
-00:01:23,473 --> 00:01:28,963
-De cada municipio se tenían 41 variables, y muchas dicen casi lo mismo.
+00:01:23,610 --> 00:01:27,357
+temas, desde la producción y el clima hasta los precios.
 
 19
-00:01:29,113 --> 00:01:33,753
-Con componentes principales y análisis de factores se resumieron en 8.
+00:01:27,457 --> 00:01:31,807
+Con ellos se armó una base con un renglón por municipio y por
 
 20
-00:01:35,773 --> 00:01:40,803
-Con esos factores se agruparon los municipios con k-medias, y salieron tres zonas.
+00:01:31,827 --> 00:01:37,187
+año, para los 99 municipios cafetaleros, de 2003 a 2025.
 
 21
-00:01:43,943 --> 00:01:49,503
-La zona alta central es la que mejor rinde, con 2.23 toneladas por hectárea.
+00:01:40,208 --> 00:01:42,128
+Primero la parte multivariada.
 
 22
-00:01:50,085 --> 00:01:57,495
-La tierra baja tecnificada da 2.01, y la sierra indígena de bajo manejo, 1.83.
+00:01:42,218 --> 00:01:47,708
+De cada municipio se tenían 41 variables, y muchas dicen casi lo mismo.
 
 23
-00:01:57,765 --> 00:02:00,420
-El rendimiento no se usó para formar los
+00:01:47,858 --> 00:01:52,498
+Con componentes principales y análisis de factores se resumieron en 8.
 
 24
-00:02:00,440 --> 00:02:03,095
-grupos, y aun así las zonas rinden distinto.
+00:01:54,518 --> 00:01:59,548
+Con esos factores se agruparon los municipios con k-medias, y salieron tres zonas.
 
 25
-00:02:05,910 --> 00:02:10,520
-Para comprobar que las zonas se distinguen se usó análisis discriminante lineal.
+00:02:02,688 --> 00:02:06,298
+A cada zona le pusimos un nombre según lo que más la distingue.
 
 26
-00:02:10,640 --> 00:02:13,860
-Sacamos un municipio a la vez, se armó la regla con
+00:02:06,852 --> 00:02:09,930
+La zona alta central está en las montañas del centro del
 
 27
-00:02:13,880 --> 00:02:16,510
-los demás y le pedimos que adivinara su zona.
+00:02:09,950 --> 00:02:13,592
+estado, con cafetales a unos 1,100 metros de altura.
 
 28
-00:02:17,570 --> 00:02:20,710
-Acertó en 93 de 99.
+00:02:14,530 --> 00:02:19,232
+La tierra baja tecnificada está a menos de la mitad de esa altura, es
 
 29
-00:02:23,027 --> 00:02:27,212
-Después se midió cómo se relaciona el clima con el rendimiento, con
+00:02:19,252 --> 00:02:23,280
+más cálida y es donde más se usan fertilizantes y asistencia técnica.
 
 30
-00:02:27,232 --> 00:02:31,067
-una regresión lineal con efectos fijos de municipio y de año.
+00:02:23,610 --> 00:02:27,865
+Y en la sierra indígena de bajo manejo, la mayoría de la gente habla
 
 31
-00:02:31,475 --> 00:02:35,121
-En palabras sencillas, se comparó a cada municipio consigo mismo: si
+00:02:27,885 --> 00:02:31,530
+una lengua indígena, y es donde menos se poda y se fertiliza.
 
 32
-00:02:35,141 --> 00:02:39,785
-rinde menos en los años en que le toca más calor que de costumbre.
+00:02:32,890 --> 00:02:38,450
+La zona alta central es la que mejor rinde, con 2.23 toneladas por hectárea.
 
 33
-00:02:42,691 --> 00:02:46,071
-Antes de confiar en el resultado se revisaron los supuestos.
+00:02:39,034 --> 00:02:46,444
+La tierra baja tecnificada da 2.01, y la sierra indígena de bajo manejo, 1.83.
 
 34
-00:02:46,171 --> 00:02:51,081
-La varianza no es pareja, y lo que pasa en un año influye en el siguiente.
+00:02:46,712 --> 00:02:49,367
+El rendimiento no se usó para formar los
 
 35
-00:02:52,091 --> 00:02:54,996
-Por eso se usaron los errores estándar de
+00:02:49,387 --> 00:02:52,042
+grupos, y aun así las zonas rinden distinto.
 
 36
-00:02:55,016 --> 00:02:57,921
-Driscoll-Kraay, que toman en cuenta las dos cosas.
+00:02:54,856 --> 00:02:59,466
+Para comprobar que las zonas se distinguen se usó análisis discriminante lineal.
 
 37
-00:02:59,941 --> 00:03:02,801
-Solo dos variables tienen una relación clara.
+00:02:59,586 --> 00:03:02,805
+Sacamos un municipio a la vez, se armó la regla con
 
 38
-00:03:02,921 --> 00:03:09,891
-Por cada grado más en el mes más caluroso de la primavera, el rendimiento baja 8.6%.
+00:03:02,825 --> 00:03:05,456
+los demás y le pedimos que adivinara su zona.
 
 39
-00:03:10,600 --> 00:03:14,650
-En cambio, las noches más templadas van con más rendimiento.
+00:03:06,516 --> 00:03:09,656
+Acertó en 93 de 99.
 
 40
-00:03:16,670 --> 00:03:17,910
-Se pasó a dinero.
+00:03:11,972 --> 00:03:16,158
+Después se midió cómo se relaciona el clima con el rendimiento, con
 
 41
-00:03:18,206 --> 00:03:24,966
-Con un grado más se perderían de 144 a 277 millones de pesos al año.
+00:03:16,178 --> 00:03:20,012
+una regresión lineal con efectos fijos de municipio y de año.
 
 42
-00:03:25,502 --> 00:03:30,433
-Es un rango porque se usaron dos modelos y dos fuentes de temperatura,
+00:03:20,421 --> 00:03:24,066
+En palabras sencillas, se comparó a cada municipio consigo mismo: si
 
 43
-00:03:30,453 --> 00:03:33,862
-y solo la estimación más alta es estadísticamente significativa.
+00:03:24,086 --> 00:03:28,731
+rinde menos en los años en que le toca más calor que de costumbre.
 
 44
-00:03:35,882 --> 00:03:39,635
-También quisimos anticipar las malas cosechas, que es cuando un municipio
+00:03:31,636 --> 00:03:35,016
+Antes de confiar en el resultado se revisaron los supuestos.
 
 45
-00:03:39,655 --> 00:03:44,782
-rinde al menos 15% menos que su promedio de los cinco años previos.
+00:03:35,116 --> 00:03:40,026
+La varianza no es pareja, y lo que pasa en un año influye en el siguiente.
 
 46
-00:03:45,822 --> 00:03:49,800
-Entrenamos una regresión logística con datos hasta 2018 y se
+00:03:41,036 --> 00:03:43,941
+Por eso se usaron los errores estándar de
 
 47
-00:03:49,820 --> 00:03:53,132
-probó con los años siguientes, que no conocía el modelo.
+00:03:43,961 --> 00:03:46,866
+Driscoll-Kraay, que toman en cuenta las dos cosas.
 
 48
-00:03:53,501 --> 00:03:56,050
-El mejor modelo usa solo la historia del municipio
+00:03:48,886 --> 00:03:51,746
+Solo dos variables tienen una relación clara.
 
 49
-00:03:56,070 --> 00:03:59,761
-y tiene un área bajo la curva de 0.87.
+00:03:51,866 --> 00:03:58,836
+Por cada grado más en el mes más caluroso de la primavera, el rendimiento baja 8.6%.
 
 50
-00:04:03,401 --> 00:04:05,591
-¿Y dónde está lo que falta por producir?
+00:03:59,546 --> 00:04:03,596
+En cambio, las noches más templadas van con más rendimiento.
 
 51
-00:04:06,472 --> 00:04:10,292
-Se comparó a cada municipio con los mejores de su propia zona.
+00:04:05,616 --> 00:04:06,856
+Se pasó a dinero.
 
 52
-00:04:10,698 --> 00:04:15,588
-El 89% está en 35 municipios grandes que rinden poco.
+00:04:07,152 --> 00:04:13,912
+Con un grado más se perderían de 144 a 277 millones de pesos al año.
 
 53
-00:04:16,628 --> 00:04:19,768
-El primero es Tezonapa, y le sigue Coatepec.
+00:04:14,447 --> 00:04:19,379
+Es un rango porque se usaron dos modelos y dos fuentes de temperatura,
 
 54
-00:04:21,788 --> 00:04:24,208
-Este es el resultado más importante.
+00:04:19,399 --> 00:04:22,807
+y solo la estimación más alta es estadísticamente significativa.
 
 55
-00:04:24,278 --> 00:04:28,286
-Si se cerrara toda esa brecha, ya pagados los costos, a los
+00:04:24,827 --> 00:04:28,581
+También quisimos anticipar las malas cosechas, que es cuando un municipio
 
 56
-00:04:28,306 --> 00:04:31,978
-productores les quedarían 69 millones de pesos al año.
+00:04:28,601 --> 00:04:33,727
+rinde al menos 15% menos que su promedio de los cinco años previos.
 
 57
-00:04:33,068 --> 00:04:35,826
-Si recibieran la misma parte del precio internacional
+00:04:34,767 --> 00:04:38,746
+Entrenamos una regresión logística con datos hasta 2018 y se
 
 58
-00:04:35,846 --> 00:04:40,688
-que entre 2003 y 2007, serían 529 millones.
+00:04:38,766 --> 00:04:42,077
+probó con los años siguientes, que no conocía el modelo.
 
 59
-00:04:41,515 --> 00:04:46,625
-Las dos cifras son topes, pero muestran que el precio pesa más que el rendimiento.
+00:04:42,447 --> 00:04:44,996
+El mejor modelo usa solo la historia del municipio
 
 60
-00:04:49,276 --> 00:04:53,616
-Con eso se compararon seis medidas a 10 años, en un escenario medio.
+00:04:45,016 --> 00:04:48,707
+y tiene un área bajo la curva de 0.87.
 
 61
-00:04:53,885 --> 00:05:00,135
-Vender en grupos de 200 productores regresa 1.89 pesos por cada peso gastado.
+00:04:52,347 --> 00:04:54,537
+¿Y dónde está lo que falta por producir?
 
 62
-00:05:01,181 --> 00:05:06,871
-La alerta temprana regresa 1.20, si el aviso evita 1% de la pérdida.
+00:04:55,418 --> 00:04:59,238
+Se comparó a cada municipio con los mejores de su propia zona.
 
 63
-00:05:07,709 --> 00:05:11,534
-El seguro apenas se recupera, y la asistencia técnica, la renovación
+00:04:59,644 --> 00:05:04,534
+El 89% está en 35 municipios grandes que rinden poco.
 
 64
-00:05:11,554 --> 00:05:16,079
-y la sombra no recuperan su costo con la evidencia que hay hoy.
+00:05:05,574 --> 00:05:08,714
+El primero es Tezonapa, y le sigue Coatepec.
 
 65
-00:05:18,924 --> 00:05:21,054
-Por eso recomendamos tres cosas.
+00:05:10,734 --> 00:05:13,154
+Este es el resultado más importante.
 
 66
-00:05:21,294 --> 00:05:25,544
-Primero, financiar la venta en grupos de 200 socios o más.
+00:05:13,224 --> 00:05:17,231
+Si se cerrara toda esa brecha, ya pagados los costos, a los
 
 67
-00:05:26,286 --> 00:05:31,336
-Segundo, probar la alerta temprana, que cuesta menos de un millón de pesos al año.
+00:05:17,251 --> 00:05:20,924
+productores les quedarían 69 millones de pesos al año.
 
 68
-00:05:32,044 --> 00:05:35,819
-Y tercero, medir en pilotos la asistencia, la sombra y
+00:05:22,014 --> 00:05:24,772
+Si recibieran la misma parte del precio internacional
 
 69
-00:05:35,839 --> 00:05:39,234
-la renovación, y crecer solo si recuperan su costo.
+00:05:24,792 --> 00:05:29,634
+que entre 2003 y 2007, serían 529 millones.
 
 70
-00:05:41,341 --> 00:05:45,931
-Los modelos muestran relaciones, no prueban que una cosa cause la otra.
+00:05:30,461 --> 00:05:35,571
+Las dos cifras son topes, pero muestran que el precio pesa más que el rendimiento.
 
 71
-00:05:46,261 --> 00:05:49,224
-Lo que nos llevamos es que, para que la taza
+00:05:38,221 --> 00:05:41,761
+¿En qué se puede invertir? Revisamos seis medidas.
 
 72
-00:05:49,244 --> 00:05:51,611
-no se enfríe, no basta con producir más.
+00:05:42,131 --> 00:05:47,223
+Vender en grupo es que 200 productores o más junten su cosecha y
 
 73
-00:05:52,721 --> 00:05:54,661
+00:05:47,243 --> 00:05:50,631
+la vendan directo a cooperativas o exportadores, a mejor precio.
+
+74
+00:05:51,011 --> 00:05:55,466
+La alerta temprana es un aviso: cada año, el modelo señala qué municipios
+
+75
+00:05:55,486 --> 00:05:59,941
+tienen más riesgo de una mala cosecha, para que se preparen a tiempo.
+
+76
+00:06:00,371 --> 00:06:03,470
+El seguro agrícola cobra una cuota y, si la cosecha
+
+77
+00:06:03,490 --> 00:06:06,901
+cae más de 15%, cubre parte de la pérdida.
+
+78
+00:06:07,321 --> 00:06:10,770
+La asistencia técnica son dos años de acompañamiento
+
+79
+00:06:10,790 --> 00:06:13,371
+para podar, fertilizar y controlar plagas.
+
+80
+00:06:13,691 --> 00:06:16,551
+La renovación es cambiar los cafetos viejos por
+
+81
+00:06:16,571 --> 00:06:19,431
+variedades que resisten la roya y producen más.
+
+82
+00:06:19,711 --> 00:06:23,461
+Y la sombra es sembrar árboles que protejan al cafeto del calor.
+
+83
+00:06:25,147 --> 00:06:29,487
+Con eso se compararon seis medidas a 10 años, en un escenario medio.
+
+84
+00:06:29,757 --> 00:06:36,007
+Vender en grupos de 200 productores regresa 1.89 pesos por cada peso gastado.
+
+85
+00:06:37,050 --> 00:06:42,740
+La alerta temprana regresa 1.20, si el aviso evita 1% de la pérdida.
+
+86
+00:06:43,578 --> 00:06:47,403
+El seguro apenas se recupera, y la asistencia técnica, la renovación
+
+87
+00:06:47,423 --> 00:06:51,948
+y la sombra no recuperan su costo con la evidencia que hay hoy.
+
+88
+00:06:54,797 --> 00:06:56,927
+Por eso recomendamos tres cosas.
+
+89
+00:06:57,167 --> 00:07:01,417
+Primero, financiar la venta en grupos de 200 socios o más.
+
+90
+00:07:02,159 --> 00:07:07,209
+Segundo, probar la alerta temprana, que cuesta menos de un millón de pesos al año.
+
+91
+00:07:07,918 --> 00:07:11,692
+Y tercero, medir en pilotos la asistencia, la sombra y
+
+92
+00:07:11,712 --> 00:07:15,108
+la renovación, y crecer solo si recuperan su costo.
+
+93
+00:07:17,214 --> 00:07:21,804
+Los modelos muestran relaciones, no prueban que una cosa cause la otra.
+
+94
+00:07:22,134 --> 00:07:25,097
+Lo que nos llevamos es que, para que la taza
+
+95
+00:07:25,117 --> 00:07:27,484
+no se enfríe, no basta con producir más.
+
+96
+00:07:28,594 --> 00:07:30,534
 También hay que vender mejor.

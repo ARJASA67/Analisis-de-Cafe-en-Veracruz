@@ -26,8 +26,8 @@ import laminas_modelos  # noqa: E402
 import laminas_resultados  # noqa: E402
 
 SALIDA = RAIZ / "outputs" / "fase7"
-NAVEGADORES = [Path("C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"),
-               Path("C:/Program Files/Google/Chrome/Application/chrome.exe")]
+NAVEGADORES = [Path("C:/Program Files/Google/Chrome/Application/chrome.exe"),
+               Path("C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe")]
 ORDEN = laminas_datos.ORDEN + laminas_modelos.ORDEN + laminas_resultados.ORDEN
 
 
