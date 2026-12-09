@@ -5,8 +5,12 @@ Autor: Arturo Jaramillo Salmerón.
 
 Diagnóstico del café de Veracruz con datos públicos: dónde se produce bien o mal y por qué, cuánto dinero se pierde por el clima y qué medidas conviene financiar. Cubre 99 municipios cafetaleros de 2003 a 2025.
 
+[![Portada de la presentación: una taza de café con el mapa de Veracruz](outputs/fase7/portada.png)](outputs/fase7/Presentacion_Cafe_Veracruz.pdf)
+
 ## Documentos finales
 
+- [Presentación (PDF, 68 láminas)](outputs/fase7/Presentacion_Cafe_Veracruz.pdf): el proyecto completo, del dato a la decisión, con el código y la estadística de cada etapa explicados en sencillo. Es la forma más rápida de conocerlo.
+- [Video "Se enfría la taza" (6:04)](outputs/fase7/video/Se_enfria_la_taza_con_voz.mp4): el proyecto en una animación. GitHub no lo reproduce en la página; hay que descargarlo. La voz se generó con [ElevenLabs](https://elevenlabs.io).
 - [Documento completo (PDF, 79 páginas)](outputs/fase6/completo/preview/Proyecto_Completo_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/completo/Proyecto_Completo_Cafe_Veracruz.docx): el reporte técnico más los análisis complementarios, las decisiones y lo que se descartó, los errores, cómo escalarlo y los anexos con los 99 municipios
 - [Reporte técnico (PDF)](outputs/fase6/reporte/preview/Reporte_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/reporte/Reporte_Cafe_Veracruz.docx)
 - [Resumen ejecutivo de dos páginas (PDF)](outputs/fase6/resumen/preview/Resumen_Ejecutivo_Cafe_Veracruz.pdf) y su [versión en Word](outputs/fase6/resumen/Resumen_Ejecutivo_Cafe_Veracruz.docx)
@@ -33,7 +37,7 @@ Cada fase tiene un documento de avance en `docs/fases/` que se revisa y se aprue
 | 4 | Construcción de los algoritmos y modelos | [FASE_4_Algoritmos_Modelos.md](docs/fases/FASE_4_Algoritmos_Modelos.md) | Aprobada |
 | 5 | Resultados e interpretación | [FASE_5_Resultados_Interpretacion.md](docs/fases/FASE_5_Resultados_Interpretacion.md) | Aprobada |
 | 6 | Construcción del reporte | [FASE_6_Reporte.md](docs/fases/FASE_6_Reporte.md) | Aprobada |
-| 7 | Construcción de la presentación | | Pendiente |
+| 7 | Construcción de la presentación | [FASE_7_Presentacion.md](docs/fases/FASE_7_Presentacion.md) | Presentación aprobada, video terminado |
 
 ## Estructura
 
@@ -47,6 +51,7 @@ scripts/03_supuestos/     Imputación, supuestos y calidad (Python y R).
 scripts/04_modelos/       Factores, clustering, discriminante, regresión, logística y escenarios (R y Python).
 scripts/05_resultados/    Beneficio y costo, respuestas a las preguntas e insumos para dashboards.
 scripts/06_reporte/       Figuras y texto de los documentos, y cotejo de cifras del reporte y del resumen.
+scripts/07_presentacion/  Láminas de la presentación, dibujadas desde las tablas, y su PDF. También los datos, los sonidos y la voz del video.
 outputs/                  Tablas, figuras y documentos, en una carpeta por fase, más dashboards.
 docs/                     Documentos por fase, PRD, costos y guía de los dashboards.
 ```
