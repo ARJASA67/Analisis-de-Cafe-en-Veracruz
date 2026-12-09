@@ -2,7 +2,7 @@
 
 **Proyecto:** Se enfría la taza: la caída de la producción de café en Veracruz ([PRD](../referencias/PRD_01_cafe_veracruz.md))
 **Fecha de trabajo:** 7 y 8 de diciembre de 2026 (sesiones 22 a 28)
-**Estado:** presentación aprobada por Arturo el 7 de diciembre de 2026 (sesión 26); video terminado, falta su aprobación
+**Estado:** aprobada por Arturo: la presentación el 7 de diciembre de 2026 (sesión 26) y el video el 8 de diciembre (sesión 28)
 **Entrega:** 9 de diciembre de 2026
 
 ---
@@ -88,5 +88,5 @@ Necesita las tablas de `outputs/`, los datos de `data/` y Microsoft Edge o Googl
 ## 6. Aprobación
 
 - [x] Revisé la presentación
-- [ ] Aprobé la propuesta del video
-- [ ] Revisé el video terminado
+- [x] Aprobé la propuesta del video
+- [x] Revisé el video terminado

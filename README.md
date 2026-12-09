@@ -37,7 +37,7 @@ Cada fase tiene un documento de avance en `docs/fases/` que se revisa y se aprue
 | 4 | Construcción de los algoritmos y modelos | [FASE_4_Algoritmos_Modelos.md](docs/fases/FASE_4_Algoritmos_Modelos.md) | Aprobada |
 | 5 | Resultados e interpretación | [FASE_5_Resultados_Interpretacion.md](docs/fases/FASE_5_Resultados_Interpretacion.md) | Aprobada |
 | 6 | Construcción del reporte | [FASE_6_Reporte.md](docs/fases/FASE_6_Reporte.md) | Aprobada |
-| 7 | Construcción de la presentación | [FASE_7_Presentacion.md](docs/fases/FASE_7_Presentacion.md) | Presentación aprobada, video terminado |
+| 7 | Construcción de la presentación | [FASE_7_Presentacion.md](docs/fases/FASE_7_Presentacion.md) | Aprobada |
 
 ## Estructura
 
