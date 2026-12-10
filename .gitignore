@@ -46,7 +46,15 @@ scripts/06_reporte/09_panfleto.py
 # Fase 7: láminas intermedias (se regeneran), versión anterior y guion de trabajo; del video solo se sube el final
 outputs/fase7/deck/
 outputs/fase7/video/*
+!outputs/fase7/video/vista_previa.gif
 !outputs/fase7/video/Se_enfria_la_taza_con_voz.mp4
 !outputs/fase7/video/Se_enfria_la_taza_con_voz.srt
 scripts/07_presentacion/01_presentacion.py
 scripts/07_presentacion/GUION_LAMINAS.md
+
+# Archivos de sesiones con asistentes de IA
+.claude/
+.agents/
+CLAUDE.md
+AGENTS.md
+ESTADO.md

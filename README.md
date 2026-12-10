@@ -1,5 +1,13 @@
 # Se enfría la taza: la caída de la producción de café en Veracruz
 
+<p align="center">
+  <a href="outputs/fase7/video/Se_enfria_la_taza_con_voz.mp4">
+    <img src="outputs/fase7/video/vista_previa.gif" alt="Inicio del video Se enfría la taza" width="720">
+  </a>
+  <br>
+  <b><a href="outputs/fase7/video/Se_enfria_la_taza_con_voz.mp4">▶ Ver el video completo (7:40)</a></b>
+</p>
+
 Proyecto principal de **Análisis Multivariado y Modelos Lineales** (7.º semestre, Ciencia de Datos).
 Autor: Arturo Jaramillo Salmerón.
 
